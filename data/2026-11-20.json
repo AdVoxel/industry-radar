@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-20",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Bending Spoons buys Mailchimp from Intuit for $3.68bn cash",
+      "summary": "Announced 19 Nov, close expected early 2027; Intuit reinvests $368m into new Bending Spoons equity. About 31% of the ~$12bn Intuit paid in 2021. No current revenue, user or headcount figures disclosed. Intuit's SMB MediaLabs audiences were built partly on Mailchimp data and sold via The Trade Desk - the release says nothing about whether that signal survives.",
+      "url": "https://ppc.land/bending-spoons-agrees-to-buy-mailchimp-from-intuit-for-3-68bn-in-cash/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Model sues over Instagram ads generated from a 2021 photoshoot",
+      "summary": "Stanfield v. Cooper Street LLC (RomperJack), C.D. Cal. 2:26-cv-13465, filed 18 Nov. Shot stills Jan 2021, paid in clothing, no release signed. Brand changed hands Jan 2025; new owner allegedly used those stills as source material for new AI-generated images and a synthetic video performance. Five claims incl. Lanham Act 43(a) and Cal. Civ. Code 3344. No AI tool named, no training claim pleaded. The rights question attaches to the source asset, outlives the contract, and survives a change of brand ownership. Allegations only.",
+      "url": "https://ppc.land/model-sues-romperjack-after-2021-photos-became-ai-generated-instagram-ads/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Google prices Genie 4 at ~$0.10 per second of streamed interactive world",
+      "summary": "Live for developers via Gemini API / AI Studio from 19 Nov. Text prompt plus one optional 16:9 reference image produces continuous 720p/24fps interactive video with synced stereo audio, billed at 5,760 video output tokens per second. Hard 120-second cap, stability degrades after 60-90s, US/Western Europe/Japan only. ~$6 a minute. Advertising is not among Google's listed use cases, and prompts or reference images with identifiable people or copyrighted brand IP can be blocked - with no stated exception for the rights holder and no appeal route.",
+      "url": "https://ppc.land/google-charges-developers-about-10-cents-a-second-for-genie-4-worlds/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "IAB Tech Lab ships schain 1.1",
+      "summary": "OpenRTB 2.6-202611, published 18 Nov. SupplyChain now covers any entity that took CUSTODY of a bid request - anything able to initiate, route or overwrite one - not just the payment flow. New per-node hp flag (1 = in payment flow, 0 = not); complete gains a third value (2 = all custody nodes present). The gap: hp=1 nodes validate against sellers.json, hp=0 nodes have no equivalent validation at all - Tech Lab's Hillary Slattery says the group is still weighing options. sellers.json/ads.txt updates slated early 2027.",
+      "url": "https://ppc.land/ad-buyers-face-longer-supply-chains-under-iab-tech-labs-schain-1-1/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google says 80% confidence is good enough for directional ad tests",
+      "summary": "From the 18 Nov Ads Decoded episode and a 19 Nov blog post. An 80% interval is wrong about one time in five vs one in twenty at 95%. Google's own methodology help page still states 95%; the monitoring page says 80% is the default; the episode mentions an 85% option documented nowhere. Run-length guidance disagrees too. Variance is jackknife over 20 buckets per arm, which advertisers cannot reproduce.",
+      "url": "https://ppc.land/google-says-80-confidence-is-good-enough-for-directional-ad-tests/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon DVA+ counts Netflix and Prime Video against one frequency counter",
+      "summary": "Support page updated 19 Nov. One unified per-user counter across every publisher in a campaign or frequency group; activates automatically, no opt-in, no opt-out, no start date, no change log. PA and PD fully enforced; PROGRAMMATIC GUARANTEED counts toward the cap but keeps delivering, pushing suppression onto non-PG lines. Twitch SOV, Fire tablet and Kindle unsupported. Max two advertiser-level groups. The page's own example is off by one and two of three formulas don't match their units.",
+      "url": "https://ppc.land/amazons-dva-frequency-caps-count-netflix-and-prime-video-as-one/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "\"Measuring clicks is making ChatGPT ads look like a bad bet\" - OPINION COLUMN, by a vendor with a direct stake",
+      "summary": "Maor Sadra, CEO of INCRMNTAL (a Smartly company), 19 Nov: benchmarking conversational-AI ads on CPA against Search is the wrong test, because search captures intent and conversation shapes it, so last-touch credits whatever came later. Coherent, and self-serving. Contains zero data - no CPAs, no conversion rates, no named study behind its \"early evidence\" claim.",
+      "url": "https://www.adexchanger.com/data-driven-thinking/measuring-clicks-is-making-chatgpt-ads-look-like-a-bad-bet/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "VAB claims search interest rises 18% when brands return to TV",
+      "summary": "\"The Comeback Effect\", 17 Nov. Across 29 brands dark for a full year then returning, average Google Trends index 60.6 -> 71.8 (+18%); website visitors +57% across a different 11 brands; revenue +27% across 6. The catch: TV spend went $2.3m -> $4.9m over the same window (2.1x), with no holdout, no control group of brands that stayed dark, and no significance testing. Trends is a relative index, not search counts.",
+      "url": "https://ppc.land/search-interest-rises-18-when-brands-return-to-tv-after-a-year-off-vab-says/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Steam Frame becomes 5th most-used PC VR headset after one month on sale",
+      "summary": "Valve's standalone Steam Frame has climbed to 5th on the SteamVR hardware survey just a month after launch — a fast ramp that suggests real traction against Quest and Vision Pro.",
+      "url": "https://www.uploadvr.com/steam-frame-is-5th-most-used-pc-vr-headset-after-first-full-month-on-the-market/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Distance Technologies and Senop partner on computational optics for XR",
+      "summary": "The two companies are developing computational optics aimed at thinner, lighter XR display modules, part of the industry push toward slimmer headsets and glasses.",
+      "url": "https://www.auganix.org/xr-news-distance-technologies-senop-computational-optics/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Hands-on: Apexinno's F3 woven fabric head strap for Quest 3/3S",
+      "summary": "A third-party accessory maker's new strap promises a lighter, more breathable alternative to Meta's stock strap.",
+      "url": "https://www.uploadvr.com/testing-apexinnos-f3-woven-fabric-head-strap-for-quest-3-3s/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "PICO launches \"Build with AI\" developer competition, $50,000 in prizes",
+      "summary": "PICO's new Space Program challenges developers to build AI-powered XR experiences for its platform, part of a wider push by headset makers to seed their stores with AI-native content.",
+      "url": "https://www.auganix.org/xr-news-pico-build-with-ai-competition/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Snap launches Easy Lens CLI, letting AI coding assistants build Snapchat Lenses",
+      "summary": "A new command-line tool lets developers and agencies generate Snapchat AR Lenses using AI coding assistants instead of the visual Lens Studio editor — likely to speed up production of branded and sponsored lenses for advertisers.",
+      "url": "https://www.auganix.org/ar-news-snap-easy-lens-cli-ai-coding-assistants/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "The Game Awards reveals top 5 nominees for Best VR/AR Game of 2026",
+      "summary": "An early read on which titles the industry sees as this year's strongest in VR/AR, ahead of the ceremony.",
+      "url": "https://roadtovr.com/game-awards-2026-best-vr-games/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Town-building strategy game Outlanders coming to Quest and PC VR in December",
+      "summary": "A VR adaptation of the flat-screen town-building game, adding to a still-thin field of strategy/management VR titles.",
+      "url": "https://www.uploadvr.com/town-building-strategy-game-outlanders-comes-to-quest-pc-vr-in-december/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Meta has over $120M committed to third-party VR games in active development",
+      "summary": "Meta disclosed more than $120 million allocated to funding outside studios' VR titles, aimed at building out its content library ahead of its forthcoming VR glasses launch.",
+      "url": "https://www.uploadvr.com/meta-has-over-120m-in-funding-for-third-party-vr-games-in-active-development/",
+      "source": "uploadvr.com"
+    }
+  ]
+}

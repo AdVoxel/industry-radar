@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-21",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "AWS puts third-party ad-tech vendors inside the bid path and bills them on your AWS invoice",
+      "summary": "AWS RTB Fabric Modules went GA through AWS Marketplace on 19 Nov. Pixalate (IVT blocking plus CTV show/channel/genre/rating enrichment, 770,000+ US streaming shows, 17,900+ FAST and linear channels), WURFL by ScientiaMobile (120,000+ device profiles) and Picnic (PIQ inventory quality score, 100+ signals, placement level) are the launch modules. They run inline at the network layer, colocated with the bidder, writing results into ext.rtbfabric.modules with an ALLOW or DROP outcome. Two things matter: the default quota is 2 modules per flow, and vendor modules default to failureMode OPEN - a timed-out fraud filter lets the request through silently. This is a new distribution channel for measurement and verification vendors that bypasses the usual SSP/DSP integration entirely.",
+      "url": "https://ppc.land/aws-puts-fraud-filters-and-device-data-inside-the-ad-auction/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Databricks lines up nine ad platforms for value-weighted conversion signals",
+      "summary": "CustomerLake Conversions, announced 19 Nov, sends conversions weighted by predicted lifetime value, margin and repeat-buyer likelihood rather than raw order value. Launch platforms: Amazon Ads, Google, LinkedIn, Meta, Microsoft Ads, Reddit, Snapchat, The Trade Desk, TikTok. Agency partners: Epsilon, Merkle, Omnicom. The Epsilon example is the tell - its identity graph fills in missing identifiers before the CAPI payload goes out, which means more identity data leaving the warehouse, and the announcement does not address consent, hashing or retention. No release date, no pricing, no customers.",
+      "url": "https://ppc.land/databricks-lines-up-nine-ad-platforms-for-its-customer-value-signals/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Attackers used Optimizely's A/B testing tag to serve malware on 178 top sites",
+      "summary": "On 16 Nov malicious JavaScript was served through Optimizely Experimentation to visitors of 178 organisations including the BBC, CNN, Equifax, Ledger and Zoom. Report URI found only 24 of the affected sites had a CSP that fully blocked the payload; 68 had no CSP at all and 50 had one that let the payload and the data theft through. The payload was rebuilt 26 times in a day and stole card data, cookies and screenshots and swapped crypto addresses. Zach Edwards (Infoblox/DecryptAds) notes the snippet fires on page load with no click or consent. This is the rich-media delivery surface exactly: a third-party script placed high in the head, editable by whoever controls the vendor console. Optimizely says it blocked the vulnerable path and revoked tokens; the vulnerability itself is not described.",
+      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+      "source": "krebsonsecurity.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon's Live Shopping beta publishes a hard encoding spec and no measurement at all",
+      "summary": "Amazon updated two Support Center pages on 20 Nov. Requirements: 50 Mbps up and down at the venue, 1920x1080, 30 fps, 4.5 Mbps bitrate, 2-second keyframe interval, 2-3 camera angles. 1080p encoder needs 10 Mbps upload or more, otherwise drop to 720p (whether 720p satisfies the stated 1920x1080 requirement is not reconciled). Products: highest-priority ASIN first, deals in the first four slots, up to 5 highlighted and 10 total, 1-3 minutes each. Creative guidance is a 50/50 static-to-video mix on Amazon Ads, static-first on Instagram, with no data behind it. US only, \"select advertisers,\" no price. What is entirely absent: any reporting metric for these streams. The AMC \"Live signals\" that covered Amazon Live broadcasts are not mentioned on either page.",
+      "url": "https://ppc.land/amazons-live-shopping-beta-asks-brands-for-50-mbps-and-1080p-video/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "AI assistants are issuing coupon codes nobody sold them",
+      "summary": "Reported 20 Nov by Barry Schwartz from 19 Nov observations by Glenn Gabe and Metehan Yesilyurt. ChatGPT's free tier is rendering full coupon cards - brand, discount in green, end date, the code with a Copy button and a \"Get deal\" button - for hosting queries (Bluehost, Hostinger, Cloudways, HostPapa). Google AI Mode lists codes as plain text citing HostAdvice, Reddit and Hostinger; Claude lists them citing Gizmodo and Cybernews. One code, BLACKFRIDAYREDDIT, appears to come off a community or affiliate page rather than the merchant. Unconfirmed: whether this is a test or a rollout, where \"Get deal\" points, and whether anything is paid. A promotional ad unit has appeared, the merchant did not place it, the code may not be valid, and nothing measures it. Black Friday is 27 November.",
+      "url": "https://www.seroundtable.com/google-chatgpt-coupon-codes-42581.html",
+      "source": "seroundtable.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Coca-Cola drops AI imagery from its holiday ad after two years of it",
+      "summary": "\"Enjoy Joy,\" published 20 Nov, 30 seconds with 15s and 6s cutdowns in English and Spanish, made by WPP Open X led by Ogilvy. No AI-generated imagery and no polar bears, after two years of AI-generated trucks and creatures. Caveat: the Adweek piece is subscription-gated and I could only read the opening - Coca-Cola's stated reason, the production method and any reception data on the 2024/2025 AI spots are behind the wall and I am not reporting them. The verifiable fact is the reversal by the brand that made AI-generated holiday advertising normal.",
+      "url": "https://www.adweek.com/creativity/ai-is-off-the-festive-dinner-menu-in-cokes-2026-holiday-ad/",
+      "source": "adweek.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "BADBOX 3.0: 40 billion bid requests a day, impersonating legitimate CTV apps",
+      "summary": "HUMAN Security's Satori team, 18 Nov. At peak the operation generated roughly 40 billion bid requests a day - more than three times VASTFLUX, the previous record - from cheap uncertified AOSP TV boxes built in mainland China, shipped internationally, not Android TV OS and not Play Protect certified. Infected devices pull fraud modules from a maintained catalogue, play video ads in windows the owner cannot see, and send bid requests that impersonate legitimate CTV apps. The same devices were enrolled without consent in 11 residential proxy networks. Satori links the catalogue to TXCZ, a Chinese electronics manufacturer, via C2 infrastructure, domains, preinstalled software and a repository account name - note it does not say TXCZ built the devices. Server-side ad insertion spoofing was also observed in some of the same supply paths, with no partner named. Gavin Reid (CISO): \"If you bought one, it was compromised before you plugged it in.\" Not disclosed: device counts, country counts, app counts, loss figures, and what the \"disruption\" actually consisted of.",
+      "url": "https://www.prnewswire.com/news-releases/human-disrupts-badbox-3-0--an-ad-fraud-operation-running-inside-cheap-consumer-tv-boxes-302943954.html",
+      "source": "prnewswire.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon's \"under 0.1% brand-unsafe\" rests on ~30,000 sampled pages and is not MRC-accredited",
+      "summary": "Support Center page updated 16 Nov. Brand Unsafe Impression Rate = unsafe impressions in sample / total impressions in sample, reported at under 0.1% with a 99.7% confidence interval. The sample is about 1,000 pages a day over 30 days, drawn from served impressions only - every page in it already passed the blocking system - mostly impression-weighted with the remainder random from the lowest-volume inventory. Scope is English-language third-party desktop and mobile web via APS and 3PX only: no app inventory, no CTV/STV/audio, no non-English, no PG deals, and none of Amazon's own properties. Pages that cannot be assessed are excluded from the rate and the excluded share is not stated. Submitted to the MRC for content-level brand safety accreditation and explicitly \"not accredited as of the date of this document.\" Note for us: Anthropic's Claude models are named as foundation models evaluated in the eight-stage classification pipeline, and the crawler identifies as AmazonAdBot - blocking it is said to affect a publisher's access to Amazon demand.",
+      "url": "https://ppc.land/amazon-says-under-0-1-of-dva-ads-on-outside-websites-hit-unsafe-pages/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google Analytics adds per-platform budget lines, and quietly confirms Meridian is still alpha",
+      "summary": "Announced 19 Nov: cross-channel budgeting now breaks plans down by source platform (Meta, TikTok, Pinterest inside paid social) rather than broad channel groups. The data bar is the story. The DDA-based model needs at least one year of campaign data from at least two channels, one non-Google, and supports web conversions only - no app conversions, impressions not yet an input. The Meridian-based model needs two years of imported cost data plus two years of conversion and revenue data and is alpha, for select Analytics 360 customers only - six months after Google Marketing Live implied it was coming to Analytics 360 generally. Plans are planning-only and change nothing in connected ad accounts; scenario curves freeze at creation; Google's own help page describes weekly pacing while the LinkedIn post claimed \"real time.\"",
+      "url": "https://ppc.land/ad-platforms-get-their-own-line-in-google-analytics-budget-plans/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Meta discounts Quest 3S by 15% for Black Friday",
+      "summary": "Meta has kicked off its Black Friday promotion with a 15% price cut on the Quest 3S, its entry-level standalone headset, ahead of the holiday shopping rush.",
+      "url": "https://roadtovr.com/meta-quest-3s-black-friday-2026-sale/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Meta slashes smart glasses prices by 25%, including Ray-Ban and Oakley frames",
+      "summary": "As part of the same Black Friday push, Meta is cutting prices by 25% across its Ray-Ban and Oakley smart glasses lines, underscoring how central the wearables business has become to its holiday strategy.",
+      "url": "https://roadtovr.com/meta-glasses-ray-ban-black-friday-2026-sale/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Meta pulls Worlds from the Horizon mobile app, may rebrand it \"Meta VR\"",
+      "summary": "Meta has begun removing the Worlds-focused Horizon Feed from its mobile companion app for some users, and data-mined code points to a possible rebrand of the app as \"Meta VR\" — a sign of a broader repositioning of the Horizon ecosystem.",
+      "url": "https://www.uploadvr.com/meta-begins-removing-worlds-from-the-horizon-mobile-app-may-rebrand-it-as-meta-vr/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Quest Store now lets users rent and buy 3D movies",
+      "summary": "Meta has opened up 3D movie rentals and purchases directly through the Quest Store and TV app, expanding the headset's pitch as a home theater device alongside its gaming use case.",
+      "url": "https://roadtovr.com/rent-buy-3d-movies-on-quest-store-tv/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "The Game Awards reveals Top 5 nominees for Best VR Game of 2026",
+      "summary": "The Game Awards has announced its shortlist of five nominees for Best VR Game of 2026, giving the category its annual moment in the mainstream games-industry spotlight.",
+      "url": "https://roadtovr.com/game-awards-2026-best-vr-games/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "VR Realms update adds standalone Steam Frame support",
+      "summary": "Version 0.45 of the fantasy sandbox title VR Realms brings native standalone support for Valve's Steam Frame headset, plus a new route to reach the game on Quest via sideloading.",
+      "url": "https://mixed-news.com/en/vr-realms-045-steam-frame-quest-sidequest-fantasy-realm/",
+      "source": "mixed-news.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Smash Drums adds a \"Tiny Drums\" mixed-reality mode",
+      "summary": "The hand-tracking rhythm game Smash Drums is getting a scaled-down \"Tiny Drums\" kit that players can tap out with their fingertips in mixed reality on Quest 3.",
+      "url": "https://www.uploadvr.com/smash-drums-update-will-put-tiny-drums-at-your-fingertips/",
+      "source": "uploadvr.com"
+    }
+  ]
+}

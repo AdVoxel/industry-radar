@@ -1,0 +1,173 @@
+{
+  "date": "2026-11-24",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Pinterest sells home feed, search and related Pins through Microsoft Advertising, and names no ad format",
+      "summary": "Eligible Microsoft Advertising campaigns get open-auction Pinterest inventory placed by a custom contextual bidding model; demand comes from Bing, MSN, Xbox and Outlook. North America, Australia and New Zealand first; formats, creative specs and measurement are not stated.",
+      "url": "https://ppc.land/pinterest-sells-feed-and-search-ad-space-through-microsoft-advertising/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "AdGraam raises Rs 3 crore for AI creative generation with a performance loop",
+      "summary": "Seed round (about USD 0.36m) led by Umair Mohammad of Nitro Commerce for an Indian AI creative-intelligence platform. Single source, reads like a press release, and dated 16 Oct.",
+      "url": "https://www.socialsamosa.com/industry-updates/adgraam-raises-rs-3-crore-expand-ai-creative-adtech-platform-12681553",
+      "source": "Social Samosa"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Disney+ turned an Avengers trailer into four ticket-buying routes and badged only one of them as an ad",
+      "summary": "From 23 Nov, US Disney+ subscribers get a post-trailer notification panel, a Fandango QR code, pause ads with ticket info and more on TV, mobile and web.",
+      "url": "https://ppc.land/disney-turns-the-avengers-doomsday-trailer-into-a-ticket-counter/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Chrome's WebMCP broke its own origin-trial testers' code mid-trial, with no migration guide",
+      "summary": "A merged spec change makes getTools() return a Tool interface instead of a dictionary, renames window to source, and identifies tools by UUID instead of name.",
+      "url": "https://www.linkedin.com/posts/andreban_webmcp-share-7530675298342875137-B8tU/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Google's new back-button FAQ: importing an ad vendor's script is fine, but the page is still yours",
+      "summary": "A five-question back-button-hijacking FAQ was added to Google Search's spam policies on 23 Nov; the policy itself dates from April 2026, with enforcement since June.",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "source": "Google Search Central"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "EU full cookie consent fell from 71.3% to 65.2% in nine months, and refusals fell too",
+      "summary": "From TAGGRS' State of Tracking report: the lost consent went to no answer at all rather than to explicit refusals.",
+      "url": "https://ppc.land/fewer-yeses-no-more-noes-eu-cookie-consent-falls-to-65-2/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Samba TV and OpenX say half the homes they reached online missed the TV ads, and marked their own homework",
+      "summary": "Across 11 campaigns, about 50% of households reached through Samba-built audiences on OpenX were not reached by the same brands' linear TV. The study is self-reported by the two vendors.",
+      "url": "https://ppc.land/half-the-homes-samba-and-openx-reached-online-missed-the-tv-ads/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Semrush shipped \"AI-influenced traffic\", which is a model output, not a count of visits",
+      "summary": "Launched alongside a topics layer over 29bn keywords and 317m AI prompts (US and UK first) and a new CTR model.",
+      "url": "https://ppc.land/semrush-puts-a-number-on-the-visits-that-begin-with-an-ai-answer/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "OpenAI quietly deleted the sentence saying ChatGPT shopping results are not influenced by its partnerships",
+      "summary": "",
+      "url": "https://www.seroundtable.com/chatgpt-product-results-may-be-influenced-by-openai-partnerships-42588.html",
+      "source": "Search Engine Roundtable"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Valve fills all 512GB Steam Machine reservations and ends waitlists",
+      "summary": "Purchase requests have gone to the 2TB waitlist; Valve doesn't yet know unit costs or how many it can build.",
+      "url": "https://www.gamesradar.com/games/valve-says-memory-and-storage-costs-are-so-bad-it-wont-do-steam-machine-waitlists-anymore-as-it-doesnt-know-how-many-it-can-make-or-what-theyll-cost/",
+      "source": "GamesRadar"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Meta's Black Friday sale cuts Ray-Ban Meta, Oakley Meta and Quest 3S prices",
+      "summary": "Ray-Ban Meta Gen 2 and Oakley Meta HSTN 25% off; Quest 3S from $297. Quest 3 isn't discounted.",
+      "url": "https://roadtovr.com/meta-glasses-ray-ban-black-friday-2026-sale/",
+      "source": "Road to VR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "First photos of Sharp's Xrostella VR1 headset surface",
+      "summary": "An early hands-on from a Reddit user describes a disappointing impression.",
+      "url": "https://www.reddit.com/r/virtualreality/comments/1y0t5lr/some_photos_of_the_sharp_xrostella_vr1/",
+      "source": "Reddit"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Khronos adds Spatial Containers to OpenXR, and Android XR implements it first",
+      "summary": "Groundwork for multiple apps sharing immersive space; currently full-space apps only.",
+      "url": "https://www.uploadvr.com/android-xr-gets-spatial-container-support-to-enable-multi-engine-apps/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Meta begins removing Horizon Worlds from its mobile companion app",
+      "summary": "Worlds reportedly moves to a standalone \"Horizon Create\" app; the companion app may become \"Meta VR\".",
+      "url": "https://www.uploadvr.com/meta-begins-removing-worlds-from-the-horizon-mobile-app-may-rebrand-it-as-meta-vr/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "SteamOS beta adds chroma-key support for Steam Frame's room view",
+      "summary": "",
+      "url": "https://mixed-news.com/en/steam-frame-059-beta-chroma-key-room-view-streaming/",
+      "source": "Mixed News"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Gucci's immersive Vision Pro runway show undercut by abrupt camera cuts",
+      "summary": "UploadVR's review says the cuts between angles weaken presence, a lesson for brands planning spatial fashion activations.",
+      "url": "https://www.uploadvr.com/guccis-vision-pro-runway-show-offers-immersive-access-but-the-luxury-experience-falls-short/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Meta adds 150+ 3D movie rentals and purchases for US Quest owners",
+      "summary": "Mostly Disney titles, headlined by Billie Eilish's concert film.",
+      "url": "https://www.uploadvr.com/quest-gets-3d-movie-rentals-purchases-in-the-us-including-billie-eilish-concert-film/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "The Game Awards 2026 names its Best VR/AR nominees",
+      "summary": "Forefront, Into the Radius 2, Little Nightmares VR: Altered Echoes, TMNT: Empire City and Thief VR: Legacy of Shadow.",
+      "url": "https://roadtovr.com/game-awards-2026-best-vr-games/",
+      "source": "Road to VR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Outlanders gets a VR port for Quest and PC VR on December 10",
+      "summary": "",
+      "url": "https://www.uploadvr.com/town-building-strategy-game-outlanders-comes-to-quest-pc-vr-in-december/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Pico's \"Space Program\" hackathon asks developers to build XR apps with AI coding agents",
+      "summary": "Prizes from $500 to $10,000.",
+      "url": "https://pico-space-program.devpost.com/",
+      "source": "Devpost"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "Submissions close for Meta's $1M VR Start developer competition",
+      "summary": "Entries skew toward small casual projects, read by some as a sign of thin support for indie VR developers.",
+      "url": "https://skarredghost.com/2026/11/23/steam-machine-vr",
+      "source": "The Ghost Howls"
+    }
+  ]
+}

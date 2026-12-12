@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-28",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Dick's turns a youth-sports app into a premium ad business, priced above TV, with no measurement partner named",
+      "summary": "Dick's Media Network sells video ads in GameChanger (5m+ monthly actives) at a reported ~$35 CPM, with no formats, creative specs or verification partner described.",
+      "url": "https://digiday.com/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon adds \"where\" and \"when\" to video bid adjustments, and documents neither the size nor one of the values",
+      "summary": "The DSP Bid Adjustments API gains videoPlacement and rollPosition dimensions, so in-stream mid-rolls and standalone plays become separately priceable. No adjustment range or definition of UNDEFINED.",
+      "url": "https://ppc.land/amazon-lets-advertisers-change-bids-by-where-and-when-a-video-ad-plays/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon's Ads MCP server goes stateless on 8 December, opt-in, with no deprecation date for the old way",
+      "summary": "The server will accept MCP protocol version 2026-07-28, which drops the session handshake; endpoints, tools and auth are unchanged and nobody is migrated automatically.",
+      "url": "https://ppc.land/ai-agents-linked-to-amazon-ads-get-an-optional-upgrade-on-december-8/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "The UK ICO: you cannot hand your responsibility to an agent",
+      "summary": "The ICO's 51-page \"AdTech 3.0\" report says LLMs and agentic AI create no new data protection rules, and that a health or political inference is special category data even if the guess is wrong.",
+      "url": "https://ppc.land/advertisers-stay-responsible-when-ai-agents-run-campaigns-uks-ico-says/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "The ACCC reaches the same conclusion on the same day, from consumer law",
+      "summary": "Australian businesses are liable for what their chatbots and agents tell shoppers, and agent builders must not mislead about what an agent can do.",
+      "url": "https://ppc.land/businesses-stay-liable-for-what-their-ai-agents-tell-shoppers-accc-says/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Delaware HB 380 makes partner due diligence mandatory on 1 January 2027: a contract at each hop",
+      "summary": "Before sharing personal data a company must confirm the partner can meet its obligations and sign a data-use contract; Delaware's deputy AG says programmatic scale is no exemption.",
+      "url": "https://www.adexchanger.com/privacy/dont-give-privacy-regulators-an-excuse-to-come-knocking/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Snap's Specs AR glasses ($2,195) are now \"starting to ship\" to preorder customers, per Snap's support page",
+      "summary": "New orders are pushed to an early-2027 window.",
+      "url": "https://vr.org/articles/this-week-in-vr-2026-11-27",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Pico has set a December 2 (Beijing time) launch event for its Space Pro headset, after cancelling a planned September reveal of the same device",
+      "summary": "",
+      "url": "https://vr.org/articles/this-week-in-vr-2026-11-27",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "TCL's RayNeo GT display glasses got a six-week hands-on review from Auganix, covering flights, gaming and office use",
+      "summary": "",
+      "url": "https://www.auganix.org/tcl-rayneo-gt-series-review/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Vancouver's Miru (electrochromic glass for wearable displays) announced a partnership with Biel to develop auto-tinting electrochromic lenses for AR glasses",
+      "summary": "",
+      "url": "https://www.auganix.org/ar-news-miru-biel-electrochromic-lenses-ar-glasses/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Virtuix unveiled a four-person \"Infantry Fireteam Trainer\" VR combat-training rig (built on four Omni One treadmills) for the US Marine Corps",
+      "summary": "A financial filing the same week showed the Marine Corps deployment has slipped to early 2027, with $4.96M cash on hand and a going-concern warning.",
+      "url": "https://www.auganix.org/vr-news-virtuix-infantry-fireteam-trainer-us-marine-corps/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "VR soulslike Grimlord shipped a \"Definitive Edition\" update on PlayStation VR2 (more gore, improved visuals/performance); PC VR has the same update, Quest to follow",
+      "summary": "",
+      "url": "https://www.uploadvr.com/vr-souls-like-grimlord-launches-on-playstation-vr2-with-the-definitive-edition-update/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Aztec-themed VR puzzle adventure Sunstone of Time launched on Quest and Steam at $14.99",
+      "summary": "",
+      "url": "https://www.uploadvr.com/sunstone-of-time-review-a-vibrant-puzzling-aztec-adventure/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Pinball FX VR launched on PlayStation VR2 at $9.99",
+      "summary": "",
+      "url": "https://vr.org/articles/this-week-in-vr-2026-11-27",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "Camera-equipped smart glasses drew fresh pushback: the UK government rejected a petition for a blanket recording ban; Germany's vzbv sued Meta and Ray-Ban maker EssilorLuxottica in Berlin; an Amsterdam court heard a case seeking a sales ban, with a ruling expected by Dec 24",
+      "summary": "",
+      "url": "https://vr.org/articles/this-week-in-vr-2026-11-27",
+      "source": "vr.org"
+    }
+  ]
+}

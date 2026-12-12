@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-26",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Barometer becomes a named, billable line item inside Amazon's DSP reports",
+      "summary": "Amazon's Ads API added fields showing what advertisers pay Barometer, an AI engine that rates individual podcast episodes for brand suitability before the bid. Its rate and markets are undisclosed.",
+      "url": "https://ppc.land/amazon-ad-reports-now-show-what-advertisers-pay-barometer-to-vet-podcasts/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "A Google patent describes a TV channel of AI-generated video starring the viewer, with an ad stitcher bolted on",
+      "summary": "The application builds LLM prompts from watch history, household and location data, and can insert ads into the generated video. It specifies no ad format, labelling or measurement. A pending application, not a product.",
+      "url": "https://ppc.land/google-patent-describes-an-ai-tv-channel-that-stars-the-viewer/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Vistar Media turns a DOOH play log into a mobile retargeting segment and matches about 40% of it",
+      "summary": "Play logs go to Spotzi, which finds devices near the screen at play time and passes them to the client's DSP. Vendor-authored piece; the match rate comes with no sample or method.",
+      "url": "https://www.exchangewire.com/blog/2026/11/25/from-street-to-screen-pdoohs-new-retargeting-opportunity/",
+      "source": "ExchangeWire"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "ChatGPT ad reports add nine metrics built on people rather than impressions",
+      "summary": "Reach, Frequency, Unique CTR and others arrive in Ads Manager and the API, but OpenAI does not say how it identifies a unique person. Single-image ads also get a default \"Learn more\" link.",
+      "url": "https://ppc.land/chatgpt-ad-reports-add-9-metrics-built-on-how-many-people-see-the-ads/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon decides that the click you pay for is a shopper leaving a star rating",
+      "summary": "In the Review Requests beta the advertiser pays only when a shopper leaves a rating or review. US only, for products with fewer than 1,000 reviews.",
+      "url": "https://ppc.land/amazon-counts-a-shoppers-rating-as-the-click-advertisers-pay-for/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon adds five Netflix-attributed conversion metrics and publishes no attribution window",
+      "summary": "New DSP report metrics credit conversions to a Netflix ad view, with no definitions, markets or explanation of how a Netflix impression is tied to an Amazon purchase.",
+      "url": "https://ppc.land/amazon-adds-five-metrics-to-count-sales-from-netflix-ads/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "LG opens its TV home screen to DoubleVerify, for fraud only",
+      "summary": "DV customers get fraud and invalid-traffic verification on LG Home Screen inventory worldwide. There is no viewability, brand suitability or accreditation for the menu tiles.",
+      "url": "https://ppc.land/lg-lets-doubleverify-check-its-tv-home-screen-ads-for-fraud/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "The same agent is invalid traffic next to an ad and a VIP on a product page (opinion)",
+      "summary": "Shirley Marschall argues verification treats AI agents near ads as fraud while brands pay to be seen by them. Opinion column.",
+      "url": "https://www.exchangewire.com/blog/2026/11/25/who-is-advertising-to-whom-ad-techs-poltergeist/",
+      "source": "ExchangeWire"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Miru and Biel partner on electrochromic lenses for AR glasses",
+      "summary": "Aiming at a production-grade pilot line for lenses that tune their tint to keep AR displays readable in sunlight.",
+      "url": "https://www.auganix.org/ar-news-miru-biel-electrochromic-lenses-ar-glasses/",
+      "source": "Auganix"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Quest's Virtual Display gains camera and mic forwarding, wired USB streaming and PC input",
+      "summary": "",
+      "url": "https://www.uploadvr.com/quests-virtual-display-gets-camera-microphone-usb-input-upgrades/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "VRChat lets desktop players control avatar arms with a mouse",
+      "summary": "",
+      "url": "https://mixed-news.com/en/vrchat-desktop-mouse-arm-control-world-upvotes-update/",
+      "source": "Mixed News"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "PC VR mods arrive for Thief Gold/Thief 2 and Portal Stories: Mel",
+      "summary": "",
+      "url": "https://mixed-news.com/en/thief-gold-thief-2-darkprojectvr-pc-vr-mod/",
+      "source": "Mixed News"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "VR Forever Awards return in December with a SteamVR festival",
+      "summary": "",
+      "url": "https://www.uploadvr.com/vr-forever-awards-returns-in-december-along-with-a-vr-steam-festival/",
+      "source": "UploadVR"
+    }
+  ]
+}

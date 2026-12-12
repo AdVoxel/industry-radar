@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-18",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "AdTonos renames itself Turms on its tenth birthday and points everything at the car",
+      "summary": "Ten-year-old London programmatic audio firm AdTonos (a brand of Radio Net Media Ltd) rebranded to Turms on 17 Nov, under a \"Movement Media\" strategy extending from streaming audio into connected cars, DOOH, retail media and CTV. The product behind it, Movement Media AI, is explicitly described as agentic media-buying technology \"in development\": it would decide whether an ad runs at all, and when, where and on which device, from context rather than personal profiles. Nothing is on sale and no working product has been shown in any new channel; founder/CEO Michael Marcinik is quoted, with ex-Ford leader Scott Lyons as automotive board advisor. The old site's 112.2m weekly listeners and 3.9bn monthly playouts are company-reported and are NOT repeated in the release. Not disclosed: revenue, clients, headcount, funding, MMAI launch date, any automaker partner, or whether in-car means audio or screen, driver or passenger.",
+      "url": "https://ppc.land/adtonos-drops-its-name-after-10-years-to-chase-in-car-ads-as-turms/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Similarweb posts its first GAAP profit, and nearly a fifth of revenue is now \"AI-related\"",
+      "summary": "Q3 2026 (ended 30 Sept): revenue $83.0m, up 15.6%; GAAP net income $3.5m (EPS $0.04), the first positive GAAP result; GAAP operating profit $3.1m against a $2.7m loss a year earlier; non-GAAP operating profit $10.1m at a 12% margin. FY26 guidance raised to $318-320m. The number that matters: AI-related revenue is almost 20% of the quarter, up from 11% at end-Q4 2025, and AI-related deals were about two-thirds of new ARR signed. Neither the release nor the call defines what counts as \"AI-related\", no dollar figure is given, and an analyst question on whether AI customers use the data for training or inference went unanswered. Web-measurement data is quietly becoming an AI input business.",
+      "url": "https://ppc.land/similarweb-books-first-gaap-profit-as-ai-related-sales-near-20-of-revenue/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "One Meta ad can now carry five existing posts, and Meta picks which one you see",
+      "summary": "Advertisers using \"Use existing posts\" can now attach up to five already-published posts to a single ad; Ads Manager says \"Now you can select up to 5 posts, and we'll show each person the one they're most likely to engage with.\" Previously one post per ad, so five posts meant five ads. This is organic-post rotation turned into a delivery decision, which collapses the production step and moves the creative choice into the auction. SOURCING CAVEAT, and it matters: the entire story is a same-day LinkedIn post by Bram Van der Hallen of Edge.be showing an Ads Manager screen. There is no Meta announcement, help page or release. Rollout date, markets and eligibility are UNCONFIRMED. Not disclosed: whether reporting breaks out per post or only at ad level, whether Facebook and Instagram or image and video posts can be mixed, Marketing API support, and whether a five-post ad counts as one ad against Page ad limits.",
+      "url": "https://ppc.land/one-meta-ad-can-now-carry-up-to-5-existing-posts/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "AppLovin has quietly stopped publishers creating new waterfall lines unless they use its own mediation",
+      "summary": "Reported by Bozo Jankovic (GameBiz Consulting) on LinkedIn: AppLovin no longer lets publishers create new zones - the waterfall lines through which its network competes inside rival mediation - unless they are on AppLovin's MAX. Existing zones keep serving, including in new games, but their floors cannot be changed, and two earlier undated restrictions already blocked editing zones and sharing a price across zones. Unity LevelPlay publishers have no route to AppLovin demand at all, since AppLovin bidding is not offered there; AdMob publishers keep bidding but lose new waterfall lines; MAX users are unaffected. Change happened roughly 19 Oct-16 Nov. UNCONFIRMED: AppLovin has made no announcement, given no reason and set no effective date; PPC Land found nothing in Google's or Unity's integration guides; one developer comment is the only independent confirmation. The 10-20% hybrid-over-bidding uplift Jankovic cites has no stated source or methodology. (This URL failed with a site error on yesterday's run and was retried successfully today.)",
+      "url": "https://ppc.land/applovin-blocks-new-waterfall-lines-for-apps-on-rival-mediation/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "The Trade Desk names Attain as the first data partner for \"Open Measurement\", and the methodology is not published",
+      "summary": "Attain - which collects purchase data from people who use its apps - is the inaugural data partner for The Trade Desk's Open Measurement framework, due to launch by 31 December. Attain's permissioned transaction data is called a \"foundational input\" to the methodology deciding which media drove sales. Attain now claims direct connections with over 15 million consumers, up from \"over 14 million\" in its 5 Nov Amazon DVA+ announcement, with no explanation for the change. Jeff Green described the product on the 9 Nov earnings call, where TTD reported Q3 revenue of $736m, down 0.5%. An October TTD post cited an 11-brand study measured with Attain claiming 90% of campaigns beat benchmarks by an average of 122%, with no brands, study period or control group named. NOT DISCLOSED, and this is the whole story: the methodology, whether holdouts or control groups are used, how ad exposures are matched to Attain's consumers, which identifiers, whether a clean room is involved, any outside audit or accreditation, price, channels, exclusivity, or markets beyond the US. An \"open\" measurement standard whose matching layer is one vendor's app panel is a single point of failure wearing the word open.",
+      "url": "https://ppc.land/trade-desk-picks-attain-with-15-million-consumers-to-anchor-ad-measurement/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon: one measurement vendor per study, chosen before the campaign starts, and no switching afterwards",
+      "summary": "Amazon's support documentation for self-service third-party measurement studies in its DSP sets hard constraints: \"choose a maximum of 1 eligible study product\" per study, and \"Your selection can't be changed once the study is started\" - no page describes switching vendors later. Studies must be set up before the campaign start date to cover it start-to-end, campaigns must begin after the study, and minimum impression thresholds apply but are not published. Seven study types (Reach and Frequency, Brand Lift, Site Visitation, Attention, Location Lift, Offline Sales Lift, Off Amazon Search); two study products - the Amazon-billed route measures only Amazon-delivered ads, the vendor-contracted route can cover other DSPs; \"50+\" vendor products at launch; 12 partners keep results in their own dashboards. The practical consequence for anyone running comparative measurement: your vendor choice is locked at planning time, before you have seen a single impression, and cross-vendor comparison on the same campaign is structurally impossible. Country count is inconsistent (launch says 18, its own list names 34). Not disclosed: prices, impression minimums, the full vendor-product list, which 18 of 34 countries have the workflow, or why Kantar, DISQO and NCS are absent from the partner list.",
+      "url": "https://ppc.land/amazon-allows-one-measurement-vendor-per-ad-study-with-no-switching-later/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon defines 42 engagement metrics - and exactly 2 of them cover Sponsored Products",
+      "summary": "Amazon Ads updated its Engagement metrics page on 17 Nov, defining 42 metrics across video, audio and interactive ads and mapping most to older DVA+ and sponsored ads names. The distribution is the story: DVA+ gets 34 metrics (all 16 audio metrics are DVA+ only), Sponsored Brands 23 including six peer benchmarks, Sponsored Products just 2 (five-second views and five-second view rate), and Sponsored Display and Streaming TV Smart mode/Sponsored TV get none at all. Video uses a five-second view threshold, audio two seconds for plays; completion rate is measured against starts while five-second view rate is measured against impressions, so the two are not comparable. UPDATE to the unified-reporting thread already in the log: legacy report pages go read-only 17 December 2026 and shut down 31 January 2027. PPC Land flags that the cost-benchmark percentile definitions conflict with each other and with Amazon's own separate benchmark page, and that the video rewind rule could be read to undercount rewatchers. Not disclosed: any changelog for the 17 Nov update, the Reporting API field names behind each metric, or whether video impression definitions account for viewability.",
+      "url": "https://ppc.land/only-2-of-amazons-42-engagement-metrics-cover-sponsored-products/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Browser opt-out signals got a carrot and a stick on the same day: Hertz fined $1.55m, Google extends to 24 states",
+      "summary": "THE STICK: the California Privacy Protection Agency issued a Stipulated Final Order against The Hertz Corporation (Case ENF25-001-V-HE), adopted 6 Nov, with a $1,550,000 fine payable within 60 days. Over 1 July 2023 to 25 August 2026 Hertz's sites and apps failed for part of the period to detect and honour browser opt-out signals including Global Privacy Control, so trackers kept sharing data with ad companies after opt-out; the privacy policy did not explain how such signals were handled; and on Dollar.com and Thrifty.com closing the \"Manage Cookies\" window without clicking \"Save Changes\" reset settings to allow advertising cookies. The remediation is the part to read: three years of at-least-quarterly tracker scans and a current inventory, a check for the opt-out signal BEFORE advertising trackers load, quarterly opt-out testing in staging and production and on every new tracker, independent twice-yearly assessment of service providers and consent tools, and annual published request metrics showing signal-based opt-outs separately. Hertz did not admit liability. THE CARROT, and an UPDATE to yesterday's Louisiana/Vermont item: Google's AdSense help pages now name Oklahoma, Louisiana, Alabama and Vermont as the next states covered, taking AdSense US state messages to 24 states, up from five at launch in 2024. State effective dates are Oklahoma 1 Jan 2027, Louisiana 1 Jan 2027, Alabama 1 May 2027, Vermont 1 Jan 2028 - and Google's blanket \"on or after January 1, 2027\" is looser than all of them. Oklahoma and Alabama reportedly do not require honouring browser opt-out signals at all. Ad Manager reads only six GPP sections (US National, California, Colorado, Connecticut, Florida, Virginia), rejects others including Utah's, and still reads the US Privacy String the IAB deprecated in January 2024. Google does not say it will apply restricted data processing automatically - it tells publishers to consult their legal teams. Not disclosed: when Ad Manager will read GPP for the four new states, which GPP section the messages will use, why Utah is refused, or when the US Privacy String stops being read.",
+      "url": "https://ppc.land/california-fines-hertz-1-55m-over-unprocessed-browser-opt-out-signals/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "A randomised field test puts Google AI Mode's cost to publishers at 18.8 percentage points of click-through",
+      "summary": "A University of Pennsylvania / Northeastern field experiment (arXiv preprint, 18 Aug 2026, PREREGISTERED BUT NOT PEER REVIEWED) ran a browser extension over a 3-day baseline plus 7 days in one of three arms - No AI Search, current search (control), AI Mode - on 1,100 participants in the behavioural sample (386/356/358), recruited 17-19 March 2026. Intent-to-treat effects of AI Mode vs control: click-through to external sites -18.8 points (95% CI -22.2 to -15.3), or -14.9 counting each AI Mode conversation as one search; external clicks per day -2.27; users clicking news sites -12.5 points, Reddit -21.2, Wikipedia -9.9; users clicking ads -42.7 points, attributed to AI Mode showing no ads at the time. Search sessions per day FELL by 0.92, the opposite of the preregistered prediction, and users searching on Bing/DuckDuckGo/Yahoo rose 11.2 points while trust in Google results fell 0.34 on a 7-point scale. CAVEATS, stated: seven days of forced treatment on people who had used AI Mode for 0.6% of searches beforehand; a sample skewed young, educated and Democratic; Chrome desktop only, no mobile; the AI Overview hiding filter broke partway through (only 51.1% hidden); the paper does not explain how it confirmed the absence of ads; raw browsing data and page snapshots were not released; and PPC Land lists several internal numerical discrepancies in the paper.",
+      "url": "https://ppc.land/googles-ai-mode-cuts-clicks-to-websites-by-18-8-points-field-test-finds/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Samsung and Google open preorders for Android XR smart glasses",
+      "summary": "Samsung and Google launched Android XR smart glasses made with eyewear brands Gentle Monster and Warby Parker. Specs include roughly 9 hours of battery life, a 12MP camera, a Qualcomm Snapdragon AR1 chip, and Gemini AI integration, with privacy features like blurred bystander faces and a physical recording indicator light. Preorders are open now; purchases begin December 10. Gentle Monster frames run $449-$489 (US/South Korea only), Warby Parker frames start at $395 (US only).",
+      "url": "https://roadtovr.com/android-xr-warby-parker-gentle-monster-release-date-price/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Apple's smart glasses hardware reportedly finalized, Siri at the center",
+      "summary": "Bloomberg's Mark Gurman reports Apple's smart glasses (codename N50) have mostly finalized hardware: a thinner design than Meta's second-gen Ray-Bans, flush cameras with privacy indicators, and a custom chip derived from Apple Watch processors. The first version reportedly skips a display. Siri is central to the pitch, acting as a voice interface for third-party app actions (booking restaurants, buying tickets). Apple still targets a WWDC 2027 unveil and year-end shipping, though delays are possible.",
+      "url": "https://roadtovr.com/apple-finalizes-smart-glasses-siri-support-report/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Android XR adds spatial container support for multi-engine apps",
+      "summary": "Google brought OpenXR Spatial Container extensions to Android XR (Spatial API Level 4+, Full Space mode apps). Developers can render bounded 3D volumes or go fully immersive, combining Jetpack Compose UI, 2D Android activities, and engine-rendered 3D content (Unity, Godot) in one app — a notable step toward mixing UI and engine content on the platform.",
+      "url": "https://www.uploadvr.com/android-xr-gets-spatial-container-support-to-enable-multi-engine-apps/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Meta commits over $120M to third-party VR games ahead of 2027 glasses launch",
+      "summary": "Meta says it has funded more than $120 million in third-party VR titles still in development as of October 1, despite its earlier 2026 pivot toward wearables and AI that led to cancelled projects. The push comes ahead of Meta's VR glasses launch planned for spring 2027; Meta also notes Quest Store in-app purchase revenue now exceeds premium app sales.",
+      "url": "https://roadtovr.com/meta-commits-120m-vr-glasses-games/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "\"Coltrane\" trailer revives the VR Noir detective series",
+      "summary": "A new trailer unveiled \"Coltrane,\" a five-episode VR narrative series continuing 2016's \"VR Noir: A Day Before the Night.\" It follows detective-turned-PI Veronica Coltrane through a Hong Kong surveillance job that uncovers a wider conspiracy. Produced by New Canvas, Jacaranda Productions, and Pico; platforms and release timing are still unannounced.",
+      "url": "https://www.uploadvr.com/new-trailer-coltrane-a-new-immersive-vr-series/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "\"Beat Saber\" adds seven free songs in OST 9",
+      "summary": "Beat Saber's ninth official soundtrack drop adds seven new songs at no extra cost on Quest and SteamVR, continuing the game's long-running free content cadence.",
+      "url": "https://roadtovr.com/beat-saber-free-songs-ost-9-dlc-quest-steamvr/",
+      "source": "roadtovr.com"
+    }
+  ]
+}

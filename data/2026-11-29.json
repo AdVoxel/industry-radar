@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "No funding round surfaced anywhere today - fourth consecutive run",
+      "summary": "Amazon's $11bn-a-year overcharge claim heads to a March 2027 bench trial. FTC and 18 states plus Puerto Rico before Judge John H. Chun on 29 March 2027 (2:23-cv-01495-JHC, W.D. Wash.). Expert Justin Johnson puts the consumer price effect of Amazon's Buy Box disqualification at \"approximately $11.07 billion in 2024 alone\"; Amazon disputes it and has moved to exclude parts of his testimony. The adtech-relevant piece is the separate case: on 31 August 2026 the FTC and 22 states sued Amazon over the Sponsored Products auction, alleging advertisers were charged their own winning bid close to 80% of the time while Amazon described it as second-price. Amazon Q3 2026 ad revenue: $19.64bn, +10.9%.",
+      "url": "https://ppc.land/amazon-faces-11bn-a-year-overcharge-claim-as-march-2027-trial-nears/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Google quietly added the UK, Canada and Australia to its AI-checkout terms - and documents no advertising reporting for any of it",
+      "summary": "The Merchant Center UCP checkout terms page changed from \"United States only\" to include Canada, Australia and the UK. A Buy button appears in AI Mode and Gemini; the shopper pays via Google Pay and never reaches the retailer's site, though the merchant \"will remain the seller of record\". Participation turns on one feed attribute, native_commerce(checkout_eligibility), which \"defaults to FALSE\". Not documented anywhere: any Google Ads conversion type, reporting field, attribution method or fee. Google's own pages contradict each other on which countries are live. No effective date.",
+      "url": "https://ppc.land/google-adds-the-uk-canada-and-australia-to-its-ai-checkout-terms/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Google Ads bars healthcare advertisers from its appointment-booking goal, with no definition of \"healthcare\" and no stated reason",
+      "summary": "Google's help page says \"Google Ads doesn't allow appointment booking links or goals for healthcare campaigns.\" The goal bundles Partner Bookings, website tag and Call From Ads (where a call counts as a booking once it passes a minimum duration, with no check an appointment was made) and unlocks Book/Schedule/Reserve buttons. Undated, live since at least 28 August. No rationale, no regulator named, no vertical defined - while Zocdoc, CVS MinuteClinic, Mount Sinai and Ascension sit on Google's own 531-entry partner list.",
+      "url": "https://ppc.land/google-ads-bans-healthcare-campaigns-from-its-appointment-booking-goal/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "\"Performance Max breaks 10x more often since August\" - ANECDOTAL CLAIM, NOT A MEASURED FINDING",
+      "summary": "Benjamin Wenner posted on LinkedIn: \"Before: 1-2 campaigns a quarter. Last month alone: 5.\" The failure is spend shifting out of Shopping into Display and YouTube on campaigns with clean feeds and stable budgets, €10-500/day. He discloses no account count, so no failure rate exists; ppc.land's arithmetic puts the multiple between 7.5x and 15x. Google did not respond. The corroboration around it is real: Channable data on ~€1.38bn of European spend shows ROAS down 46% on PMax and 43% on Standard Shopping year on year with CPCs up 15%.",
+      "url": "https://ppc.land/googles-automated-campaigns-break-10x-more-often-since-august-ppc-lead-says/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "80-plus countries' privacy regulators tell agent builders the law already applies - and the FTC abstains",
+      "summary": "The 48th Global Privacy Assembly (Brussels, 16-18 Nov, 130+ authorities from 80+ countries) adopted a Resolution on Privacy-protective Agentic AI. Its four operative paragraphs address organisations, not regulators, and cover both those who design agents and those who merely use them. No date is set for guidance. The US Federal Trade Commission abstained from adopting it. A companion PETs resolution urges deployment but says nothing about fines - pointed, since IAB Europe's 12 November guide argues PETs should be a mitigating factor. Next assembly: Nairobi 2027.",
+      "url": "https://ppc.land/global-privacy-assembly-tells-ai-agent-makers-privacy-law-already-applies/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "CNIL: 38 more sanctions, €302,800, roughly a dozen on cookies - and not one name published",
+      "summary": "CNIL's 17 November notice covers 38 simplified-procedure sanctions June-October 2026, 23 triggered by complaints, taking 2026 to 61. About a dozen on cookies (Art. 82): banners omitting purposes, identity or how to refuse; cookies set before any action or after refusal; advertising cookies named as non-exempt. Six on commercial prospecting (Art. L34-5 CPCE, Art. 6 GDPR), including data passed to partners without valid consent and contest forms bundling consent. About a dozen on security (Art. 32). None named - CNIL says the law forbids it (Art. 22-1). Average fine ~€7,968, up from ~€5,815 in July.",
+      "url": "https://ppc.land/cnils-38-new-penalties-add-up-to-eur302-800-with-every-name-withheld/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Shopify's president puts agent sales up 3.3x on Black Friday - the same multiple the company gave on 3 November, for a different metric, with no base either time",
+      "summary": "Harley Finkelstein told CNBC's Squawk Box that sales through AI shopping agents were up \"about 3.3 times\" year on year. That is the identical figure Shopify published on 3 November, where it described orders from AI search as having grown 3.3x \"from a base it described as small and did not quantify\". The article does not resolve whether this is new data or a restatement. No absolute figure, no denominator, no attribution window, no list of which agents are counted. Live readings: ~$2.3m sales per minute, ~27,000 orders per minute, ~$113 average cart - against Shopify's own 2025 peak of $5.1m a minute.",
+      "url": "https://ppc.land/shopifys-president-puts-ai-agent-sales-up-3-3x-as-black-friday-opens/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Snap's $2,195 Specs begin shipping to preorder customers",
+      "summary": "Snap updated its FAQ around Thanksgiving to say Specs preorders are now shipping, with customers emailed a limited window to pay the remaining balance as units become available. New orders now wait until early 2027.",
+      "url": "https://vr.org/articles/snap-specs-starting-to-ship-preorders-new-orders-early-2027",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Pico sets December 2 launch event for Space Pro",
+      "summary": "A notice on Pico's Chinese community forum confirms a launch event on Dec 2 (10:30pm PT Dec 1), where pricing and offers for the Space Pro headset are expected.",
+      "url": "https://vr.org/pico-space-pro",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Bigscreen's Halo Mount reaches full production, but some preorders slip to January",
+      "summary": "The $180 tracking accessory is shipping thousands of units weekly; most preorders ship by year end, a small number slip to early January.",
+      "url": "https://vr.org/articles/bigscreen-halo-mount-180-full-production-preorders-slip-early-january-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Virtuix delays Marine Corps VR trainer amid cash crunch",
+      "summary": "Its four-person \"Fireteam\" trainer slips to early 2027; latest filing shows under $5M cash, a going-concern warning, and a second Nasdaq compliance notice.",
+      "url": "https://vr.org/articles/virtuix-fireteam-trainer-quantico-early-2027-10-q-cash-5-million-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Quest Virtual Display gains camera, mic and wired USB streaming",
+      "summary": "Meta and Microsoft upgraded Quest's Virtual Display streaming with camera/mic forwarding and wired USB input/output, pitched as a workaround for restrictive hotel/conference Wi-Fi.",
+      "url": "https://www.uploadvr.com/quests-virtual-display-gets-camera-microphone-usb-input-upgrades/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "SteamVR beta adds chroma-key passthrough for Steam Link on Quest",
+      "summary": "A new 2.19.4 beta lets users mix a real-world background into streamed PC VR content.",
+      "url": "https://vr.org/articles/steamvr-2-19-4-beta-steam-link-quest-chroma-key-room-view-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Titanfall 2's VR mod adds official Steam Frame support, including finger tracking, as of its latest update",
+      "summary": "",
+      "url": "https://vr.org/titanfall-2-vr",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "German consumer group sues Meta over Ray-Ban smart glasses marketing",
+      "summary": "Germany's vzbv federation filed suit in Berlin arguing Ray-Ban Meta glasses advertising is misleading, part of a wider wave of scrutiny on camera-glasses marketing.",
+      "url": "https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban",
+      "source": "vzbv.de"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Dutch court weighs pulling Ray-Ban Meta glasses from shelves",
+      "summary": "An Amsterdam court heard arguments that the glasses should be pulled over covert-recording concerns; Meta pushed back; ruling expected by Dec 24.",
+      "url": "https://nos.nl/artikel/2641106-rechter-beslist-over-verbod-op-meta-bril-vanwege-misbruik-met-stiekem-filmen",
+      "source": "nos.nl"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Senators' deadline passes without public answer from Meta on camera glasses",
+      "summary": "Wyden and Markey's Nov 25 deadline for answers on camera-glasses privacy passed with no published response yet.",
+      "url": "https://vr.org/articles/wyden-markey-meta-camera-glasses-letter-november-25-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "UK government declines to back blanket ban on recording smart glasses, calling it disproportionate, in response to a public petition",
+      "summary": "",
+      "url": "https://petition.parliament.uk/petitions/769206",
+      "source": "petition.parliament.uk"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Meta and Pico both wrap AI-themed developer contests",
+      "summary": "Meta's $1M VR Start competition closed with 2,105 entries (vs. 655 last year); Pico's $50k \"Build with AI\" contest gave its Kotlin-track winner double the Unity-track prize.",
+      "url": "https://vr.org/articles/meta-vr-start-competition-2105-entries-20-prizes-one-in-three-web-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Walkabout Mini Golf drops future content for Pico",
+      "summary": "Developer Mighty Coconut says Pico's QA/release costs now outpace the revenue it generates — a notable signal on the platform's standing with third-party studios.",
+      "url": "https://www.uploadvr.com/walkabout-mini-golf-valhalla-splash-dlc-drops-next-week/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "New releases: Sunstone of Time (Aztec puzzle adventure, Quest/Steam, $14.99) and Pinball FX VR (PS VR2, three tables, $9.99, no cross-save)",
+      "summary": "",
+      "url": "https://store.steampowered.com/app/4116400/",
+      "source": "store.steampowered.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "AI-driven VR game \"Fabula Rasa\" set for December 3 launch on Quest, featuring AI-driven townsfolk powered by Claude and ChatGPT — a notable crossover of generative AI and VR game design",
+      "summary": "",
+      "url": "https://vr.org/articles/fabula-rasa-ai-townsfolk-claude-chatgpt-quest-december-3-2026",
+      "source": "vr.org"
+    }
+  ]
+}

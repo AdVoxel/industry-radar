@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-17",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Taboola completes the Dianomi takeover: GBP19m upfront, up to GBP27m with an earnout that may pay nothing",
+      "summary": "",
+      "url": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Perion's first results since agreeing to the Affle sale: revenue down 18%, all guidance withdrawn (UPDATE)",
+      "summary": "",
+      "url": "https://ppc.land/perion-revenue-drops-18-in-its-first-results-since-the-affle-deal/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Arielle Garcia joins DecryptAds as COO, and the product is now a supply-chain alerting service",
+      "summary": "",
+      "url": "https://www.adexchanger.com/programmatic/ad-tech-is-getting-better-at-fixing-its-flaws-instead-of-just-calling-them-out-says-decryptads-new-coo-arielle-garcia/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon rewrote its ad rulebook overnight: housing targeting gutted, claims evidence aged to 24 months, animal imagery restricted - and no effective date anywhere",
+      "summary": "",
+      "url": "https://ppc.land/amazon-blocks-zip-code-targeting-for-housing-ads-in-us-canada-eu-and-uk/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "YouTube's video A/B test: two or three cuts, judged on retention not CTR, and the creator has seven days to pick",
+      "summary": "",
+      "url": "https://ppc.land/youtubes-video-tests-will-give-creators-seven-days-to-pick-a-winning-cut/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Six seconds can now count as a watched video ad on Meta",
+      "summary": "",
+      "url": "https://ppc.land/six-seconds-can-now-count-as-a-watched-video-ad-on-meta/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "YouTube is adding estimated TV co-viewers to public view counts - one playback can now be several views",
+      "summary": "",
+      "url": "https://ppc.land/youtube-adds-estimated-tv-co-viewers-to-public-view-counts/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google starts honouring Global Privacy Control in Louisiana and Vermont today - 13 months before Vermont's law applies",
+      "summary": "",
+      "url": "https://ppc.land/google-to-honor-browser-opt-out-signals-in-louisiana-and-vermont-from-nov-17/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "ChatGPT now puts external links in roughly half of chats, and 63% of those URLs are not among the chat's cited sources (single-researcher study, unreplicated)",
+      "summary": "",
+      "url": "https://ppc.land/chatgpt-links-to-websites-in-nearly-half-of-chats-up-from-10-peec-ai-finds/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Apple reaffirms commitment to visionOS and spatial computing",
+      "summary": "At a developer-focused \"Meet with Apple\" session, Apple's Yuri Imoto said the company remains \"very committed\" to visionOS, citing growth in healthcare, education, training, and immersive film. The comments address spatial computing broadly rather than confirming new Vision Pro hardware; one unconfirmed analyst report suggests Vision Pro 2 could slip to 2028-2029 as Apple prioritizes smart glasses.",
+      "url": "https://roadtovr.com/apple-still-committed-visionos-platform-vision-pro/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Android XR adds spatial container support for multi-engine apps",
+      "summary": "Devices with Spatial API Level 4+ can now blend Jetpack Compose UI, 2D Android views, and 3D content from Unity, Godot, or native OpenXR in one bounded volume. The NBA app is an early adopter via a volumetric \"Court View\" feature. Currently Full Space-only, leaving Android XR behind visionOS and Pico OS 6 on full spatial multitasking.",
+      "url": "https://www.uploadvr.com/android-xr-gets-spatial-container-support-to-enable-multi-engine-apps/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "World Labs opens its Atlas world model to everyone",
+      "summary": "The AI world model is now public with four tools: Viewfinder (rebuilds 3D scenes from photos), Chisel (scene building/grayboxing), Splats to Mesh, and Relight, plus a developer API generating Blender-compatible splat files.",
+      "url": "https://radiancefields.com/world-labs-opens-atlas-world-model-to-everyone",
+      "source": "radiancefields.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "FunFitLand adds multiplayer to all workouts",
+      "summary": "The Quest fitness app now supports multiplayer across CombatFit, GrooveFit, SwingFit, FlowFit, and its Space environment.",
+      "url": "https://www.uploadvr.com/funfitland-added-multiplayer-workouts/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Mothergunship: Forge launches on PlayStation VR2",
+      "summary": "Now on PS VR2 at 120fps with two-player co-op, following its earlier Quest and SteamVR launch.",
+      "url": "https://www.uploadvr.com/mothergunship-forge-is-available-now-on-playstation-vr2/",
+      "source": "uploadvr.com"
+    }
+  ]
+}

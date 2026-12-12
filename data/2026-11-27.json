@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-27",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "EXTE reaches Google Open Bidding and names not one format",
+      "summary": "EXTE's demand is now available through Google Open Bidding via Ad Manager 360 and AdMob. No formats, markets, publishers or figures are named.",
+      "url": "https://www.exchangewire.com/blog/2026/11/26/exte-is-now-available-through-google-open-bidding-2/",
+      "source": "ExchangeWire"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Xapads adds HUMAN's post-bid fraud sensor to its CTV supply, fraud only, viewability untouched",
+      "summary": "Xapads integrates HUMAN's Ad Fraud Sensor across CTV, video and mobile inventory. Post-bid only, with no accreditation named.",
+      "url": "https://www.exchangewire.com/blog/2026/11/26/xapads-expands-ctv-media-quality-transparency-with-human-security-integration/",
+      "source": "ExchangeWire"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "IAB Europe tells publishers an agent visit is not a human impression and must stay out of billable counts",
+      "summary": "The \"Publisher Playbook for the Agentic Web\" sets out a 90-day plan in three phases.",
+      "url": "https://ppc.land/iab-europe-gives-publishers-a-90-day-plan-for-ai-bots-deals-and-ads/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Cloudflare ships an agent search surface with no ad slot, no tracking script and no impression in it",
+      "summary": "",
+      "url": "https://ppc.land/cloudflare-lets-websites-switch-on-a-search-box-built-for-ai-agents/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Brands are each building a private score for creator content because no shared one exists",
+      "summary": "",
+      "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "IAB Australia publishes 47 pages arguing most of what the industry calls proof isn't",
+      "summary": "",
+      "url": "https://ppc.land/iab-australia-without-a-control-group-ad-results-dont-prove-the-ad-worked/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Buyers pay more for an in-app request carrying a device ID, and nobody will say how much more",
+      "summary": "",
+      "url": "https://ppc.land/buyers-bid-more-on-app-ads-with-a-device-id-in-3-of-4-regions-blasto-finds/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "IP addresses have stopped being a location: 51Degrees puts numbers on it and sells the fix",
+      "summary": "Vendor-authored contribution.",
+      "url": "https://www.exchangewire.com/blog/2026/11/26/ip-addresses-are-no-longer-useful-for-precise-location-at-scale/",
+      "source": "ExchangeWire"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Hong Kong startup unveils $799 \"Vision Pro-style\" AR glasses",
+      "summary": "Savage Technology announced the Orrorin Glasses on Nov 25: a 45g frame with full-color displays for both eyes and pinch-based gesture control inspired by Vision Pro, reservable with a $29 deposit (shipping est. March-July 2027). No positional tracking, and a follow-up report flagged that Savage's privacy policy doesn't address the eye-tracking, motion, or mic data its sensors could capture.",
+      "url": "https://www.macrumors.com/2026/11/25/smart-glasses-promise-vision-pro-style-controls/",
+      "source": "macrumors.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Miru and Biel to develop electrochromic lenses for AR glasses",
+      "summary": "Partnership announced Nov 25 to build dimmable electrochromic lens tech for AR headsets, tackling outdoor-readability — a persistent AR hardware hurdle.",
+      "url": "https://www.auganix.org/ar-news-miru-biel-electrochromic-lenses-ar-glasses/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Virtuix unveils four-person VR infantry trainer for the Marine Corps",
+      "summary": "Nov 26: a multi-user \"Fireteam Trainer\" combat sim, extending Virtuix's omnidirectional-treadmill business into military training.",
+      "url": "https://www.auganix.org/vr-news-virtuix-infantry-fireteam-trainer-us-marine-corps/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Meta upgrades Quest's Virtual Display with camera, mic, USB and input support",
+      "summary": "Adds camera/mic passthrough, USB device support, and expanded input options to Quest's virtual-monitor mode.",
+      "url": "https://www.uploadvr.com/quests-virtual-display-gets-camera-microphone-usb-input-upgrades/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "VR Forever Awards returns in December with a 220+ game Steam festival",
+      "summary": "A dedicated SteamVR festival spotlighting 220+ VR titles, aimed at discovery in Steam's crowded VR catalog.",
+      "url": "https://www.uploadvr.com/vr-forever-awards-returns-in-december-along-with-a-vr-steam-festival/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "PSVR2 Souls-like \"Grimlord\" launches with a Definitive Edition update",
+      "summary": "Released on PlayStation VR2 bundled with launch-day Definitive Edition content.",
+      "url": "https://www.uploadvr.com/vr-souls-like-grimlord-launches-on-playstation-vr2-with-the-definitive-edition-update/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Walkabout Mini Golf's Valhalla Splash course arrives Dec 3 — without PICO support",
+      "summary": "Mighty Coconut's next course DLC launches Dec 3; PICO owners won't get the new holes at launch.",
+      "url": "https://www.uploadvr.com/walkabout-mini-golf-valhalla-splash-dlc-drops-next-week/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Real VR Fishing brings back its Winter Shark Frenzy event",
+      "summary": "Seasonal live event returns with a community \"White Megalodon\" boss hunt.",
+      "url": "https://www.uploadvr.com/real-vr-fishing-winter-shark-frenzy-event-kicks-off-today/",
+      "source": "uploadvr.com"
+    }
+  ]
+}

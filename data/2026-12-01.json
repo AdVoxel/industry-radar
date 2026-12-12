@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Awin buys Upfluence, and the stated reason is that affiliate-influencer attribution \"is a mess\"",
+      "summary": "Terms undisclosed; ~100 Upfluence staff join Awin's 1,500. CEO Adam Ross frames it as reporting consolidation. Not disclosed: price, Awin's owner, Upfluence revenue, close date.",
+      "url": "https://www.adexchanger.com/commerce/awin-acquires-upfluence-as-affiliate-marketing-converges-on-the-creator-economy/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "EscalaX opens i-LAB in Madrid (PRESS RELEASE)",
+      "summary": "Innovation unit, no product, funding, headcount or timeline disclosed. CEO Ana Garcia Castro.",
+      "url": "https://www.exchangewire.com/blog/2026/11/30/escalax-lanza-i-lab-su-nueva-unidad-de-innovacion-en-publicidad-digital/",
+      "source": "exchangewire.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Meta's Muse opens in the UK against 15 named retailers - and publishes no ad format, no creative spec and no metric",
+      "summary": "Live 24 Nov. Partners include Sainsbury's, Ocado, M&S, ASOS, Currys, Argos, easyJet, Trainline. Meta says Muse data is not shared with its advertising systems.",
+      "url": "https://ppc.land/metas-muse-reaches-the-uk-with-15-partners-from-marks-spencer-to-easyjet/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Tidal bans wholly AI-generated tracks from 9 December - they are 43% of everything distributors now deliver",
+      "summary": "Over 60% on 6 Nov alone. 27m tagged AI tracks = 6.3% of catalogue, 96% with zero streams. Detection by Ircam Amplify (vendor claims unverified).",
+      "url": "https://ppc.land/tidal-bans-fully-ai-made-songs-as-they-hit-43-of-new-uploads/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "HFSS rules have changed what supermarket Christmas ads do - but the evidence is modelled, not measured (VENDOR PRESS RELEASE)",
+      "summary": "DAIVID: craving down 22%, joy up 27%, correct brand recall 74.9% to 71.1%, CES 6.45 the lowest of three years. Figures are model predictions, no sample size or significance given.",
+      "url": "https://www.exchangewire.com/blog/2026/11/30/supermarket-christmas-ads-make-viewers-22-less-hungry-in-first-christmas-under-hfss-rules/",
+      "source": "exchangewire.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "AI agents grew faster than humans on Black Friday, and fastest of all at the checkout",
+      "summary": "Agent traffic +47%, human +28%, other bots flat; agent cart/checkout requests +77%. Muse = 53% of all agent traffic, ChatGPT = 95% of AI-assistant-referred shopping sessions. DataDome sells bot management; sample size, countries and baseline dates not stated.",
+      "url": "https://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Two cookie-rejection class actions in a fortnight, same firm",
+      "summary": "Schmitt v. AccuWeather (M.D. Pa., 17 Nov) and Pearson v. Royal Caribbean (S.D. Cal., 16 Nov), both by Levi & Korsinsky, six identical counts. In Royal Caribbean the only post-refusal allegation reads, in the filed text, \"[PLACEHOLDER: WHAT THE BAZAARVOICE COOKIES DID AFTER PLAINTIFFS DECLINED]\". Unconfirmed - dockets not fetched.",
+      "url": "https://ppc.land/accuweather-faces-lawsuit-claiming-it-tracked-visitors-who-rejected-cookies/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "IAB Europe debated whether CTV is digital or television, and will not say who won",
+      "summary": "Vote taken before and after on 18 Nov; no percentage, split or winner published. Its CTV Measurement Framework (1 Oct, 16 metrics) files attention under \"Performance and outcome\" in tension with MRC guidance that attention should not measure outcomes.",
+      "url": "https://ppc.land/is-connected-tv-digital-or-television-iab-europes-debate-vote-stays-close/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "The buy side's verdict on the MMM revival: useful, backward-looking, not enough (25 Nov, outside the 72-hour window)",
+      "summary": "Carat US and Omnicom Media Group buyers on \"dead reach\", attention data and the need for standardised cross-channel measurement. No figures in the piece.",
+      "url": "https://www.adexchanger.com/tv/what-does-performance-actually-mean-for-tv-buyers-weigh-in/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Pico Space Pro launches Wednesday amid pre-release leaks",
+      "summary": "Pico's next headset officially launches this Wednesday, December 2. Ahead of launch, leaked renders surfaced via a Muse Design Awards listing showing a sleek, Vision Pro-like form factor, and a Geekbench listing pointed to a compute puck built around a Snapdragon 8 Elite Gen 5 with 16GB RAM. Pico has already filed a DMCA takedown against the original leak post.",
+      "url": "https://roadtovr.com/pico-space-pro-vr-image-leak-dec-2026/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Acer launches 172-inch AR viewing glasses in South Korea",
+      "summary": "Acer's GR100F AR glasses are now on sale in South Korea: a 69-gram pair with no camera and no voice assistant, built purely for projecting up to a 172-inch virtual screen for content viewing on the go.",
+      "url": "https://www.invenglobal.com/articles/29190/acer-launches-172-inch-ar-glasses-gr100f-in-south-korea",
+      "source": "invenglobal.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Varjo files for Helsinki IPO",
+      "summary": "Finnish headset maker Varjo has filed to list on Nasdaq First North in Helsinki, targeting roughly $40.4 million to fund training-technology development and international expansion.",
+      "url": "https://afm.aero/finlands-varjo-targets-usdollar404-million-ipo-to-fund-training-technology-development-and-international-growth",
+      "source": "afm.aero"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Somnium Space unveils Dreamport mods platform",
+      "summary": "Somnium Space announced Dreamport, pairing an SDK (for developers/modders to hook external apps into Somnium Space) with a PC launcher surfacing compatible modded titles — including Half-Life: Alyx and Titanfall 2 — playable from inside Somnium while keeping your avatar and friends list. Launches December 17; Flat2VR has committed to publishing further titles on the platform.",
+      "url": "https://skarredghost.com/2026/11/29/somnium-space-dreamport-vr-mods/",
+      "source": "skarredghost.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Kickstarter launches for brain/facial-tracking VR accessory",
+      "summary": "Startup PiEEG launched a Kickstarter for a Quest facemask accessory reading facial micro-movements and brain activity to drive avatar expression in social VR apps like VRChat. Pre-assembled Quest 3 version runs about $650; the campaign has already cleared its funding goal.",
+      "url": "https://roadtovr.com/quest-accessory-bci-brain-activity-avatar-control/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Dutch court weighs halting Meta smart glasses sales over privacy",
+      "summary": "Consumentenbond and allied consumer groups have asked an Amsterdam court to block nationwide sales of Meta's Ray-Ban/EssilorLuxottica smart glasses, arguing the camera-equipped glasses can record bystanders without consent and that Meta cannot guarantee compliance with Dutch privacy law. A ruling is pending — relevant for any ad/media business weighing wearable-camera data and consent.",
+      "url": "https://bworldonline.com/technology/2026/11/27/797243/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns/",
+      "source": "bworldonline.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "VR Souls-like Grimlord launches on PSVR2",
+      "summary": "Grimlord, a Souls-like VR action game, launched on PlayStation VR2 alongside a \"Definitive Edition\" update bundling community-requested fixes.",
+      "url": "https://www.uploadvr.com/vr-souls-like-grimlord-launches-on-playstation-vr2-with-the-definitive-edition-update/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Zero Latency opens new Jumanji free-roam experience",
+      "summary": "Location-based VR operator Zero Latency opened a new free-roam attraction, Jumanji: The Lost Levels, at its venues.",
+      "url": "https://www.uploadvr.com/enter-jumanji-and-take-on-the-lost-levels-at-zero-latency/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Fan mod turns Ocarina of Time into a first-person VR adventure",
+      "summary": "A community-built mod ports The Legend of Zelda: Ocarina of Time into a playable first-person VR experience.",
+      "url": "https://roadtovr.com/zelda-ocarina-of-time-remake-vr-hack/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "Vection Technologies to acquire zSpace, entering the US market",
+      "summary": "Australian XR firm Vection Technologies (ASX: VR1) agreed to acquire US classroom-tech company zSpace for about $9.5 million, paid mostly in stock — marking its entry into the US market and expanding its enterprise/education XR software business.",
+      "url": "https://www.sharecafe.com.au/2026/11/25/vection-technologies-enters-us-market-with-strategic-acquisition-of-zspace-inc/",
+      "source": "sharecafe.com.au"
+    }
+  ]
+}

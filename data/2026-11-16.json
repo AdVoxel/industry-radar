@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-16",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "A Trade Desk CRO has gone to a creator marketplace, and his pitch is that creator spend becomes a performance line item",
+      "summary": "Jed Dederick - The Trade Desk's long-time CRO, and an expert witness in the DOJ's publisher ad tech case against Google - started this month as CRO of ShopMy, a marketplace connecting brands to approved creators on a brand subscription plus creator commission model. He claims $1.9bn GMV (company-provided, unverified) and argues creator relationships convert well but \"haven't had real scale or measurability\". No funding or valuation disclosed, and he names no brand-safety verification partner.",
+      "url": "https://www.adexchanger.com/commerce/why-trade-desk-veteran-jed-dederick-joined-the-startup-shopmy-to-sell-creator-marketing/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon opens Sponsored Products inside Audible - no opt-in, no separate bid, and the clicks are free during beta",
+      "summary": "Audiobook campaigns in the US now serve inside Audible automatically on existing bids and targeting. No Audible campaign type, no separate budget, no bid adjustment, no stated opt-out. Audible serving is free for the beta, no end date announced.",
+      "url": "https://ppc.land/amazon-puts-sponsored-products-ads-inside-audible-free-during-beta/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Some YouTube ads now say \"Next\" instead of \"Skip\" - UNCONFIRMED",
+      "summary": "Screenshots since 6 Nov show the skip control relabelled \"Next\" with a \"Fewer interruptions after this break\" line. Google has announced nothing and its own documentation still describes a skip after five seconds. Nobody can say whether a \"Next\" tap is recorded as a skip or whether billing changes - and skip rate feeds most creative-effectiveness reporting.",
+      "url": "https://ppc.land/youtube-drops-the-word-skip-from-some-ad-buttons-in-favour-of-next/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "TikTok adds a \"Premier Creative Partner\" tier - and the route to it runs through TikTok One",
+      "summary": "Partners qualify by using TikTok's own creative suite via first-party access or API. No thresholds, spend minimums, markets or review process published.",
+      "url": "https://ppc.land/tiktok-ties-its-new-premier-creator-partner-badge-to-tiktok-one/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "UPDATE - Amazon's DVA+ reaches six more countries, Ireland the only genuinely new one",
+      "summary": "Belgium, Poland, Ireland, Singapore, Egypt, South Africa; five were already announced for Amazon DSP on 25 September in near-identical wording. Mostly a rename: the console screenshot still shows an Amazon DSP header. GA across 35 markets still targeted at Q1 2027.",
+      "url": "https://ppc.land/amazon-advertisers-in-ireland-and-five-other-countries-get-dva/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "The IAB publishes the first rulebook for claiming credit when AI shapes or makes the purchase",
+      "summary": "Released 12 Nov: the AI-Era Attribution Blueprint, 25 pages, voluntary, from a working group led by Caroline Giegerich. No percentage credit. Every conversion gets one label - Human-Owned, AI-Assisted (AI-Influenced / AI-Recommended) or AI-Executed (specific / open instruction) - and that label decides who holds the single decision claim, who holds a contributory claim, and what evidence each needs. Incrementality and holdout testing is the named standard for AI-Influenced claims. \"A claim is not credit; it is the right to be evaluated for credit.\" On agents: \"The execution is a service, not an influence\" - executing a purchase earns no claim. The IAB states plainly that four things are unprovable today: whether AI shaped decision or only intent; whether a paid relationship influenced a recommendation; conversions leaving no signal; publisher contributory claims. Figures: 45% of buyers call comparing AI and traditional journeys their top measurement challenge, 44% use branded search and direct as a proxy; Similarweb found only 8.8% of AI-influenced visits came from the AI itself, 55.9% credited to search. The catch: the disclosures fall on the AI platforms, and none of OpenAI, Google, Amazon, Meta, Perplexity or Anthropic is among the 16 named contributors. No auditor, no certification, no threshold, no timetable.",
+      "url": "https://www.iab.com/news/iab-releases-ai-era-attribution-blueprint/",
+      "source": "iab.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "A new Google parameter shows when an \"exact match\" click was actually AI Max",
+      "summary": "{search_term_matchtype} reports the match type of the search term, not the keyword, with a new value \"a\" for AI Max expansions and keywordless matches. The old {matchtype} reported those as \"e\", so downstream analytics has been silently mislabelling them. Smarter Ecommerce measured AI Max expansions at nearly 29% of exact-match keyword impressions by July 2026 across 383 million EMEA impressions. No date, no change note, no announcement. Search campaigns only.",
+      "url": "https://ppc.land/googles-new-parameter-shows-when-an-exact-click-was-really-ai-max/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Performance Max gains household-income exclusions in beta - and no European market is on Google's list",
+      "summary": "\"Select advertisers in beta\", usual brackets. The page contradicts itself a few lines later, carries no date and names no countries; Google's demographic-targeting page lists household income for PMax in 20 markets across the Americas, APAC and the Middle East, none European. Income is Google's estimate, and its own advice for regulatory use cases is to also exclude \"Unknown\", which it warns cuts reach considerably.",
+      "url": "https://ppc.land/google-opens-pmax-household-income-exclusions-to-select-advertisers/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "India opens consent-manager registration - a licensed intermediary layer between users and every advertiser operating there",
+      "summary": "MeitY's framework took effect 13 Nov. Registrants must be incorporated in India, hold net worth of at least 2 crore rupees, meet nine conditions including independent certification, keep consent records seven years, and may not read the data they route. Unlike a GDPR-era CMP, consent arrives through a registered supervised third party. The Data Protection Board still has no appointed members; the Kerala High Court expected it functional around 2 December. Data Fiduciary obligations bite 13 May 2027.",
+      "url": "https://ppc.land/india-opens-consent-manager-registration-with-a-2-crore-net-worth-floor/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Apple targets WWDC 2027 for first smart glasses",
+      "summary": "Per Bloomberg's Mark Gurman, Apple plans to unveil code-named \"N50\" smart glasses at WWDC June 2027, shipping by year end. No AR display in the first model — interaction runs through Siri via the cameras. Requires a recent iPhone; no Android support.",
+      "url": "https://www.macrumors.com/2026/11/15/apple-smart-glasses-hinge-on-siri/",
+      "source": "macrumors.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Google and Samsung open pre-orders for Android XR \"Intelligent Eyewear\"",
+      "summary": "Retailed via Warby Parker (from $395) and Gentle Monster (from $449). Snapdragon AR1 Gen 1, 12MP camera, 9-hr battery, \"Hey Gemini\" voice control. Ships December 10.",
+      "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+      "source": "9to5google.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Pico Space Pro reportedly targeting December 2 launch — unconfirmed",
+      "summary": "Chinese outlet VRAR World reports the date; Pico hasn't confirmed it. US reseller Knoxlabs pulled its enterprise listing ($2,899) at Pico's request.",
+      "url": "https://vr.org/articles/pico-space-pro-december-2-launch-report-knoxlabs-listing-pulled-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Blackmagic announces ambisonic microphone for Apple Vision Pro",
+      "summary": "A 108-mic array with onboard processing that outputs spatial audio directly usable in Apple immersive content.",
+      "url": "https://roadtovr.com/blackmagic-ambisonic-mic-vision-pro/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Apple reaffirms visionOS commitment amid hardware lull",
+      "summary": "At a developer session, Apple's Spatial Computing team called itself \"very committed\" to the platform, citing growth in surgical, healthcare, education and immersive-film use. A Vision Pro 2 may slip to 2028-29; smart glasses are the nearer-term priority.",
+      "url": "https://roadtovr.com/apple-still-committed-visionos-platform-vision-pro/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Meta reportedly rebranding Horizon+ to \"Meta VR+,\" adding 3D films",
+      "summary": "Spotted in the HorizonOS 2.10 rollout: a shift from a games-only subscription toward licensed 3D film content (Guardians of the Galaxy Vol. 3, Project Hail Mary), aimed at owners of Meta's new VR Glasses.",
+      "url": "https://roadtovr.com/meta-rebrand-horizon-plus-meta-vr-glasses/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Gentle Monster's Android XR launch campaign fronted by Joaquin Phoenix",
+      "summary": "December-launch smart glasses (with Samsung/Google) backed by a short film starring Phoenix, directed by Jonathan Glazer (The Zone of Interest), releasing mid-November. Teaser hints at real-time translation as a headline feature.",
+      "url": "https://roadtovr.com/gentle-monster-android-xr-joaquin-phoenix-trailer/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Audi's F1 team releases free branded documentary on Apple Vision Pro",
+      "summary": "\"Entering Formula 1 Racing,\" a 13-minute immersive doc on the Audi Revolut F1 Team, is free on the Fovii app — made with Emmy-winning studio TARGO in direct collaboration with the team.",
+      "url": "https://www.uploadvr.com/6af314c933c4610001083e4d/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Meta: Quest in-app purchases now outearn paid apps",
+      "summary": "For Jan-Sep 2026, in-app purchases overtook paid-app sales as Horizon Store's top revenue source. Meta says it has committed $120M+ to third-party titles in development, including games for the new Meta VR Glasses (due spring 2027).",
+      "url": "https://www.uploadvr.com/meta-quest-in-app-purchases-now-bring-more-revenue-than-paid-apps/",
+      "source": "uploadvr.com"
+    }
+  ]
+}

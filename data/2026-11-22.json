@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-22",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Ampersand hands its independent-agency business to Comcast and Spectrum Reach after unannounced layoffs",
+      "summary": "From 1 January the indie-agency business moves to Comcast Advertising and Spectrum Reach; Ampersand keeps holding companies and political. No terms disclosed. Buyers too small to stitch linear and streaming together now get two direct relationships and no common currency.",
+      "url": "https://www.adexchanger.com/tv-2/ampersand-is-offloading-its-indie-agency-business-to-comcast-and-spectrum-following-mass-layoffs/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "AppLovin's quiet new-zone freeze reaches Google Ad Manager too [UPDATE - logged 18 Nov]",
+      "summary": "MonetizeMore CEO Kean Graham reported 19 Nov that the block on new waterfall zones outside MAX covers Ad Manager as well as LevelPlay and AdMob. Existing lines serve, floors frozen. No AppLovin statement.",
+      "url": "https://ppc.land/applovin-blocks-new-ad-lines-in-google-ad-manager-too-monetizemore-ceo-says/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Four of the twenty reasons an Amazon deal stops bidding are creative faults - and you can only read them 14 days at a time",
+      "summary": "Creative size, type and duration mismatch plus ad-not-approved. Nine of twenty official fixes amount to loosening a control or spending more.",
+      "url": "https://ppc.land/twenty-ways-a-programmatic-deal-goes-quiet-on-amazon/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "A Bing search ad is now carrying a third party's satisfaction score as ad copy",
+      "summary": "A Zoro.com ad reads \"Overall Customer Satisfaction 9.3 out of 10 - Bizrate.com\". Not editable, account-level opt-out only, extension-level reporting only. Microsoft has not commented.",
+      "url": "https://ppc.land/bing-search-ads-show-zoros-9-3-out-of-10-bizrate-rating/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Merchant Center now says a sale \"should not exceed 30 days\" - or the badge may vanish",
+      "summary": "Affects strikethrough price and sale badge across Search, Shopping ads, free listings and local inventory ads. Uses \"should\" where neighbours use \"must\"; names no markets.",
+      "url": "https://ppc.land/merchant-center-sales-running-past-30-days-may-miss-googles-sale-badge/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "A like now stands in for five seconds of viewing - in engaged-view conversions and in billable views",
+      "summary": "Tapping like, comment or share on a Shorts ad now qualifies for Shorts engagements, Shorts TrueView views and EVC. Because TrueView views bill cost-per-view in Video View campaigns, a thumb tap is now a billable view. No effective date, no opt-out, no restatement policy.",
+      "url": "https://ppc.land/google-lets-a-like-stand-in-for-5-seconds-of-viewing-in-shorts-conversions/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "New phrase-match queries cost 28% more per lead, and the gap is conversion rate, not CPC",
+      "summary": "New Path Digital, ~49,900 keyword/search-term pairs, three lead-gen accounts. $209 per lead versus $163; click price flat at $16. No-shared-word queries rose from 2% to 9% of phrase volume. Nearly 43% of eligible search terms hidden.",
+      "url": "https://ppc.land/new-phrase-match-searches-cost-28-more-per-lead-new-path-digital-finds/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google Ads will now tell you a branded search is funnel progress - but not which campaign caused it",
+      "summary": "The pilot Customer Journey Insights card sorts signed-in users into Unaware/Aware/Consider/Act on a 30-day lookback. Google states its attribution \"does not differentiate which campaign is causing the reported stage movement\". No holdout, 8-day lag.",
+      "url": "https://ppc.land/google-ads-counts-a-branded-search-as-progress-in-a-new-journey-card/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "EU Advocate General: an ad-funded service that requires sign-up data cannot be called \"free\"",
+      "summary": "Case C-643/25, AG Laila Medina, opinion 19 Nov. \"Cost\" under point 20 of Annex I to the UCPD covers disclosure of personal data, unless processed exclusively to supply the service or meet legal obligations. Non-binding, no judgment date. GDPR compliance is no defence.",
+      "url": "https://ppc.land/free-at-a-price-eu-court-adviser-says-facebook-users-pay-in-data/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Valve's 512GB Steam Machine drops its waitlist",
+      "summary": "Valve now sells the 512GB Steam Machine directly to anyone, without the sign-up queue it previously required; the 2TB model remains waitlist-only for now.",
+      "url": "https://mixed-news.com/en/steam-machine-512gb-direct-orders-2tb-waitlist-closed/",
+      "source": "mixed-news.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "SteamVR beta sharpens Meta Quest streaming",
+      "summary": "A new SteamVR beta (2.19.4) improves streamed visual quality to Meta Quest headsets and fixes GPU selection on laptops that pair an integrated and a discrete graphics chip.",
+      "url": "https://mixed-news.com/en/steamvr-2194-beta-quest-streaming-gaming-laptop-gpu/",
+      "source": "mixed-news.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Steam Frame beta adds haptics and a \"room view\" mode",
+      "summary": "Valve's Steam Frame headset picked up a SteamOS beta with per-game controller vibration, a sharper streaming setting, and a chroma-key room view that lets players see their real surroundings mid-session.",
+      "url": "https://mixed-news.com/en/steam-frame-steamos-0510-beta-controller-haptics-streaming-sharpness/",
+      "source": "mixed-news.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Meta Quest adds 3D movie rentals and purchases",
+      "summary": "Quest's TV app now offers over 150 3D films to rent or buy in the US, including an exclusive run of Billie Eilish's concert film through year-end; Meta says the catalog will expand internationally alongside its Meta VR Glasses launch in 2027.",
+      "url": "https://www.uploadvr.com/quest-gets-3d-movie-rentals-purchases-in-the-us-including-billie-eilish-concert-film/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Meta begins pulling Worlds from the Horizon mobile app",
+      "summary": "Meta has started removing the Horizon Worlds section from its standalone mobile app, with reports suggesting the app may be rebranded as \"Meta VR\" as the company narrows its consumer focus.",
+      "url": "https://www.uploadvr.com/meta-begins-removing-worlds-from-the-horizon-mobile-app-may-rebrand-it-as-meta-vr/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "PICO launches a $50,000 \"Build with AI\" developer contest",
+      "summary": "PICO's new Space Program competition offers $50,000 in cash prizes to Android and Unity developers building AI-powered experiences for its headsets.",
+      "url": "https://www.auganix.org/xr-news-pico-build-with-ai-competition/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Gucci's immersive Vision Pro runway film goes live",
+      "summary": "Gucci released a free immersive recording of its Times Square runway show on its Apple Vision Pro app. UploadVR's review calls the production technically strong but says the surrounding marketing and viewing experience fall short of the brand's luxury positioning.",
+      "url": "https://www.uploadvr.com/guccis-vision-pro-runway-show-offers-immersive-access-but-the-luxury-experience-falls-short/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Snap opens Snapchat Lens creation to AI coding assistants",
+      "summary": "Snap's new Easy Lens CLI lets developers build Snapchat AR Lenses — a format widely used for branded AR advertising — with external AI coding tools such as Claude Code and Cursor, instead of Snap's own Lens Studio.",
+      "url": "https://newsroom.snap.com/introducing-easy-lens-cli",
+      "source": "newsroom.snap.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "The Game Awards names its 2026 Best VR/AR Game nominees",
+      "summary": "The Game Awards announced its shortlist of five nominees for Best VR/AR Game of 2026 ahead of next month's ceremony.",
+      "url": "https://roadtovr.com/game-awards-2026-best-vr-games/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "H3VR2 launches on Quest 3; PC VR version still to come",
+      "summary": "The sequel to the popular VR gun sandbox H3VR launched on Meta Quest 3, while players waiting for the SteamVR (PC) release will need to hold on longer.",
+      "url": "https://mixed-news.com/en/h3vr2-quest-3-launch-steamvr-release-wait/",
+      "source": "mixed-news.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "\"Project Hail Mary\" gets a mixed-reality movie tie-in",
+      "summary": "A mixed-reality companion experience built around the \"Project Hail Mary\" film, featuring its alien character Rocky, is now available on Quest as a promotional tie-in to the movie's release.",
+      "url": "https://mixed-news.com/en/project-hail-mary-quest-mixed-reality-rocky-out-now/",
+      "source": "mixed-news.com"
+    }
+  ]
+}

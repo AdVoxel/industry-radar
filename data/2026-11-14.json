@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-14",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "The EU's Digital Fairness Act proposal bans profiled advertising outright for minors and special-category data - and extends the DSA rule from large platforms to every trader",
+      "summary": "The Commission adopted COM(2026) 1100 final (2026/0356(COD)) on 11 November. Article 12 prohibits profiling-based ad targeting where the trader knows with reasonable certainty the consumer is a minor, or where GDPR Article 9(1) special-category data is used - and Recital 59 explicitly names \"providers of advertising services\" in the ad chain. It is a prohibition, not an opt-out, and covers personalised content suggestions, rankings and recommendations \"including in natural language systems\". Article 11 requires every commercial communication to be labelled, with 11(6) making brands and agencies responsible for influencer compliance. Article 26 requires AI shopping agents to make the consumer pick a confirmation setting on first use. Fines up to 6% of worldwide turnover. Entry into force 20 days after OJ publication, application 12 months later. The impact assessment's preferred option included \"vulnerability\" as a ground and the final Article 12 does not - that is the provision most likely to move in trilogue.",
+      "url": "https://ppc.land/eus-digital-fairness-act-would-let-brussels-fine-firms-up-to-6-of-turnover/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Industry response, 9 Nov letter signed by IAB Europe plus Alliance Digitale, BVDW and the IABs of Austria, Finland, Ireland, Italy, Poland, Portugal and Spain:",
+      "summary": "",
+      "url": "https://iabeurope.eu/the-european-digital-advertising-industry-calls-for-a-proportionate-digital-fairness-act/",
+      "source": "iabeurope.eu"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "A new ratio divides attentive seconds by grammes of CO2e - and direct buys beat programmatic on it",
+      "summary": "Ebiquity, Lumen Research and Net Zero Media published \"A Metric for Effective & Responsible Advertising\", introducing the Attention-to-Emissions (A/E) ratio: the attentive seconds an advertiser's media earns for every gramme of CO2e it emits. Ten UK advertisers, 2024-25 campaigns, Ad Net Zero's GMSF for emissions. Best advertiser earned 5x the attention per gramme of the worst; radio ~10x the cross-media average; print ~2.5x average emissions per pound; within digital, audio beat display and video and direct buys beat programmatic. Called \"directional, not buying advice\". No absolute A/E values, no published normalisation, radio attention modelled not eye-tracked, advertisers unnamed. Released during COP31. Published via ExchangeWire PressBox - a company announcement, not independent reporting.",
+      "url": "https://www.exchangewire.com/blog/2026/11/13/new-ratio-shows-how-much-attention-advertising-earns-for-every-gramme-of-carbon/",
+      "source": "exchangewire.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon's DVA+ caps automated campaigns at 20 products, and generates the missing ad formats itself",
+      "summary": "Amazon updated its DVA+ guide on 13 Nov. DVA+ - the simplified route that replaced Amazon DSP, in US closed beta since 29 September - now runs a five-step default flow limited to 20 products per campaign, with no stated rule for variations. The system builds recommended creative from the selected products, brand assets, landing page and goal, and \"DVA+ provides AI tools to generate missing ad formats\"; the advanced workspace auto-creates responsive ads for eligible ASINs, updatable mid-flight. Format selection is no longer a separate step. GA targeted Q1 2027 across 35 markets; from 1 January 2027 DVA display impressions on Amazon's store count only once on screen.",
+      "url": "https://ppc.land/amazon-caps-its-automated-dva-campaigns-at-20-products/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon will reject a Brand Store for the words \"Prime Day\" - including when they are baked into a hero image",
+      "summary": "A new support page bars Amazon trademarks, urgency copy, specific prices or savings, unprovable comparatives and unqualified \"free\" offers, and states that \"the rules cover text, images, page names, navigation tabs, and text inside images\". Prime Day text overlays on hero images are specifically prohibited; a rejection \"often points to content you missed, such as text inside a hero image\". Moderation 24 hours to 3 business days, submissions due 48 hours before start, trademark ban permanent. Flattened text inside creative is now a compliance surface.",
+      "url": "https://ppc.land/amazon-brand-stores-face-rejection-over-prime-day-wording-even-in-images/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Shopify's Campaign Autopilot charges per sale, takes the media risk itself - and has started moving outside ads",
+      "summary": "Merchants set a price per sale, optionally add a new-customer incentive or region/time controls, and Shopify runs agentic optimisation across Meta, Microsoft Advertising and Snapchat, with X in the pipeline, plus email and Shop app ads. VP Pradhan calls it a \"risk-free ad product\" - \"Shopify takes that media risk\". SEO optimisation was added in the past few weeks: \"That is our first foray, so to speak, outside of ads.\" Not disclosed: how creative is generated, how performance is measured, and the attribution method. A pay-per-sale product is an attribution claim before it is an ad product.",
+      "url": "https://www.adexchanger.com/commerce/shopifyautopilot/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Liftoff posts $237.5m and a $86.7m profit, and puts a price on mobile attention: seven cents an hour",
+      "summary": "Second-ever quarterly earnings; shares rose almost 25% overnight. Q3 revenue $237.5m (from $179.5m), profit $86.7m against a $5.7m loss a year earlier, capex $14m (~6% of revenue). CEO Jeremy Bondy: LLMs are \"lowering the barrier\" to building apps, new App Store apps in H1 2026 roughly doubled to about 560,000, AI search drains the open web and pushes businesses into their own apps. Bondy claims mobile app ads earn about seven cents per hour of attention, less than a sixth of TV - a bare figure with no source given, so treat it as a pitch. Liftoff is dropping separate Core Advertising reporting and has exited its mobile ad network and the GameRefinery toolkit; over half its business is now outside gaming.",
+      "url": "https://www.adexchanger.com/marketers/liftoff-sees-big-wins-ahead-for-mobile-as-ai-pushes-budgets-into-apps/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "MarkApp launches Shelf, selling \"share of the AI answer\" as a measurable number",
+      "summary": "MarkApp - behind the Harion DSP, Pantheon and MarkDash - launched Shelf, scoring a brand 0-100 on AI visibility and reporting its share of the AI answer against competitors by assistant, topic, place and language. Method disclosed: a fixed monthly panel of 50-100 real customer questions, each sent to each assistant through its official API, three times, with web search on, then reviewed for who is named, in what order, why and from which sources. Also flags inaccurate brand descriptions traced to their source answer and scores the site for AI SEO. Feeds activation through Harion. Not disclosed: which assistants, how the score is calculated, how questions are chosen, validation, pricing. ExchangeWire PressBox. Date conflict: page dated 13 Nov, body says the launch is \"today (14th November, 2026)\".",
+      "url": "https://www.exchangewire.com/blog/2026/11/13/markapp-launches-shelf-ai-visibility-analytics-that-measures-a-brands-share-of-the-ai-answer/",
+      "source": "exchangewire.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Google and Samsung launch Android XR smart glasses",
+      "summary": "Preorders opened Nov 12 for camera-equipped audio glasses built with Warby Parker ($395+) and Gentle Monster ($449-$489) frames, running Qualcomm's Snapdragon AR1 Gen 1 chip. General sale starts Dec 10 (US, plus South Korea for Gentle Monster). Features: \"Hey Gemini\" voice control, live translation, 9-hour battery.",
+      "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+      "source": "9to5google.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Pico Space Pro reportedly set for December 2",
+      "summary": "A Chinese outlet reported a Dec 2 launch for Pico's headset; Pico hasn't confirmed it. A US reseller pulled a $2,899 listing at Pico's request after a September launch event was canceled nine days out.",
+      "url": "https://vr.org/articles/pico-space-pro-december-2-launch-report-knoxlabs-listing-pulled-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "SteamOS beta adds passthrough for streamed PC VR",
+      "summary": "Valve's SteamOS 0.5.8 beta brings room passthrough to Steam Frame for streamed PC VR via OpenXR's alpha blend mode, demoed with X-Plane 12.",
+      "url": "https://vr.org/articles/steam-frame-steamos-0-5-8-beta-passthrough-pc-vr-openxr-alpha-blend-x-plane-12-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "In-app purchases now outearn premium sales on the Meta Store",
+      "summary": "Jan-Sep data shows in-app purchases surpassed premium app sales as the Meta Store's top revenue source for the first time — a continued shift to free-to-play/live-service on Quest.",
+      "url": "https://vr.org/articles/meta-in-app-purchases-out-earn-premium-quest-sales-first-time-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Senators press Meta on camera glasses privacy, Nov 25 deadline",
+      "summary": "Wyden and Markey sent Meta a letter citing \"serious privacy and safety risks\" from its AI smart glasses, including covert recording reports and contractor footage review. They're asking about access controls, camera-indicator safeguards, and bystander consent/deletion recourse — worth watching given the ad-industry stakes in wearable camera data. Meta must respond by Nov 25; the letter has no legal force.",
+      "url": "https://vr.org/articles/wyden-markey-meta-camera-glasses-letter-november-25-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Disney+ turns on 3D viewing for Meta Quest",
+      "summary": "Disney+ added 3D playback for Quest 3/3S at no extra cost — 60+ films in select countries, plus themed viewing environments (Tatooine, Avengers Tower, Monsters Inc.). Dolby Vision/Atmos support varies by region/plan.",
+      "url": "https://www.meta.com/blog/disney-plus-3d-content-immersive-environments-upgrade-launch/",
+      "source": "meta.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "IMAX names Meta VR Glasses its first certified VR device",
+      "summary": "An IMAX-branded app is planned for when Meta's VR Glasses launch in spring 2027.",
+      "url": "https://vr.org/articles/imax-enhanced-meta-vr-glasses-first-certified-vr-device-app-spring-2027",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Pixelworks certifies Meta devices for TrueCut Motion content",
+      "summary": "Meta VR hardware will be certified for films graded with Pixelworks' TrueCut Motion platform, part of a push for studio-grade color/motion standards on headsets.",
+      "url": "https://vr.org/articles/pixelworks-truecut-motion-meta-certification-378000-quarter-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Apple reaffirms visionOS commitment at immersive media session",
+      "summary": "Apple held a 5+ hour session for immersive media creators this week, says it remains committed to Vision Pro. Third-party live-broadcast tools expected early 2027.",
+      "url": "https://vr.org/articles/apple-live-immersive-partner-toolchain-early-2027-visionos-committed-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Hot Dogs, Horseshoes & Hand Grenades 2 launches on Quest",
+      "summary": "H3VR2 released on Quest for $39.99; PC version due H2 2027. Early reviews (Road to VR, UploadVR) are positive but note the humor won't land for everyone.",
+      "url": "https://www.uploadvr.com/hot-dogs-horseshoes-hand-grenades-2-review-some-sense-of-humor-required/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "PAYDAY: Aces High to make future heists free",
+      "summary": "Fast Travel Games says upcoming heists ship free starting with Coup De Grâce on Dec 14, after launching with five $2.99 store items. First major patch lands Nov 19.",
+      "url": "https://vr.org/articles/payday-aces-high-free-heists-coup-de-grace-december-14-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Skydance Games confirms layoffs after Paramount-Warner Bros. merger",
+      "summary": "Cuts hit Skydance's games division about a month after the Warner Bros. Discovery merger closed; reports cite at least 25 people affected. No title/team named. Studio credits include The Walking Dead: Saints & Sinners and Behemoth.",
+      "url": "https://www.thewrap.com/industry-news/business/skydance-games-layoffs-reorganization/",
+      "source": "thewrap.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Somnium Space returning to Steam in December",
+      "summary": "The social VR platform returns five years after Valve's crypto-policy changes forced its removal; its tip jar won't be part of the Steam build.",
+      "url": "https://vr.org/articles/somnium-space-steam-return-december-tip-jar-not-on-steam-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "In Death spinoff Siege of Heaven goes standalone",
+      "summary": "Superbright released In Death: Unchained's wave-survival mode as a standalone $11.99 Quest app; the mode stays free in the original game.",
+      "url": "https://vr.org/articles/in-death-siege-of-heaven-standalone-11-99-quest-superbright-2026",
+      "source": "vr.org"
+    }
+  ]
+}

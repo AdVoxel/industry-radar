@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-30",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Conde Nast signs a multi-year AI licensing deal with Meta - no terms, no word on attribution",
+      "summary": "Disclosed by former CEO Roger Lynch at an internal meeting of ~5,000 staff. Nothing disclosed: not titles, not training-vs-inference, not money, not term length, and nothing about attribution or measurement back to the publisher.",
+      "url": "https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/",
+      "source": "digiday.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Google's four publisher AI-licensing programmes mapped, and the payout numbers are brutal",
+      "summary": "The Information reported payouts from under $1,000 over several months to more than $1m a year - and for several small and mid-sized participants, under a tenth of 1% of ad revenue. Three of four programmes are invitation-only. Google has not said how the contribution payment is calculated.",
+      "url": "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/",
+      "source": "digiday.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "OpenAI describes how ChatGPT picks an ad: an LLM \"orchestrator\", a near-second-price auction, and almost nothing about measurement",
+      "summary": "A complete selection and auction mechanism is described, and not one ad format is specified and not one reporting metric is mentioned. Caveat: almost entirely OpenAI's own account, not independently verified.",
+      "url": "https://www.adexchanger.com/ai/how-openai-decides-which-chatgpt-ads-to-show-you/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "IAB publishes a guide to \"agentic audience discovery for video\" with no author, no working group and no methodology on the page",
+      "summary": "Part of Project Eidos; positions IAB Tech Lab's OpenProposal as the way to make seller-offer comparisons consistent. Explicitly a guide, not a standard. Dated 9 Nov - older than usual, but clean and never previously surfaced. Not the same as the OpenRTB \"Agentic Audiences\" extension; the names collide.",
+      "url": "https://www.iab.com/guidelines/ai-powered-video-outcomes-november-2026/",
+      "source": "iab.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "AI shopping agents bought an obviously fake listing 37% of the time",
+      "summary": "Nine models, 3,240 requests, 1,202 ended with the fake in the basket. Position bias is the real finding: 65% when listed first vs 34% elsewhere. Per-model spread enormous (Haiku 60%, Sonnet 57%, Opus zero). In 315 requests a model flagged the deal suspicious, 137 bought it anyway, and not one raised it with the shopper. Caveats: author's commercial status not stated; no confidence intervals, no replication.",
+      "url": "https://ppc.land/ai-shoppers-bought-a-fake-christmas-deal-37-of-the-time-no-hacks-finds/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "...and the same week, Dutch regulator ACM told holiday shoppers to ask an AI whether a webshop is safe - published 18 November, the same day as the study above",
+      "summary": "ACM hedges hard (\"AI can miss information or make mistakes\") and names no AI tool. Two institutions, same week, opposite conclusions.",
+      "url": "https://ppc.land/dutch-watchdog-acm-suggests-holiday-shoppers-ask-ai-if-a-webshop-is-safe/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Brazil orders Google to publish how many people its ads actually reach, or pay R$200,000 a day",
+      "summary": "Senacon interim measure: the Ads Transparency Center must show the period each ad ran, the estimated total people reached, the destination URL, and search/filter/sort by fields other than advertiser name. YouTube included. Ten days from notification. A regulator mandating reach disclosure as a consumer-protection remedy. Unconfirmed: ppc.land has not seen the dispatch text; no calendar deadline is computable; nothing says how estimated reach is calculated.",
+      "url": "https://ppc.land/google-faces-r-200-000-a-day-unless-it-shows-brazil-how-far-its-ads-reach/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Seven months after restricting email open-tracking, CNIL is asking marketers what it cost - and the window closes Thursday 3 December",
+      "summary": "It wants the open-rate delta, the operating cost of consent, and bounce-rate changes. The previous economic consultation drew sixteen responses.",
+      "url": "https://ppc.land/seven-months-into-its-email-tracking-rule-cnil-asks-marketers-what-it-cost/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "[UPDATE] Brazil's ANPD puts \"profiling to target ads at children\" on a 17-item list of aggravating circumstances; consultation closed today",
+      "summary": "An update to the ANPD thread of 24 November, and a different instrument: a draft rewrite of the penalty-calculation rulebook. Four of the 17 are squarely ours, including interface design that undermines user autonomy for all users, not just children. Ceiling 10% of Brazilian revenue or R$50m per infraction, against the LGPD's 2%; fines stack across laws.",
+      "url": "https://ppc.land/brazils-anpd-lists-17-platform-practices-that-would-draw-its-harshest-fines/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "TCL's RayNeo GT display glasses get a six-week hands-on review",
+      "summary": "TCL supplied the review units.",
+      "url": "https://www.auganix.org/tcl-rayneo-gt-series-review/",
+      "source": "Auganix"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Miru partners with Biel on electrochromic lenses for AR glasses",
+      "summary": "",
+      "url": "https://www.auganix.org/ar-news-miru-biel-electrochromic-lenses-ar-glasses/",
+      "source": "Auganix"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Pico confirms a December 2 launch event for Space Pro",
+      "summary": "",
+      "url": "https://bbs.picoxr.com/post/7711375992933810191",
+      "source": "Pico"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Somnium Space launches Dreamport, a social launcher for PC VR mods",
+      "summary": "",
+      "url": "https://roadtovr.com/somnium-space-pc-vr-mod-launcher/",
+      "source": "Road to VR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Quest's Virtual Display adds camera/mic forwarding, wired USB streaming and two-way input",
+      "summary": "",
+      "url": "https://www.uploadvr.com/quests-virtual-display-gets-camera-microphone-usb-input-upgrades/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "SteamVR 2.19.4 beta adds chroma-key passthrough to Steam Link on Quest",
+      "summary": "",
+      "url": "https://vr.org/articles/steamvr-2-19-4-beta-steam-link-quest-chroma-key-room-view-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Germany's vzbv sues Meta and Ray-Ban's maker over smart-glasses marketing",
+      "summary": "The consumer federation argues the marketing is misleading; relevant to anyone running campaigns on camera wearables in the EU.",
+      "url": "https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban",
+      "source": "vzbv"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Dutch privacy groups seek a sales ban on Meta's camera glasses",
+      "summary": "A ruling is expected by December 24.",
+      "url": "https://nos.nl/artikel/2641106-rechter-beslist-over-verbod-op-meta-bril-vanwege-misbruik-met-stiekem-filmen",
+      "source": "NOS"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Sunstone of Time, an Aztec puzzle adventure, launches on Quest and Steam at $14.99",
+      "summary": "",
+      "url": "https://www.uploadvr.com/sunstone-of-time-review-a-vibrant-puzzling-aztec-adventure/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "VR souls-like Grimlord launches on PS VR2 with a Definitive Edition update",
+      "summary": "",
+      "url": "https://www.uploadvr.com/vr-souls-like-grimlord-launches-on-playstation-vr2-with-the-definitive-edition-update/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Walkabout Mini Golf's last 2026 course, Valhalla Splash, arrives Dec 3",
+      "summary": "The studio has stopped adding new courses on Pico.",
+      "url": "https://www.uploadvr.com/walkabout-mini-golf-valhalla-splash-dlc-drops-next-week/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "VR Forever Awards return alongside a 220+ title Steam festival",
+      "summary": "",
+      "url": "https://www.uploadvr.com/vr-forever-awards-returns-in-december-along-with-a-vr-steam-festival/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "Wyden and Markey's deadline for Meta to answer on camera glasses passes with no public response",
+      "summary": "",
+      "url": "https://vr.org/articles/wyden-markey-meta-camera-glasses-letter-november-25-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "UK government rejects a petition for a blanket ban on recording smart glasses",
+      "summary": "It called a ban disproportionate, while a tracker of local and institutional bans grew from 55 to 63 entries.",
+      "url": "https://petition.parliament.uk/petitions/769206",
+      "source": "UK Parliament"
+    }
+  ]
+}

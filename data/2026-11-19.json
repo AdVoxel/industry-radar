@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-19",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Knotch launches \"Ace for Agents\" — a second version of your site, built for machines",
+      "summary": "Knotch, which now calls itself an \"AI experience infrastructure company\", launched Ace for Agents: it serves identified LLM crawlers a reformatted version of a brand's pages — simplified wording, several pages fused into one, FAQs and summaries bolted on, JavaScript stripped, interactive features and visual design deliberately removed because agents do not use them. A premium tier injects outside material (third-party reviews, brand video), curated by the marketer, and the piece states plainly that negative reviews would not be included. Digitas has been testing it for several months. The problem it creates is the obvious one: this is cloaking with a friendly name, and the article does not address whether serving agents a different page is consistent with any search or AI platform's policy. No pricing, no client count, no measured discoverability gain, and no AI platform has endorsed it.",
+      "url": "https://www.adexchanger.com/ai/websites-arent-just-for-people-anymore-heres-how-marketers-optimize-them-for-agents/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Canvas worldwide builds its own agentic buying layer and wires it to Dstillery by MCP",
+      "summary": "Canvas Worldwide's ART Dept. division (announced September 2026) runs an agentic layer called Talos that detects under- and over-pacing and reoptimises campaigns, with a human approving or rejecting every change before it goes live. The signal supply is the interesting part: an MCP connection to predictive audience firm Dstillery, plus behavioural categories chosen by hand — for Zillow, people researching renter's insurance or moving-truck rentals, to separate actual movers from \"dreamers\" browsing listings. Off-the-shelf renter audiences were not precise enough. Note what is absent: zero performance figures, no lift, no spend, no ROI, no description of how Talos decides anything. An agency-built agentic stack with a human in the loop and no disclosed results is a sales motion, not yet a proof point — but MCP showing up as the plumbing between an agency and a data vendor is the part worth watching.",
+      "url": "https://www.adexchanger.com/ai/canvas-worldwides-agentic-layer-helps-zillow-distinguish-real-renters-from-dreamers/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Creators are now the production line: $116bn, and the fastest-growing slice is ad assets",
+      "summary": "Madison & Wall sizes global creator marketing at $116bn for 2026, growing ~12% a year to 2030 against ~6% for advertising overall. The breakdown matters more than the headline: paid amplification 44% ($52bn), sponsored posts and ambassador deals 28%, creator intermediaries 8%, and creator-produced ad assets 12% — growing 16% a year, the fastest segment. That asset line is whitelisting, UGC fees, content licensing and production fees: brands commissioning creators as a cheaper substitute for agency production, for CTV and display as well as paid social. Unilever reportedly works with ~500,000 creators; its CEO puts a video's useful life at four days. (Overlaps the creator-budget thread already in the log, but this is the first hard sizing of the production slice.) Caveats stated: no methodology, no definition of \"creator\", and every growth figure comes from a firm that sells creator services.",
+      "url": "https://digiday.com/media-buying/brands-booking-creators-to-make-their-ads-are-pushing-up-116b-global-influencer-market/",
+      "source": "digiday.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon ships a free interactive quiz format for Brand stores — and no way to measure it",
+      "summary": "Product Selector lets brands build a quiz inside a Brand Store: up to four questions, 2–6 answers each, up to 50 featured products by ASIN, every answer mapped by hand to at least one product, 18 background colours, 25 marketplaces, free and self-service with no minimum spend. The filtering is rule-based — no machine learning, no shopping signals — and it degrades gracefully, hiding impossible answer paths and falling back to four alternatives when stock runs out. Here is the gap: Amazon discloses NO reporting whatsoever. No quiz views, no completion rate, no record of which answers shoppers pick. A hand-authored interactive unit with declared answer data flowing through it and no analytics attached is a wasted first-party signal, and the manual ASIN mapping makes it an ongoing production cost, not a build-once asset. (Amazon's own guide contradicts itself: it advises against mapping one product to several questions, then does exactly that in its camera example.)",
+      "url": "https://ppc.land/amazons-free-brand-store-quiz-narrows-up-to-50-products-with-four-questions/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon confirms Fire tablet impressions can land after the campaign has ended",
+      "summary": "Amazon's \"Create a Fire tablet campaign\" page (updated 17 Nov) documents full-screen wake-screen ads — muted autoplay video, display and responsive eCommerce image ads; video ≤15s, .mp4 with audio, ≥1280x720, 16:9 or 16:10; up to 12 hours review; US, UK, Germany and Japan only. The measurement line is the story: Fire tablets are only intermittently connected, so an impression is recorded only when the device reconnects and can therefore arrive AFTER the campaign's end date, with up to 24 hours of reporting latency. Final-day numbers are not final, and a report pulled at campaign close will disagree with the same report pulled later. Not disclosed: how long late impressions keep arriving, whether they bill to the period they occurred or the period they were reported, and which impression-counting method applies to wake-screen ads at all.",
+      "url": "https://ppc.land/amazons-fire-tablet-ad-impressions-can-arrive-after-a-campaign-ends/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Update — Amazon's unified reporting holds 24 months of daily Data and will only hand you 120 days of it",
+      "summary": "(Update to the unified-reporting thread already in the log.) Amazon's \"Data availability in unified reporting\" page, updated 17 Nov, splits every granularity into history held versus history pullable: daily 24 months held, 120-day pull cap; weekly/day-of-week/day-of-month 24 months held, 15-month pull; monthly 72 months held, 25-month pull; hourly just 14 days (95 days in Marketing Stream). Year-on-year daily analysis now requires stitching four pulls. Worse for anyone backfilling: dimensions and metrics have staggered start dates (Reach from Jul 2024, off-Amazon conversions from Jun 2025, ad variation fields only from Oct 2026), and reports reaching earlier do not fail — they return nulls and PARTIAL TOTALS, with no flag saying so. Sponsored Products video carries real data for exactly two metrics; others may show 0 as a placeholder rather than a measurement. Legacy report pages go read-only 17 Dec 2026 and shut 31 Jan 2027.",
+      "url": "https://ppc.land/amazon-limits-daily-unified-reports-to-120-days-of-its-24-month-history/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon's Streaming TV Budget math: committed spend plus five fee lines, none of them priced",
+      "summary": "Amazon's Budget Calculator for DVA+ advanced campaigns with a Streaming TV ad group sets the budget as committed spend plus estimated maximum fees, where the fees are a platform fee, Amazon audience fees, third-party audience fees, third-party pre-bid fees and agency fees. Amazon publishes NO rate, percentage or dollar amount for any of them. The calculator auto-fills the minimum deal CPM from the lowest fixed or floor price among targeted deals, derives maximum impressions, then derives maximum fees from those impressions — so the whole estimate is a floor-based ceiling that collapses when deals clear above floor. Applying a calculated budget silently flips an ad group from automatic to manual allocation (with a confirmation screen). You can model your media cost precisely and your total cost not at all.",
+      "url": "https://ppc.land/amazon-sizes-streaming-tv-budgets-as-commitment-plus-up-to-five-fees/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Microsoft claims its \"biggest bidding upgrade in a decade\" and shows no methodology",
+      "summary": "Microsoft Advertising says bids will now hit CPA and ROAS targets more consistently without cutting conversion volume, react nearly twice as fast when a target changes, and pace budgets more evenly through the day. The claimed averages: +10% conversion value per click on Maximize Conversion Value / Target ROAS at similar ROAS; +8% conversion value moving Target CPA to Target ROAS; +18% conversions moving eCPC to Maximize Conversions with a CPA target. Called the \"first stage\", rolling out automatically to more accounts into 2027. Unverified vendor figures with no sample size, no test period, no baseline, no markets or verticals named, and no statement of whether accounts can opt out. Treat as a planning signal, not a result — but \"adjusts twice as fast to a target change\" is the claim to test, because it changes how long a learning period you budget for.",
+      "url": "https://www.seroundtable.com/microsoft-advertising-bidding-models-update-42567.html",
+      "source": "seroundtable.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Apple reportedly finalizes smart glasses hardware, puts Siri at the center",
+      "summary": "Citing Bloomberg's Mark Gurman, Road to VR reports Apple's N50 smart glasses have largely finalized hardware and are expected to debut at WWDC in June. Siri will reportedly be the primary interface, letting users complete tasks in existing iPhone apps by voice rather than running dedicated glasses apps; prototypes are said to be slightly thinner than Meta's second-gen Ray-Ban glasses and run a pared-down visionOS on an Apple Watch-derived chip.",
+      "url": "https://roadtovr.com/apple-finalizes-smart-glasses-siri-support-report/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Android XR adds Spatial Container support for multi-engine apps",
+      "summary": "Android XR now supports the OpenXR Spatial Container extension on devices with Spatial API Level 4+, letting apps combine 2D interfaces with 3D content in bounded volumes (the NBA app's Court View is an early example). Support is currently limited to Full Space mode, so it enables multi-engine apps rather than full cross-app spatial multitasking.",
+      "url": "https://www.uploadvr.com/android-xr-gets-spatial-container-support-to-enable-multi-engine-apps/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Snap lets developers build AR Lenses with AI coding assistants",
+      "summary": "Snap introduced Easy Lens CLI, letting creators build AR Lenses using AI coding assistants such as Claude Code, Cursor and Codex by describing the Lens in plain language. It runs on Mac, Windows and Linux; Snap says some projects have gone from idea to published Lens in a single day, and creators in the Lens+ Payouts program can monetize what they build.",
+      "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
+      "source": "techcrunch.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Snap rolls out new creator ad tools for brands and agencies",
+      "summary": "Snap's AI-powered Snap Creator Network, which helps brands find creators suited to their ad needs, is now in open beta. Snap also took \"Visited By\" (creators flagging businesses on Snap Map) global, and launched a Creator Agency Partner Program in the US, UK and MENA to help agencies build and scale Creator Ads.",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/snapchat-deploys-new-ai-tools-for-brands-and-creators/",
+      "source": "pymnts.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Meta commits $120M+ to third-party games ahead of 2027 VR glasses launch",
+      "summary": "Meta has earmarked over $120 million for third-party games in active development as of October 1, despite its pivot toward wearables and AI. Games director Chris Pruett said Quest Store revenue remains steady (top 50 apps each earned over $1M in the past year), and that the $1,300 VR Glasses launching Spring 2027 will favor mid-core titles \"challenging to master but not to play.\"",
+      "url": "https://roadtovr.com/meta-commits-120m-vr-glasses-games/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "First trailer for Coltrane, a new immersive VR narrative series",
+      "summary": "New Canvas, Jacaranda Productions and Pico unveiled a teaser for Coltrane, a five-episode VR series continuing the detective story from 2016's VR Noir: A Day Before the Night, following ex-SFPD detective Veronica Coltrane through a Hong Kong surveillance job. It blends live-action performance with real-time immersive environments; no platform release window was specified.",
+      "url": "https://www.uploadvr.com/new-trailer-coltrane-a-new-immersive-vr-series/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "The Game Awards 2026 names its Best VR/AR Game nominees",
+      "summary": "Nominees are Forefront, Into the Radius 2, Little Nightmares VR: Altered Echoes, Teenage Mutant Ninja Turtles: Empire City, and Thief VR: Legacy of Shadow.",
+      "url": "https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026",
+      "source": "gameinformer.com"
+    }
+  ]
+}

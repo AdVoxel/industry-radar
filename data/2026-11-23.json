@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-23",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Stravito pitches a \"glass box\" AI Persona that cites its sources - and Lavazza changed a pack colour on its say-so",
+      "summary": "Stravito, a consumer-intelligence platform launched roughly nine years ago, shipped an AI Persona Builder in September that wires a brand's first-party data, surveys and syndicated research into queryable audience personas. Every answer carries the specific source behind it, the persona declares up front which topics it has no data on, and it labels whether an answer is stated or inferred. Lavazza built a US persona on ~5,000 Kantar interviews plus National Coffee Association research, used its feedback to switch Dolcevita packaging from black to dark blue, then tested the designs on Meta. Caveat: no funding, pricing or engagement figures disclosed, Lavazza not quoted directly, essentially every claim is the CEO's - company-sourced feature, not independent verification.",
+      "url": "https://www.adexchanger.com/ai/ai-needs-to-cite-its-sources-this-consumer-intelligence-platform-ensures-it-does/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Google ads surcharges go to 3% in France and Italy on 1 january - and halve in Turkey",
+      "summary": "France 2% -> 3%, Italy 2.5% -> 3%, Turkey 4.5% -> 2.25%, all effective 1 Jan 2027, per Google's own undated Jurisdiction-specific surcharges help page. Levied on impressions and clicks served in that jurisdiction regardless of where the advertiser is based, added on top of account budget rather than counted against it, itself subject to VAT. On EUR10,000 monthly media per market: +EUR100 France, +EUR50 Italy, -EUR225 Turkey. Google does not say whether it is visible to Smart Bidding or in campaign cost columns, and will not refund surcharges on ads that served in an untargeted country. DV360 carries the same three changes. CORRECTION to our standing note: the \"Brazil 2.9% new\" line carried since 21 Nov is NOT in this source - treat as unsourced.",
+      "url": "https://ppc.land/google-ads-surcharges-hit-3-in-france-and-italy-from-january-2027/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "IAB Tech Lab gives Pause, Menu, Screensaver and Overlay ads a common measuring stick - but still won't define a viewable impression for them [develops the 2 Nov thread]",
+      "summary": "On 10 November IAB Tech Lab extended Open Measurement SDK support to four of the six CTV Ad Portfolio formats - Pause, Menu (Homescreen), Screensaver, Overlay - enabling IMPRESSION measurement through one SDK integration rather than per-vendor hooks. Squeezeback and in-scene are not covered. We logged this thread on 2 Nov as an InTheGame opinion piece arguing these out-of-break formats had full delivery specs and zero measurement; this is the standards body closing part of that gap. Still missing: no viewable-impression definition for partial-screen units (overlay 25% of a corner or 30% of lower third; squeezeback 60%), no SDK version, no availability date, no named publisher committed, nothing on MRC accreditation. Jill Wittkopp, VP product, concedes the premise that everything on a CTV screen is automatically viewable \"does not hold up anymore.\" Context: DoubleVerify put CTV fraud schemes up 140% in Q1 2026 YoY; an IAB study of 360 video decision-makers found 43% of CTV buyers lacked high confidence in where their ads ran.",
+      "url": "https://ppc.land/iab-tech-lab-gives-four-new-ctv-ad-formats-a-common-measuring-stick/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon now opens an AI Agent by default when you Add a Brand Store page",
+      "summary": "Clicking \"Add page\" in the Amazon Store builder now opens the Brand Store Builder Agent, which generates page content and layout from one of six prewritten prompts or free text. You can request adjustments, then edit and publish; an \"Add page without AI Assistance\" escape hatch exists, but the agent is the path of least resistance. Manual constraints are documented (four templates, up to 20 sections per page, template locked after creation, product grid 4-60 products); the agent's are not. Gaps: no launch date, no marketplace availability list, no accuracy claim, no data on moderation pass rates, no statement on whether AI copy or imagery is labelled, and NO REPORTING THAT DISTINGUISHES AGENT-BUILT PAGES FROM HAND-BUILT ONES. The agent page ends at \"Publish\" while every other Stores guide ends at \"Submit for publishing\" followed by moderation. Amazon's supporting figure (53.9% more frequent purchases, 71.3% higher AOV for Store visitors) is internal August 2024 data on visitors vs non-visitors, controlling for nothing.",
+      "url": "https://ppc.land/amazon-routes-new-brand-store-pages-through-an-ai-agent-first/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google states in writing that AI Max and Dynamic Search Ads Clicks are outside its MRC accreditation",
+      "summary": "Verified at source on Google's own Description of Methodology page: \"Dynamic Search Ads and AI Max aren't a part of the MRC accreditation process for Search campaign Clicks.\" And: \"The AI-powered bidding and measurement aspect of Demand Gen campaign types aren't a part of the MRC accreditation process for Clicks or Video.\" Video and App campaign clicks are excluded too. The accredited perimeter is ordinary Search and Display clicks - precisely the inventory Google is steering advertisers away from. The page carries no publication or last-updated date (only \"as of Q2 2025\" and \"as of Q2 2026\"), gives no reason, and says nothing about seeking accreditation. Also disclosed: Search clicks from CTV and unknown device types \"may be commingled\" with accredited desktop clicks, estimated under 1% of Search click traffic. Spotted by Hana Kobzova.",
+      "url": "https://support.google.com/adspolicy/answer/2616016",
+      "source": "support.google.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "\"agentic audiences\": a bidstream field for raw embedding vectors, with no buyer rules and no counting rules",
+      "summary": "The OpenRTB community extension that shipped alongside schain 1.1 turns out to be this. It defines segment.ext.aa inside BidRequest.user.data[], carrying: vector (Base64 little-endian Float32 embeddings, typically 256-1024 floats), dimension, model (similarity only meaningful within the same model), ver, and type, an array where 1 = identity, 2 = contextual, 3 = reinforcement (how the user responds to ads). Sponsors listed: LiveRamp and Raptive. A Prebid RTD submodule (agenticAudienceAdapter) reads the payload from localStorage and injects it into ortb2Fragments - copying fields, in its own words, without validation or coercion. STATUS: community_extensions folder, not core spec; no version, no date, no adopted/draft label, no defined buyer behaviour (target? exclude? price differently? unstated), and nothing at all on how it should be counted in impressions, viewability or billing. Prebid docs point at a PR, not a release. An implementable proposal, not a standard - but the most consequential post-cookie plumbing on the table, because an opaque vector is an identity signal no downstream party can audit. Spec status unconfirmed beyond what the repo shows.",
+      "url": "https://github.com/InteractiveAdvertisingBureau/openrtb/blob/main/extensions/community_extensions/agentic-audiences.md",
+      "source": "github.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "77% of addressable-tv holdouts say they'll start in 2027 - on an IP base measured 13% accurate",
+      "summary": "Go Addressable's sixth annual survey (Advertiser Perceptions, 304 US marketers each responsible for >$1m annual spend, fielded October 2026, published 19 Nov): 77% of non-users plan to begin in 2027, up from 63%; 50% expect to spend more, up from 43%. 63% said access to measurement and attribution was a key factor in choosing a TV partner. Against that, the CIMM/Go Addressable study analysed by Truthset (Nov 2025, ~1bn IP records from six providers against two ISP and one MVPD truth sets, Dec 2024-Feb 2025) found IP-to-postal-address linkage accurate 13% of the time and IP-to-email 16%; an Adstra/InterMedia study in July 2026 found only 23% of residential IPs reached the intended geographic target; Truthset put $7.4bn of 2026 US CTV programmatic spend as wasted. PPC Land's framing is worth repeating: Go Addressable is not a neutral observer, the survey measures intentions not money, and the case against IP targeting was partly built by the companies selling the alternative.",
+      "url": "https://ppc.land/77-of-addressable-tv-holdouts-plan-to-start-in-2027-go-addressable-finds/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Adding ASINs to an Amazon brand silently restates the previous 28 days",
+      "summary": "Per Amazon's \"Manage your brand and products\" page (updated 5 Nov): once new ASINs are approved, \"historical data is automatically restated for the previous 28 days, with corrections processed over a 3-week period.\" Approval takes 4-7 business days, up to 100 ASINs per request, and the change hits every campaign running at the time plus all future ones. A catalogue decision - not a performance one - can leave roughly a month in which figures are still moving. Amazon does not say which data is restated, nor whether restated periods are flagged. This lands while the legacy Sponsored ads and DVA report pages go read-only on 17 Dec 2026 and shut 31 Jan 2027, with saved reports and history deleted; Amazon Attribution is among ten report types not yet in unified reporting. Documentation-only, no announcement.",
+      "url": "https://ppc.land/adding-asins-to-an-amazon-brand-restates-the-previous-28-days-of-data/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Meta cuts Quest 3S price 15%, opens glasses discount to everyone",
+      "summary": "Black Friday sale (through Nov 30) drops Quest 3S to $296.99/$381.99; the 25% Ray-Ban Meta/Oakley Meta HSTN/Vanguard glasses discount is now open to all, no code needed.",
+      "url": "https://roadtovr.com/meta-quest-3s-black-friday-2026-sale/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Gentle Monster's Android XR audio glasses sell out in four days",
+      "summary": "All 16 colorways sold out; Warby Parker, selling the same hardware, still has stock.",
+      "url": "https://vr.org/articles/gentle-monster-intelligent-eyewear-sold-out-four-days-warby-parker-stock-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Report: Apple's first smart glasses won't run apps independently, per Bloomberg — relying on Siri and a paired iPhone",
+      "summary": "",
+      "url": "https://vr.org/articles/apple-glasses-siri-ai-app-intents-iphone-developers-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Meta glasses firmware adds overheating shutoff (v130), undocumented in release notes",
+      "summary": "",
+      "url": "https://vr.org/articles/meta-glasses-moisture-too-warm-version-130-heat-shutoff-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Snap ships Easy Lens CLI",
+      "summary": "AI coding agents can build/test/publish AR Lenses from a prompt.",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/snapchat-deploys-new-ai-tools-for-brands-and-creators/",
+      "source": "pymnts.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Android XR adds OpenXR spatial container support (Full Space mode only so far)",
+      "summary": "",
+      "url": "https://vr.org/articles/android-xr-spatial-containers-api-level-4-full-space-unity-godot-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "World Labs opens its Atlas 3D-reconstruction API ahead of AMD's acquisition closing",
+      "summary": "",
+      "url": "https://vr.org/articles/world-labs-atlas-six-api-endpoints-splats-to-mesh-open-access-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Snap expands creator advertising tools",
+      "summary": "Creator Network, \"Visited By,\" and a Creator Agency Partner Program (US/UK/MENA).",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/snapchat-deploys-new-ai-tools-for-brands-and-creators/",
+      "source": "pymnts.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Meta Quest TV app adds 3D movie rentals/purchases, 150+ titles incl",
+      "summary": "exclusive Billie Eilish concert film.",
+      "url": "https://www.forbes.com/sites/bennyhareven/2026/11/20/3d-movies-get-another-rebound-with-rentals-and-purchases-coming-to-meta-quest-vr-tv-app/",
+      "source": "forbes.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Prime Focus (DNEG) signs 3D conversion deal with Meta",
+      "summary": "",
+      "url": "https://vr.org/articles/dneg-meta-vr-glasses-3d-movie-catalog-prime-focus-filing-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "GTA 6 launches with no native VR support; players use PS VR2/Quest/Meta HDMI workarounds",
+      "summary": "",
+      "url": "https://vr.org/articles/gta-6-vr-headset-virtual-screen-quest-ps-vr2-how-to-play-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Game Awards names Best VR/AR Game nominees (show Dec 10)",
+      "summary": "",
+      "url": "https://vr.org/articles/game-awards-2026-best-vr-ar-nominees-four-of-five-april-into-the-radius-2-forefront",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Cozy builder Outlanders gets a VR release date (Dec 10, Quest/Steam)",
+      "summary": "",
+      "url": "https://vr.org/articles/outlanders-vr-december-10-quest-steam-free-pc-demo-since-october-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "Senators give Meta until Nov 25 to answer on camera-glasses privacy",
+      "summary": "",
+      "url": "https://vr.org/articles/wyden-markey-meta-camera-glasses-letter-november-25-2026",
+      "source": "vr.org"
+    }
+  ]
+}

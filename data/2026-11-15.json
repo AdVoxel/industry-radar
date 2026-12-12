@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-15",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "OpenAI gives its agents a wallet that never carries the real card number",
+      "summary": "ChatGPT Wallet (announced 13 Nov, US Pro subscribers 18+, eligible US cards) lets OpenAI's \"dots\" agents buy on a merchant's own site using a network-issued token, with a biometric approval step; built with Amex, Mastercard and Visa, plus Adyen/Checkout.com/Stripe and four fraud vendors. Unlike the shuttered Instant Checkout, the sale completes on the merchant's site - so the merchant keeps the customer but inherits an attribution hole: conversions originate in a ChatGPT conversation nobody downstream can observe. The merchant playbook asks sites to stop blocking signed agent traffic under Web Bot Auth.",
+      "url": "https://ppc.land/openai-hands-its-ai-agents-a-wallet-without-the-real-card-number-in-it/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Journify raises $12m Series A for \"ad signal infrastructure\"",
+      "summary": "Al Mada Ventures led, Silicon Badia co-led, with Shorooq, Bunat, Du Ventures and Oraseya; valuation up 4x, revenue 5x. It validates and enriches conversion events and ships consented signals server-side to Google, Meta, TikTok, Snap and Amazon, using AI to detect and repair broken connections. San Francisco HQ, operating from Dubai and Riyadh, 100+ customers, now funding a US and European push. No revenue, valuation or headcount disclosed.",
+      "url": "https://www.globenewswire.com/news-release/2026/11/03/3394308/0/en/journify-raises-12m-series-a-amid-5x-growth.html",
+      "source": "globenewswire.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "DV360 API v5 can now create responsive YouTube ads programmatically",
+      "summary": "Google added create/patch/delete for responsive YouTube ads via advertisers.adGroupAds (videoPerformanceAd), with assets handled separately through advertisers.adAssets. One ad object fans out to in-stream (bumper, skippable, non-skippable), Shorts and in-feed, with which formats serve decided by line-item settings, not the ad. The catch: line items, ad groups and targeting still have to be created by UI or SDF upload, so every integration needs two paths. Public beta since 22 Oct, breaking changes possible, no GA date, PG and instant-deal line items excluded.",
+      "url": "https://ppc.land/googles-dv360-api-v5-can-now-create-responsive-youtube-ads/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "DV360 will let creators hand advertisers a video by code",
+      "summary": "Announced 13 Nov as \"coming soon\": a creator generates a shared code, the advertiser pastes it, and the video links automatically. Linking is non-exclusive (one video can link to competing advertisers), and approval also grants remarketing audiences built on that video's viewership, with no stated expiry after unlinking. Rights clearance stays the advertiser's problem: \"You're responsible for securing sufficient rights to use the video as an ad.\" No launch date, markets, or statement on whether advertisers can unlink.",
+      "url": "https://ppc.land/googles-dv360-to-let-youtube-creators-link-videos-to-advertisers-by-code/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon's tag now drops a 30-day first-party cookie on advertiser sites, by default",
+      "summary": "The Amazon Ad Tag \"now sets a first-party cookie, aatSession\" on advertisers' own domains in North America, holding a session ID that stitches events together; it expires 30 days after the last page view and rolls forward on every view. Amazon's purpose: to \"measure and attribute those events more reliably as third-party cookies are phased out.\" Opt-out only, requiring code before the first event on every page. Expect cookie inventories, consent tooling and reported conversion counts to move. Not disclosed: what the identifier contains, which NA countries, or what happens with no consent signal. Safari's 7-day cap on JS-written cookies may quietly shorten the 30 days.",
+      "url": "https://ppc.land/amazon-ad-tag-adds-a-30-day-first-party-cookie-to-advertiser-websites/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Italy fines Meta EUR805m for reading the phone's photo gallery - under ePrivacy, not GDPR",
+      "summary": "The Garante found Facebook's Android app accessed Italian users' photos, videos and metadata via a bundled, default-on permission, \"without obtaining specific consent and without properly informing them.\" Basis: Article 122 of the Italian Privacy Code. Reading data on the device needs free, informed consent \"regardless of data transmission or the existence of harm\" - and because ePrivacy has no one-stop-shop, the Garante refused to hand the case to Ireland. EUR805m is about 0.47% of worldwide turnover. Meta has 60 days (approx 13 Jan) to make consent specific and the feature off by default. The article does not claim the gallery data fed ad targeting; the exposure is bundled permissions, defaults and national jurisdiction over on-device access.",
+      "url": "https://ppc.land/italy-fines-meta-eur805m-over-facebooks-access-to-android-photo-galleries/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Lunio will cut your brand bid when nobody is bidding against you - and take a cut of the savings",
+      "summary": "Lunio has packaged Revvim's patented AdAi as \"Agentic Bid Optimization\": a full-price brand campaign stays live while a rival is in the auction, and a low-bid companion campaign takes the traffic when it is uncontested, switched by Google Ads scripts maintaining a negative-keyword list, reacting \"within the hour\". Pricing is a share of reclaimed spend. Claims are big and thinly evidenced - $6.4m reclaimed and 76% lower CPC for an unnamed advertiser, ~30% of defensive budget freed on average - with no control group, no baseline method, and no explanation of how an uncontested auction is detected. Google's own documentation implies a lone bidder should already pay near the reserve price, which neither company addresses.",
+      "url": "https://ppc.land/lunio-cuts-google-brand-bids-when-no-rival-is-in-the-auction/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "YouTube Studio replaces Analytics with \"Insights\" - metrics now arrive pre-narrated",
+      "summary": "From 13 Nov, desktop Analytics becomes Insights, which \"highlights the story behind your data in plain, natural language\"; Trends becomes Research, ranking outlier videos against a channel's own average; Ask Studio comes to mobile and accepts up to 10 images. Tables and custom date ranges survive a click deeper. An AI-written summary now sits between the creator and the number, and neither YouTube's post nor its video says how those summaries are generated or checked.",
+      "url": "https://ppc.land/youtube-studios-numbers-learn-to-talk-as-analytics-becomes-insights/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Google and Samsung launch audio smart glasses with Warby Parker and Gentle Monster",
+      "summary": "Google's \"Intelligent Eyewear\" line opened preorders November 12, with Samsung supplying the core hardware and Warby Parker ($395+) and Gentle Monster ($449+) handling frames and retail. Display-free, Gemini-powered, 12MP camera, Snapdragon AR1 Gen 1, ~9hr battery, ships December 10. Google says the data isn't used for ad targeting or AI training.",
+      "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+      "source": "9to5google.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Meta ends feature development for Quest 2 and Quest Pro",
+      "summary": "Horizon OS v2.13 will be the final feature/SDK update for these headsets, reaching all devices by March 2027. New OS features and APIs will be Quest 3+ only; security patches continue through December 2027.",
+      "url": "https://www.itechpost.com/articles/237721/20261104/meta-confirms-quest-2-quest-pro-end-feature-development-software-updates.htm",
+      "source": "itechpost.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Pico Space Pro reportedly slated for a December 2 launch",
+      "summary": "Chinese outlet VRAR World says Pico's long-delayed Vision Pro rival is now targeting December 2, three months after a cancelled September event. Pico hasn't confirmed, and a US reseller listing pointing to it was pulled at Pico's request.",
+      "url": "https://vr.org/articles/pico-space-pro-december-2-launch-report-knoxlabs-listing-pulled-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Meta may rebrand Horizon+ to \"Meta VR+\" with licensed 3D films",
+      "summary": "A dataminer found references inside Horizon OS 2.10 to a renamed subscription bundling individually licensed 3D titles (Guardians of the Galaxy Vol. 3, Spider-Man: Far From Home), aimed at owners of the $1,300 Meta VR Glasses.",
+      "url": "https://roadtovr.com/meta-rebrand-horizon-plus-meta-vr-glasses/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Gentle Monster taps Joaquin Phoenix and Jonathan Glazer for its smart-glasses debut campaign",
+      "summary": "Rather than a spec-sheet pitch, the brand's first \"Intelligent Eyewear\" campaign is a surreal short directed by Jonathan Glazer (The Zone of Interest), with Phoenix as a hotel salesman whose grip on reality blurs. Preorders opened alongside the reveal on Nov 12; NYC public preview runs through Nov 23.",
+      "url": "https://hypebeast.com/2026/11/joaquin-phoenix-gentle-monster-intelligent-eyewear",
+      "source": "hypebeast.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Meta and Lionsgate bring a theatrical release to VR glasses in 3D",
+      "summary": "The Hunger Games: Sunrise on the Reaping gets a 3D theatrical run alongside a day-and-date 3D cut on Meta VR Glasses — an early test of simultaneous cinema/headset distribution for a major studio title.",
+      "url": "https://www.thewrap.com/creative-content/movies/hunger-games-sunrise-on-the-reaping-3d-lionsgate-meta/",
+      "source": "thewrap.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "\"Project Hail Mary: Journey Among the Stars\" launches on Quest and Pico",
+      "summary": "Maze Theory's mixed-reality narrative adventure, an original chapter set in Andy Weir's novel, launched November 12 on Quest 3, Quest 3S and Pico 4. A free VR-only update is planned later.",
+      "url": "https://mixed-news.com/en/project-hail-mary-mixed-reality-rocky-november-12/",
+      "source": "mixed-news.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "\"Payday: Aces High\" VR review: solid heist action undercut by weak AI",
+      "summary": "Road to VR scored it 6.5/10 — comfortable, faithful Payday adaptation, but passive enemy AI and checklist missions hurt solo play. Out now on Quest, Steam Frame and PC VR.",
+      "url": "https://roadtovr.com/payday-aces-high-review-quest-steam-vr/",
+      "source": "roadtovr.com"
+    }
+  ]
+}

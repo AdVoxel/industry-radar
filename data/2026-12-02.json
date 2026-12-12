@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Koddi buys Subjective to plug CTV's \"non-measurable\" quarter",
+      "summary": "Commerce media platform Koddi is acquiring CTV ad-decisioning startup Subjective; price undisclosed. The pitch is that ~24% of programmatic CTV inventory is non-measurable, yet only about 10% of Subjective's data carries show-level signal.",
+      "url": "https://www.adexchanger.com/streamlined/koddi-buys-subjective-to-expand-into-ctv-and-fix-ctvs-data-gap/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Acast buys Libsyn for $106m: scale first, ad stack 18 months later",
+      "summary": "Libsyn brings 60,000+ mostly US shows; the plan to move its inventory onto Acast's stack now waits for an 18-month integration.",
+      "url": "https://www.adexchanger.com/audio/acast-acquires-libsyn-to-offer-greater-scale-for-us-podcast-advertisers/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "WeatherBug rebuilt its in-app stack on GAM + Prebid, and the banner stopped rendering",
+      "summary": "After Microsoft closed off Xandr's SDK, WeatherBug moved its mobile auction to GAM; the added latency meant fast-swiped forecast banners never served until custom pre-caching was built.",
+      "url": "https://www.adexchanger.com/publishers/weatherbug-beat-its-revenue-forecast-after-switching-its-in-app-server-stack-to-gam-and-prebid/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Disney claims +20 points on T-Roc consideration from its Rivals integration, on a pre/post with no control group",
+      "summary": "Volkswagen's Disney+ integration was measured with n=338 viewers who already recalled the campaign, with no control group or baseline.",
+      "url": "https://ppc.land/disney-says-rivals-raised-interest-in-owning-a-volkswagen-t-roc-by-20-points/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Update: The Trade Desk's Open Measurement ships as a free clean room, and partners must hand over data for nothing",
+      "summary": "A Snowflake-based clean room free to every TTD advertiser, with Attain, Circana and MMM vendor Mutinex named. Default attribution moves to multitouch; no published methodology or audit.",
+      "url": "https://www.adexchanger.com/programmatic/the-trade-desk-wants-to-challenge-walled-gardens-with-an-easy-button-for-attribution/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Truthset launches ID Max, claiming a 40–200% match-rate lift against an undefined baseline",
+      "summary": "An application on top of a client's identity graph using declared identifiers only. Vendor claim with no sample or methodology.",
+      "url": "https://ppc.land/truthset-says-id-max-lifts-match-rates-by-40-to-200/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Update: DataDome's Black Friday data: AI agents behave very differently at checkout",
+      "summary": "AI agent traffic grew 47% on Black Friday against 28% for humans; Meta's Muse took 49% of agent checkout requests and Claude 27%, while OpenAI was under a tenth.",
+      "url": "https://datadome.co/threat-research/ai-agents-outpaced-humans-during-black-friday-2026/",
+      "source": "DataDome"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Update: a third cookie-rejection class action in 15 days, same firm, now adding New York law",
+      "summary": "Iwasaki v. Betterment alleges Google Ads and DoubleClick tags kept firing after \"Reject All\". Allegations only.",
+      "url": "https://ppc.land/betterment-faces-lawsuit-claiming-it-tracked-visitors-who-rejected-cookies/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Mercedes-Benz to route Meta AI glasses into 2027 cars",
+      "summary": "Mercedes-Benz plans to send calls, navigation, and its voice assistant to drivers' Meta AI glasses starting with 2027 MB.OS models (CLA, AMG GT 4-Door Coupe) with a front-passenger display. US rollout targeted for 2027; no glasses model or price named yet.",
+      "url": "https://vr.org/articles/mercedes-benz-meta-ai-glasses-2027-models-features-headset-laws-2026",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Google ships companion app ahead of Android XR glasses launch",
+      "summary": "Google released a standalone \"Glasses\" app (Play Store and App Store) for pairing and managing its Android XR smart glasses, due December 10. Initially limited to select Android 17+ phones in the US and South Korea.",
+      "url": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
+      "source": "9to5google.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "UK weighs restrictions on camera-equipped smart glasses",
+      "summary": "UK lawmakers, including Lib Dem MPs, are pushing the government to consider limiting or banning camera glasses like Meta Ray-Ban over covert-filming concerns, with possible limits in healthcare/education settings. Unclear if Apple's expected glasses would be affected.",
+      "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
+      "source": "9to5mac.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Pico's \"Space Pro\" headset leaks again ahead of Q4 launch",
+      "summary": "Leaked images suggest a 264g on-head weight, 105° FOV, and a tethered compute puck with Snapdragon 8 Elite Gen 5 / 16GB RAM. Still no official price or date beyond an expected Q4 2026 window.",
+      "url": "https://roadtovr.com/pico-space-pro-vr-image-leak-dec-2026/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Batman: Arkham Shadow joins Meta Horizon+",
+      "summary": "Added for Quest 3/3S alongside Ghost Town and Shop & Stuff: Supermarket Simulator. November's GORN 2 and Kaiju Battle Simulator still need manual claiming before month's end.",
+      "url": "https://mixed-news.com/en/batman-arkham-shadow-meta-horizon-plus-december-quest/",
+      "source": "mixed-news.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Iron Rebellion gets a PSVR2 release date",
+      "summary": "Mech battler launches on PSVR2 December 14, same day as its \"Faction Wars\" PvE/co-op campaign.",
+      "url": "https://www.uploadvr.com/iron-rebellions-playstation-vr2-launch-faction-wars-update-has-a-release-date/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Hitman crosses over with Lenny Kravitz",
+      "summary": "Latest Elusive Target ties into 007 First Light, casting Kravitz as client character Bawma. Free, runs through December 24, with cosmetics for both games.",
+      "url": "https://www.uploadvr.com/hitman-world-of-assassination-partners-with-lenny-kravitz-in-new-elusive-target-mission/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Squingle Arcade launches on Apple Vision Pro",
+      "summary": "Free-to-play spatial puzzler arrives with 80+ levels and cross-platform leaderboards shared with Quest and Steam.",
+      "url": "https://www.uploadvr.com/spatial-puzzler-squingle-arcade-out-for-apple-vision-pro/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Payday: Aces High adds DLC and first community challenge",
+      "summary": "Patch 1.2 adds the $7.99 Adversaries Pack and a community goal (75,000 collective heists by Dec 6 for a reward). Free heist \"Coup de Grâce\" planned for Dec 14.",
+      "url": "https://www.uploadvr.com/payday-aces-high-kicks-off-first-community-challenge-with-cosmetic-reward-more/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "VR Games Showcase set for December 8",
+      "summary": "Expected to feature 20+ titles across Quest, PC VR and Steam Frame, including a first look at Payday's upcoming free heist.",
+      "url": "https://vr.org/articles/vr-games-showcase-december-8-2026-when-to-watch-confirmed-games-steam-frame",
+      "source": "vr.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "US Air Force expands VR air-refueling trainer to eight bases",
+      "summary": "Air Force Operational Energy funded expanding the EARL VR simulator (built by Specular Theory) to eight bases, citing gains including 1.7 fewer sorties and 39 fewer flight minutes per student pilot at a B-52 unit.",
+      "url": "https://www.auganix.org/u-s-air-force-expands-earl-vr-air-refueling-simulator-to-eight-operational-bases/",
+      "source": "auganix.org"
+    }
+  ]
+}

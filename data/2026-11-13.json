@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-13",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "In OpenAI's ad business, advertisers come third - and 50+ partners are already onboarded",
+      "summary": "Benji Shomair, OpenAI's VP of monetization, told LUMA's Digital Media Summit the priority order is user trust, then user value, then advertiser value, and that ChatGPT's answers are \"separate from the ads and not influenced by the ads.\" The one hard number is more than 50 ad tech, measurement and agency partners onboarded in under a year - OpenAI intends to be a demand surface others plug into, and measurement vendors are being let in early. Nothing disclosed on ad formats, placement mechanics, targeting or measurement signals, pricing or ad load, so there is still no spec to build a creative or measurement integration against. Reporting on a live event; builds on the 11 Nov OpenAI business-agents item. (AdExchanger, Allison Schiff, 10 Nov)",
+      "url": "https://www.adexchanger.com/ai/in-openais-ad-business-advertisers-come-third/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "FreeWheel's Lab puts numbers on it: when the stream breaks, the ad takes the blame",
+      "summary": "FreeWheel's Viewer Experience Lab, run with MediaScience, put 282 viewers through 45 minutes of MLB/NBA/WNBA content in June 2026 with eye tracking, facial coding and electrodermal activity, deliberately inducing delivery faults. Against a clean stream, negative emotion rose +97% with transition artifacts (abrupt cuts, frame stutters), +170% with a \"we'll be right back\" slate and +84% with latency; the SAME ads were rated 13% less intrusive on an uninterrupted stream, and 7-8% more viewers fixated on them. Contextual creative tied to the game scored 22% higher relevance and 37% higher emotional engagement. The problem is a measurement one: those penalties attach to the creative in any brand-lift or attention study while the fault is in delivery, and nothing in a normal creative QA pipeline records playback state. Only creative-ops recommendation: assets uploaded and pre-approved at least 48 hours before an event, with no basis given. Sample country, device profile and the shares behind the \"3x intrusiveness\" figure are unpublished. (ppc.land, Luis Rijo, 13 Nov)",
+      "url": "https://ppc.land/when-the-stream-stutters-the-ad-takes-the-blame/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Update - viant turns the Waymark deal into a creative-production loop driven by attention data",
+      "summary": "Following Monday's $20m Waymark acquisition, Tim and Chris Vanderhook described the mechanism: Iris.TV matches ads to content, TVision measures attention, and Waymark regenerates creative when an ad wears out - explicitly modelled on Meta's self-service loop. Supporting figure: a Morgan & Morgan ad that had run five years drew 21% human attention against 86% for its newest ad. Waymark has generated over a million ads for local advertisers in the past year via Comcast, Fox, NBCU, Spectrum Reach and Gray Television. This is creative production repositioned as an output of measurement - the trigger for a new build is an attention score, not a brief. Not disclosed: pricing, client uptake, how much human review happens, how Waymark generates the ads technically, or Viant's AI-disclosure policy. (AdExchanger, Allison Schiff, 12 Nov)",
+      "url": "https://www.adexchanger.com/tv/viants-vanderhook-brothers-want-to-make-your-next-ctv-ad/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Three agents buy, sell and build the creative in a singapore dooh pilot",
+      "summary": "Stellar Ace, Adzymic and Tiger Brokers ran a campaign across 260+ digital screens, 21 Oct - 3 Nov, with a buyer agent proposing a media plan, a sales agent assessing it for the media owner, and a creative agent generating ads to each screen's specifications - the per-screen resize-and-reformat work that is normally manual. Human oversight is asserted for commercial decisions, brand suitability and delivery, but the piece does not say how approval works, how the agents communicate, or what triggers a mid-flight change. No performance data at all - no impressions, reach, cost or outcomes - and the \"Asia's first\" claim is the vendors' own and unverified. PRESS RELEASE (\"Powered by PressBox\"), not reporting. (ExchangeWire PressBox, 12 Nov)",
+      "url": "https://www.exchangewire.com/blog/2026/11/12/stellar-ace-adzymic-tiger-brokers-bring-asias-first-agentic-ooh-campaign-to-life-in-singapore/",
+      "source": "exchangewire.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "CIMM: 62% of CTV buyers move spend to another supply path when the Signals they asked for aren't there",
+      "summary": "\"Behind the Bidstream: The Signals that Matter\", co-sponsored by FreeWheel and OpenX, surveyed 50 qualified programmatic CTV buyers (OvationMR, fielded May-June 2026, designed by Christine Pierce of Ozona Insights), with 28 executive interviews and bid-log analyses alongside. When required signals are missing, 62% shift spend, 54% broaden targeting, 46% lower bids - and only 8% say DSPs always act on the signals they specify, against 58% \"often\". Stated bid likelihood: 88% for detailed signals on a verified path, 66% for limited signals on a verified path, 36% for detailed signals on an unverified path - path trust outweighs signal richness. On a 50-person sample, 62% is roughly 31 respondents and 8% roughly four, so treat as directional. No revenue impact quantified, no DSPs among the sponsors, and the proposed baseline is voluntary with no timetable or participant list. (ppc.land, Luis Rijo, 13 Nov; CIMM announcement 12 Nov)",
+      "url": "https://ppc.land/silence-in-the-bidstream-sends-62-of-ctv-buyers-elsewhere-cimm-finds/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google Ads will now show what it credited you for Invalid Traffic",
+      "summary": "A new \"Invalid Traffic Overview Card\" in the Google Ads UI shows the spend a campaign was saved by pre-bill IVT blocking plus the credit issued for bots caught after billing - credits equal the invalid spend and are applied automatically as a billing adjustment. First time the compensation side of Google's own IVT filtering is visible per campaign rather than buried in an invoice, which makes it the first number an advertiser can hold against a third-party verification vendor's figure for the same campaign. Google cites a 40% reduction in ads served to IVT between 2023 and 2024; context is Thales putting automated traffic at 53% of online activity and DoubleVerify reporting IVT up 86% year over year. A Google spokesperson says its systems \"analyze all traffic, including agentic activity\". Not disclosed: detection criteria, what counts as \"not serving the advertiser's business interest\", the post-billing analysis window, rollout timeline, or which accounts and regions are covered. No independent verification and no outside reaction in the piece. (AdExchanger, Anthony Vargas, 12 Nov)",
+      "url": "https://www.adexchanger.com/platforms/google-will-now-tell-you-exactly-how-much-its-crediting-you-for-invalid-traffic/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Update - Agent traffic is now a two-company town, and the leaderboard inverted in five months",
+      "summary": "HUMAN Security's October 2026 agentic traffic benchmark (published 9 Nov) has total agent traffic up 157.5% month over month, roughly 8x August, with Meta's Muse at 59% of agent requests and OpenAI's three products at about 30%. The inversion is the story: Perplexity's Comet is at 3.6%, down from 41% in August, and HUMAN's own May 2026 figures had Comet at ~47%. Anthropic's Claude Chrome extension 3.5%, Google Agent 0.8%. By destination, 85.2% of agent requests hit product and search pages, 4.3% content, 1.9% checkout - and the \"Ads\" category reads 0.00%. Treat with care: vendor benchmark built on HUMAN's own protected estate, sold alongside its AgenticTrust product, not independently audited, and ppc.land's own arithmetic cannot reproduce HUMAN's 117% checkout-growth claim (it gets ~104%). Absolute request counts, number of protected applications and customer sector mix all unpublished. (ppc.land, Luis Rijo, 13 Nov)",
+      "url": "https://ppc.land/ai-agent-traffic-is-now-a-two-company-town-meta-and-openai/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "\"how do i know i can trust you?\" - a CTV seller offered outcome-only payment and the advertiser said no",
+      "summary": "At the same LUMA summit, LG Ad Solutions' Serge Matta recounted offering a large QSR advertiser's CMO payment conditional on incremental store visits measured by an independent third party - and being turned down on trust grounds alone. The Trade Desk's Vinny Rinaldi argued ad timing should sit with DSPs rather than publishers, citing Hershey impressions front-loaded into the first week of October when candy sales land in the last three or four days. The point worth keeping: outcome guarantees and independent incrementality are now available and being refused, which moves the bottleneck from measurement capability to counterparty trust. No study, no dataset, no sample - speaker anecdotes only, and every speaker sells CTV or measurement. (AdExchanger, Allison Schiff, 13 Nov)",
+      "url": "https://www.adexchanger.com/tv/ctv-has-trust-issues/",
+      "source": "adexchanger.com"
+    }
+  ]
+}

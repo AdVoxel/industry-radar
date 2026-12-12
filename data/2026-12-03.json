@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Zeta global buys tealium for up to $725m - and says out loud it is not buying a CDP",
+      "summary": "$525m upfront plus up to $200m more in Zeta STOCK on performance targets; close expected by year-end. (Secondary write-ups calling it \"$725m in cash and stock incentives\" are wrong - the contingent $200m is equity.) CEO David Steinberg on the 2 Dec call: \"We didn't buy this as a CDP marketing tool\" - he bought data infrastructure because \"the internet is going to break into two parts,\" a browsing layer and an agentic layer. Tealium's job is consent management and gating what AI agents see of a brand's first-party data. Projected FY27 revenue ~$170m, >90% recurring. Zeta's third deal of 2026 and its largest ever, after Digital Audience and Senso in October. The thing being bought is the consent-and-routing layer, not the audience.",
+      "url": "https://digiday.com/marketing/what-zetas-record-tealium-deal-says-about-its-ma-strategy-and-martech-in-the-era-of-a-two-track-internet/",
+      "source": "digiday.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Railu: three ex-pubmatic executives launch \"neutral rails\" for agent-to-agent advertising, no funding disclosed",
+      "summary": "Jeffrey Hirsch (ex-CCO PubMatic, lately CEO of QuantumPath) CEO; Johanna Bauman (ex-CMO PubMatic) CMO; Asbjorn Rasmussen on agentic infrastructure. Six \"rails\": discovery, inventory legitimacy, transaction, ad serving, proof, settlement. The one concrete artefact is an hourly-refreshed database crawling every ad-related MCP server and agent on the web, with an LLM judging whether each is usable for agentic trading, plus a shared ledger and an itemised receipt. Deliberately standard-agnostic - it does not implement AdCP or the IAB Tech Lab's ARTF. Missing: funding, HQ, headcount, named client, pricing, architecture, agent authentication, and any creative specification at all. Launched 2 Dec; early testers mostly publishers.",
+      "url": "https://www.adexchanger.com/ai/former-pubmatic-execs-launch-a-startup-to-connect-buying-and-selling-agents/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Daivid ships pre-flight Creative scoring across multiple assets - 39 emotions, none defined [vendor press release - update]",
+      "summary": "\"Creative Assistant Multi-Asset\", launched 2 Dec, compares several video or static ads and returns a report in under five minutes: which ads deserve budget, which weak ones have upside, and fixes sorted into production vs post-production (change the opening shot, time a product reveal to an emotion spike, rewrite a line, move the logo). Predicted performance before media spend, from models \"trained on tens of millions of human responses\" and explicitly \"without the need for audience panels\" - a tension the release does not resolve. Every metric is undefined: 39 emotions with no list, plus attention, brand recall and purchase intent with no formula, scale or benchmark. No pricing, no audit, no accreditation, and no claim the predictions were ever checked against real campaign outcomes. Video and static only - no display, rich media or CTV.",
+      "url": "https://www.exchangewire.com/blog/2026/12/02/daivid-launches-ai-tool-showing-advertisers-which-ads-to-back-how-to-fix-the-rest/",
+      "source": "exchangewire.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Disney and ESPN pre-sold Super Bowl lxi at an upfront-style media day - 58 brands booked, zero creative specs",
+      "summary": "Two and a half hours in New York on 1 Dec. Rita Ferro: 58 brands across 34 verticals locked in, 18 first-time Super Bowl advertisers (Anheuser-Busch, WorldHotels, Quince named); ESPN runs its own in-game spot for the first time; four alternate telecasts plus a seven-day branded beach activation. For the biggest creative showcase in advertising, not one new ad format, interactive or shoppable unit, or streaming creative requirement is described - the \"innovation\" is event experiential. The only measurement news: Disney will fold its first-party streaming data into Nielsen. No currency detail, no audience or outcome guarantee, no CPM, no sellout figure.",
+      "url": "https://www.adexchanger.com/tv/disney-and-espn-are-kicking-off-super-bowl-advertising-early-with-an-upfront-like-event/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "WebKit has replaced its hard-coded blocklist with a secret, remotely-updatable one [update to the logged apple/ios 27 thread]",
+      "summary": "The iOS 27.3 public beta, out 1 Dec, no longer relies on a list of names readable in the source. Three sources describe a dynamic, non-public list \"numbering in the low hundreds\" of martech, adtech, data and identity companies, in a private GitHub repo, decompilable only by a convoluted route, pinging Apple's servers such that it could change every few hours. Today it still enforces only the original five - Permutive, LiveRamp, ID5, Audigent and the TTD-backed UID2 framework - but hundreds of companies now operate at Apple's discretion on Safari. Two sentences matter for a European data business: going first-party is not a workaround, because WebKit can filter a vendor's domains even where the publisher designates that vendor and obtains consent; and cookies, IPs, device IDs and ad IDs cannot stand in for a deliberate login as implied consent. No notification, no way to learn you are listed, no criteria, no appeal, nothing on macOS, and Apple did not respond to requests for comment. TTD has spun up TTDCDN.org and one source saw CNAME first-party cloaking; WebKit could filter those too. All list claims are from anonymous sources and unverified by Apple.",
+      "url": "https://www.adexchanger.com/platforms/webkit-is-switching-to-a-secret-vendor-blocklist-in-the-latest-version-of-ios-27/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Eleven trade bodies ask the EDPB to stop work on its anonymisation Guidelines until the digital Omnibus lands",
+      "summary": "Joint letter dated 26 November to EDPB Chair Anu Talus, published by the European Publishers Council on 2 Dec, signed by IAB Europe, FEDMA, EPC, egta, Ecommerce Europe, EU Travel Tech, Video Games Europe, ACEA, Blockchain for Europe, plus IATA and Japan's JANE. Target: draft Guidelines 02/2026 on anonymisation (adopted 7 July, consultation closed 30 October). Objections: the draft turns technical methods into legal obligations; the \"reasonably likely\" test and entity-relative perspective are applied inconsistently, with the signatories wanting identification risk judged \"insignificant in reality\" on \"concrete and verifiable circumstances\"; pseudonymisation must be separated from anonymisation and reconciled with Guidelines 01/2025; re-assessment should be event-driven on material change, not continuous. The ask: delay until the Omnibus trilogue concludes, or a committed review within six months of the final text. The letter arrived almost four weeks after the consultation closed. No EDPB response, no adoption date. Same Article 25a fight - the Council's 21 October mandate on when pseudonymised data is not personal data for a third party who cannot identify the individual.",
+      "url": "https://ppc.land/11-industry-groups-ask-edpb-to-wait-for-digital-omnibus-on-anonymity-rules/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "A study headlined \"reader attention\" that never measures attention [vendor press release]",
+      "summary": "Taboola UK network data: Bond ~1.15m page views in the week after Robert Pattinson's 16 Nov casting, against GTA 6's ~930,000 in the week after its 19 Nov release; spillover readership Aston Martin +186%, Omega +91%, Amazon +50%, and Xbox +202%, Rockstar +164%, PlayStation +79%. File it as an example of the problem: the headline sells attention, the body measures page views. No time-on-page, scroll or eye-tracking; no definition of \"readership\" or \"brand interest\"; no unit, denominator or scale; a 90-day baseline stated only for Xbox and a 48-hour window only on the games side, so the halves are not like-for-like. Own network, UK only, no control, no methodology document, no third party. The only link goes to a Taboola advertiser product page with Google Ads tracking parameters.",
+      "url": "https://www.exchangewire.com/blog/2026/12/02/taboola-research-bond-edges-gta-6-for-reader-attention-driving-brand-interest/",
+      "source": "exchangewire.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Pico launches the Space Pro, its premium answer to Vision Pro",
+      "summary": "Pico unveiled the Space Pro in China on December 2 — a standalone mixed-reality headset with dual micro-OLED panels, a Snapdragon Reality Elite chip plus a proprietary \"Luna\" sensor processor, motorized IPD, and a separate compute puck. Starts around $2,400 (256GB); broader international launch expected early 2027.",
+      "url": "https://skarredghost.com/2026/12/02/pico-space-pro-launch-price/",
+      "source": "skarredghost.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Hololight debuts air-gapped XR streaming platform with Lockheed Martin",
+      "summary": "First public demo of Hololight Hub running fully on-premises/air-gapped, built for aerospace with Lockheed Martin — aimed at defense and other security-sensitive industrial customers.",
+      "url": "https://www.auganix.org/xr-news-hololight-air-gapped-xr-iitsec-2026/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "US Air Force expands VR air-refueling simulator to eight bases",
+      "summary": "Air Force Operational Energy funded expansion of Specular Theory's EARL VR training simulator to eight bases — a training use case beyond the usual entertainment/advertising coverage.",
+      "url": "https://www.auganix.org/u-s-air-force-expands-earl-vr-air-refueling-simulator-to-eight-operational-bases/",
+      "source": "auganix.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Hitman World of Assassination adds a Lenny Kravitz Elusive Target",
+      "summary": "IO Interactive's VR-enabled Hitman title launched a limited-time mission built around a Lenny Kravitz partnership — a celebrity-brand crossover worth watching for immersive media tie-ins.",
+      "url": "https://www.uploadvr.com/hitman-world-of-assassination-partners-with-lenny-kravitz-in-new-elusive-target-mission/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Iron Rebellion sets PSVR2 launch date alongside \"Faction Wars\" update",
+      "summary": "Mech-combat VR title confirms its PlayStation VR2 release date, timed with a new content update for existing players.",
+      "url": "https://www.uploadvr.com/iron-rebellions-playstation-vr2-launch-faction-wars-update-has-a-release-date/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Squingle Arcade, a free-to-play spatial puzzler, lands on Apple Vision Pro",
+      "summary": "Sequel to the award-winning fluid-maze puzzle game is now available free-to-play on Vision Pro.",
+      "url": "https://www.uploadvr.com/spatial-puzzler-squingle-arcade-out-for-apple-vision-pro/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Payday: Aces High kicks off its first community challenge",
+      "summary": "The VR heist title launched a time-limited challenge with a cosmetic reward to drive post-launch engagement.",
+      "url": "https://www.uploadvr.com/payday-aces-high-kicks-off-first-community-challenge-with-cosmetic-reward-more/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Zero Latency brings a Jumanji \"Lost Levels\" experience to its arcades",
+      "summary": "The free-roam VR arcade operator added a new Jumanji-licensed experience, continuing its push into licensed location-based content.",
+      "url": "https://www.uploadvr.com/enter-jumanji-and-take-on-the-lost-levels-at-zero-latency/",
+      "source": "uploadvr.com"
+    }
+  ]
+}

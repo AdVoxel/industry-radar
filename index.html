@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industry Radar</title>
+<style>
+  :root {
+    --bg: #fafaf8; --fg: #1d1d1b; --muted: #6b6b66; --line: #e3e2dc; --accent: #2f5d8a; --chip: #efeee8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --fg: #ecebe6; --muted: #9a9993; --line: #2e2e2b; --accent: #8db4dc; --chip: #24241f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 820px; margin: 0 auto; padding: 32px 20px 80px; }
+  header h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); font-size: 14px; }
+  .bar { position: sticky; top: 0; background: var(--bg); padding: 14px 0; margin: 18px 0 8px;
+         border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; z-index: 1; }
+  button, select { font: inherit; font-size: 14px; color: var(--fg); background: var(--chip); border: 1px solid var(--line);
+                   border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  .spacer { flex: 1; }
+  .bar a { font-size: 14px; color: var(--muted); }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 34px 0 6px; }
+  h3 { font-size: 15px; margin: 22px 0 4px; color: var(--accent); font-weight: 600; }
+  article { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  article a.h { color: var(--fg); font-weight: 600; text-decoration: none; }
+  article a.h:hover { text-decoration: underline; }
+  article p { margin: 4px 0 0; font-size: 15px; }
+  article .src { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .empty { color: var(--muted); padding: 30px 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Industry Radar</h1>
+    <p>Daily items from the Adtech Radar and VR/AR digests. One file per day in <code>data/</code>.</p>
+  </header>
+  <div class="bar">
+    <button id="prev" title="Previous day">&larr;</button>
+    <select id="date" aria-label="Date"></select>
+    <button id="next" title="Next day">&rarr;</button>
+    <span class="spacer"></span>
+    <span id="filters"></span>
+    <a id="raw" href="#">JSON</a>
+  </div>
+  <div id="out"><p class="empty">Loading…</p></div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+let dates = [], current = null, day = null, digestFilter = 'All';
+
+function el(tag, props = {}, text) {
+  const n = document.createElement(tag);
+  Object.assign(n, props);
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+
+function prettyDate(d) {
+  return new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+
+function render() {
+  const out = $('out');
+  out.replaceChildren();
+  const items = (day?.items || []).filter(i => digestFilter === 'All' || i.digest === digestFilter);
+  if (!items.length) { out.append(el('p', { className: 'empty' }, 'No items for this day.')); return; }
+  const byDigest = new Map();
+  for (const i of items) {
+    if (!byDigest.has(i.digest)) byDigest.set(i.digest, new Map());
+    const cats = byDigest.get(i.digest);
+    if (!cats.has(i.category)) cats.set(i.category, []);
+    cats.get(i.category).push(i);
+  }
+  for (const [digest, cats] of byDigest) {
+    out.append(el('h2', {}, digest));
+    for (const [cat, list] of cats) {
+      out.append(el('h3', {}, cat));
+      for (const i of list) {
+        const a = el('article');
+        const safe = /^https:\/\//.test(i.url);
+        a.append(safe ? el('a', { className: 'h', href: i.url, target: '_blank', rel: 'noopener' }, i.headline)
+                      : el('strong', {}, i.headline));
+        if (i.summary) a.append(el('p', {}, i.summary));
+        if (i.source) a.append(el('div', { className: 'src' }, i.source));
+        out.append(a);
+      }
+    }
+  }
+}
+
+function renderFilters() {
+  const digests = ['All', ...new Set((day?.items || []).map(i => i.digest))];
+  if (!digests.includes(digestFilter)) digestFilter = 'All';
+  $('filters').replaceChildren(...digests.map(d => {
+    const b = el('button', {}, d);
+    b.setAttribute('aria-pressed', String(d === digestFilter));
+    b.onclick = () => { digestFilter = d; renderFilters(); render(); };
+    return b;
+  }));
+}
+
+async function load(date) {
+  current = date;
+  const idx = dates.indexOf(date);
+  $('date').value = date;
+  $('prev').disabled = idx >= dates.length - 1;
+  $('next').disabled = idx <= 0;
+  $('raw').href = 'data/' + date + '.json';
+  if (location.hash.slice(1) !== date) history.replaceState(null, '', '#' + date);
+  try {
+    const r = await fetch('data/' + date + '.json', { cache: 'no-cache' });
+    day = r.ok ? await r.json() : null;
+  } catch { day = null; }
+  if (current !== date) return;
+  renderFilters();
+  render();
+}
+
+async function init() {
+  try {
+    const r = await fetch('data/dates.json', { cache: 'no-cache' });
+    dates = r.ok ? await r.json() : [];
+  } catch { dates = []; }
+  if (!dates.length) { $('out').replaceChildren(el('p', { className: 'empty' }, 'No data yet.')); return; }
+  $('date').replaceChildren(...dates.map(d => el('option', { value: d }, prettyDate(d))));
+  $('date').onchange = (e) => load(e.target.value);
+  $('prev').onclick = () => load(dates[dates.indexOf(current) + 1]);
+  $('next').onclick = () => load(dates[dates.indexOf(current) - 1]);
+  window.onhashchange = () => { const h = location.hash.slice(1); if (dates.includes(h) && h !== current) load(h); };
+  const h = location.hash.slice(1);
+  load(dates.includes(h) ? h : dates[0]);
+}
+init();
+</script>
+</body>
+</html>

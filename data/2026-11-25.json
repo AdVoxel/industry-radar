@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-25",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "WebMD Ignite starts selling healthcare ads inside ChatGPT, a category OpenAI banned outright in January",
+      "summary": "AdExchanger, Joanna Gerber, 24 Nov 2026. WebMD Ignite announced a ChatGPT ads offering for health systems and providers; OpenAI's January position was that ads were \"not eligible to appear near sensitive or regulated topics like health\" and healthcare was prohibited entirely. Creative is near-nonexistent as a craft surface - Nora Simmons, VP of activation strategy, calls it a \"relatively constrained creative format\" of an image, brand name and a brief message - yet early work with one academic medical center's cardiology division tested roughly 100 creative variations across messages, contexts and markets. Reporting is views and clicks only: clients cannot see what content their ads appeared beside, not even the type of content, which makes contextual QA impossible in a category where context is the compliance risk.",
+      "url": "https://www.adexchanger.com/marketers/healthcare-ads-are-coming-to-chatgpt/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Amazon buys ChatGPT ads for Black Friday while refusing to let OpenAI's crawlers study its shoppers",
+      "summary": "Digiday, Krystal Scanlon, 24 Nov 2026. Amazon is running Black Friday ads in ChatGPT in the US, in the standard format - favicon, headline, description, \"Learn more\" - and ChatGPT sends users to Amazon search results rather than product pages, using third-party deal-tracking sites to find the products and prices. Both companies declined to comment, and the article gives no crawler names, no robots.txt detail and no performance data, so the blocking half of the headline is asserted rather than shown. eMarketer's Arielle Feger makes the measurement point: routing an agent-sourced shopper into Amazon search \"creates a risk of paying twice for the same customer.\"",
+      "url": "https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/",
+      "source": "digiday.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "AWS agents can now pay Marketplace sellers per request, in dollars, with no human approving each purchase",
+      "summary": "PPC Land, Luis Rijo, 23 Nov 2026, on an AWS announcement of 19 Nov. AWS Billing became a payment option in Bedrock AgentCore payments (type AWS_BILLING_X402, x402 \"exact\" scheme only), letting agents buy APIs, data and content per request on the AWS bill - no wallet, no API keys. Limits: above $0.00 and up to $10,000 per payment, payment tokens valid about five minutes, session budgets enforced, and explicitly no per-transaction human approval. Flagging the obvious caveat: the article is not an advertising story and names no SSP, DSP or measurement vendor - its only ad reference is a clarification that this is \"distinct from the private marketplace deals used in programmatic advertising.\" It matters anyway because \"publishers, data providers and marketing technology vendors\" are named as sellers, and settlement is asynchronous and monthly, which is a reconciliation problem waiting to happen.",
+      "url": "https://ppc.land/ai-agents-can-now-pay-aws-marketplace-sellers-per-request-in-dollars/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Walmart lets Meta's Muse shop its shelves through a gateway it controls - and says nothing about sponsored placements",
+      "summary": "Digiday, Krystal Scanlon, 24 Nov 2026. Walmart built an MCP-based connector giving Muse defined access to search, Q and A, cart building and, with permission, order completion, plus calls to Walmart's own Sparky assistant. The guardrails are the story: Agent Profiles give each agent its own profile inside a customer's account, shoppers can require approval per purchase or cap spend at $50, $100 or $200, and access can be cut at any time. Nothing is said about whether retail media or sponsored products are visible to the agent, and nothing at all about whether agent sessions are separable in reporting or conversions attributable. Abhishek Bora of All Star Elite names the format question directly: brands may end up paying \"not for a sponsored placement\" but for sponsored consideration by the agent. Neither Walmart nor Meta commented.",
+      "url": "https://digiday.com/marketing/walmart-is-letting-metas-muse-shop-its-shelves-but-on-its-own-terms/",
+      "source": "digiday.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Backfill, and a real gap in our coverage: IAB Tech Lab's live-event ad standard closed its comment window on 23 Nov with creative deferred to Phase Four",
+      "summary": "IAB Tech Lab press release, 28 October 2026. Older than our usual window and flagged as such, but this radar has never carried LEAP and the comment deadline passed two days ago, so it is worth catching up. The Live Event Ad Playbook Implementation Guide covers the Forecasting API and the Concurrent Streams API - authentication, identifiers, polling, error handling, rate limits - for inventory whose audience \"grows dramatically in minutes.\" Named backers: Shailley Singh (IAB Tech Lab), Rob Hazan (The Trade Desk), Pramod Jagtap (Amazon Ads), James Wilhite (Index Exchange). The point for a rich media shop is what is NOT in it: no creative specs, no payload size, no latency target, no rendering guidance, no measurement or counting rules. \"Creative readiness\" and versions 1.1 of both APIs are Phase Four, and \"standardized ad pre-fetching to support more consistent execution across live streaming environments\" is listed only as future work. The traffic-shaping layer for live events is being specified before anyone specifies the creative that has to survive it.",
+      "url": "https://iabtechlab.com/press-releases/iab-tech-lab-announces-leap-implementation-guide-for-public-comment/",
+      "source": "iabtechlab.com"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Index Exchange tells buyers MCP is \"plumbing, not intelligence\" - and does not say whether it runs a server",
+      "summary": "PPC Land, Luis Rijo, 23 Nov 2026, covering an undated Index Exchange explainer by Mike Mullin, Senior Product Manager. The useful part is a worked troubleshooting flow for a deal that has stopped delivering: the agent checks deal status, DSP bidding activity, bid blocks and creative audits, surfaces a likely root cause, and proposes three fixes - including temporarily reinstating a previous creative to keep delivery up - with a human approving. That last option is a creative-ops decision an agent now recommends. The guide names five programmatic workflows, no tools, no spec version, no schema, and nothing on how any of these agent actions would be measured, reported or audited. PPC Land's closing question is fair: the piece calls an MCP server \"table stakes\" without saying whether Index Exchange has one.",
+      "url": "https://ppc.land/plumbing-not-intelligence-index-exchange-on-what-mcp-means-for-buyers/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "UPDATE to the 19 Nov item: Microsoft now says its \"biggest bidding upgrade in a decade\" has no single go-live date and has been rolling out since the summer",
+      "summary": "PPC Land, Luis Rijo, 23 Nov 2026. What changed: we logged Carlo Buchmann's 18 Nov Microsoft blog claiming \"the biggest upgrade to bidding models in a decade\" with no methodology. On 23 Nov, Microsoft Ads Liaison Navah Hopkins posted on LinkedIn that \"there isn't a single 'go live' date for any one of these updates, and they've been rolling out since this Summer.\" That retroactively invalidates any before-and-after analysis an advertiser anchored on 18 November. The proof points are internal, global, undated as to rollout: 10% more conversion value per click at similar ROAS (Aug 2026), 8% greater conversion value switching tCPA to tROAS (Aug-Sep 2026), 18% more conversions at similar CPA - which Hopkins narrowed to one specific move, eCPC to Maximize Conversions with a tCPA. No sample sizes, no definition of \"similar\", and no way for an advertiser to tell whether their account has received a given improvement. Compare Microsoft's September AI Max 8%, which was tied to 44 advertiser-run A/B tests.",
+      "url": "https://ppc.land/microsoft-says-its-bidding-upgrade-started-in-summer-not-november-18/",
+      "source": "ppc.land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "OPINION COLUMN: Zefr's CCO argues The Trade Desk should stop defending the open internet and start grading the walled gardens",
+      "summary": "AdExchanger Data-Driven Thinking, Andrew Serby, Chief Commercial Officer of Zefr, 23 Nov 2026. Labelled opinion, by a vendor with a stake, and the page carries no disclosure paragraph - Zefr is not mentioned in the body at all. The argument: TTD should retire \"the open internet\" as its stated purpose, ingest platform reporting, independent measurement and content data from nearly every walled garden, and normalise it against its own CTV and open web buys. Supporting figures are mostly unsourced; the two linked ones are Redseer (open web takes 20-30% of programmatic budgets) and eMarketer (Google, Meta and Amazon at 62.3% of 2026 worldwide digital ad spend). The column never addresses the obvious objection, which is the same one we hit on Samba/OpenX yesterday: a DSP normalising everyone's measurement including its own is marking its own homework. It names no standard, no accreditation body, and no method.",
+      "url": "https://www.adexchanger.com/data-driven-thinking/the-trade-desk-can-win-again-by-embracing-objectivity-and-letting-go-of-the-open-web/",
+      "source": "adexchanger.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Apple's smart glasses hardware reportedly finalized, Siri at the center",
+      "summary": "A Bloomberg report says Apple has largely locked down the hardware for its long-rumored smart glasses (codename N50) — thinner than Meta's second-gen Ray-Ban glasses, with flush cameras and a proprietary magnetic charger, running a pared-down visionOS on an Apple Watch-derived chip. Siri is positioned as the voice interface for booking, ordering and calling via third-party iPhone apps; unveiling expected at WWDC next June.",
+      "url": "https://roadtovr.com/apple-finalizes-smart-glasses-siri-support-report/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Android XR adds OpenXR Spatial Containers support",
+      "summary": "Google is first to implement Khronos's new spec, letting multiple XR apps on different engines (Unity, Godot) share the same physical space, for now limited to full-space apps.",
+      "url": "https://www.uploadvr.com/android-xr-gets-spatial-container-support-to-enable-multi-engine-apps/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Meta pulls Horizon Worlds from its mobile app, teases \"Meta VR\" rebrand",
+      "summary": "Worlds moves to a new \"Horizon Create\" app; the main mobile app may be renamed \"Meta VR\" — same name as Meta's new headset line.",
+      "url": "https://www.uploadvr.com/meta-begins-removing-worlds-from-the-horizon-mobile-app-may-rebrand-it-as-meta-vr/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Microsoft retiring two enterprise mixed-reality apps",
+      "summary": "Dynamics 365 Guides and Remote Assist reach end of support Dec 31, 2026; data stays in Dataverse, Microsoft points customers to Marketplace alternatives.",
+      "url": "https://learn.microsoft.com/en-us/lifecycle/announcements/dynamics-365-guides-remote-assist-end-of-support",
+      "source": "learn.microsoft.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Gucci's Vision Pro runway film draws mixed reviews",
+      "summary": "An immersive 180-degree Vision Pro film of Gucci's Times Square \"GucciCore\" show, free on the Gucci app, is praised for production value but criticized for weak marketing and falling short of full luxury immersion.",
+      "url": "https://www.uploadvr.com/guccis-vision-pro-runway-show-offers-immersive-access-but-the-luxury-experience-falls-short/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Quest adds 3D movie rentals/purchases in the US",
+      "summary": "150+ titles, mostly Disney, including Billie Eilish's \"Hit Me Hard and Soft\" concert film — a content push ahead of the Meta VR Glasses launch.",
+      "url": "https://www.uploadvr.com/quest-gets-3d-movie-rentals-purchases-in-the-us-including-billie-eilish-concert-film/",
+      "source": "uploadvr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Regulators turn skeptical on camera-equipped smart glasses",
+      "summary": "UK government bodies have restricted smart glasses in offices/courts/classrooms; the Dutch DPA is advising against buying AI camera glasses after testing six models — a headwind worth watching for wearable AR ad formats.",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders",
+      "source": "autoriteitpersoonsgegevens.nl"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Game Awards 2026 names Best VR/AR Game nominees: Forefront, Into the Radius 2, Little Nightmares VR: Altered Echoes, TMNT: Empire City, Thief VR: Legacy of Shadow",
+      "summary": "",
+      "url": "https://roadtovr.com/game-awards-2026-best-vr-games/",
+      "source": "roadtovr.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Meta's $1M VR Start developer contest wraps up submissions",
+      "summary": "Entries include a desk-battle game, a Portal-style hand-interaction title, a TV companion app and a drawing tool.",
+      "url": "https://skarredghost.com/2026/11/23/steam-machine-vr/",
+      "source": "skarredghost.com"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "Airlines and hospitals expand XR training",
+      "summary": "CommuteAir adopted Varjo's XR-4 headsets for pilot training; Cook Medical is partnering with MediView XR to bring AR-guided imaging (CT/MRI + live ultrasound) into physician training.",
+      "url": "https://www.commuteair.com/2026/11/18/mixed-reality-pilot-training-commuteair-adds-varjo-xr-4/",
+      "source": "commuteair.com"
+    }
+  ]
+}
