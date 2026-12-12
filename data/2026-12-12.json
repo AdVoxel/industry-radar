@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Magnite buys Yospace from RTL Deutschland for server-side ad insertion in live sport",
+      "summary": "Price undisclosed, closing in January. Yospace brings dynamic ad insertion for live streams and a squeezeback format, and Magnite names bid-request spikes during live events as the problem it wants to solve. No measurement method is described.",
+      "url": "https://www.adexchanger.com/tv/magnite-buys-yospace-to-bring-better-programmatic-ads-to-live-sports/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Bigged raises a $1m pre-seed for a pre-flight Meta creative score",
+      "summary": "Led by super{set}. Its Preflight-1 model, trained on over $230m of Meta ad spend, splices elements of past high performers into thousands of candidate ads. The 1.6x uplift threshold it quotes comes with no method.",
+      "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Idomoo puts an autonomous video agent inside Samsung's VXT, built on layers rather than diffusion",
+      "summary": "The Lucas agent has generated DOOH and CTV midroll ads on Samsung since August, editing layered video through the Vasco engine and Strata model instead of regenerating whole assets. It is kept off Samsung's premium TV home screen ads.",
+      "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "YouTube puts Google Pay checkout inside the ad unit on TV and mobile",
+      "summary": "Shoppers can buy directly within YouTube ads via the Universal Commerce Protocol. No creative spec has been published.",
+      "url": "https://www.adweek.com/commerce/shoppers-can-now-buy-directly-within-youtube-ads/",
+      "source": "Adweek"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "A Google DeepMind job listing describes generative creative rendering for ads in Gemini",
+      "summary": "Job listing, not an announcement: the role covers generative creative rendering and low-latency serving, the most specific public hint yet of how ads inside an AI assistant would be built.",
+      "url": "https://www.seroundtable.com/google-ads-to-gemini-42692.html",
+      "source": "Search Engine Roundtable"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon and Google both change what counts as an impression, and Amazon expects reported volumes to fall 63%",
+      "summary": "Both move to a new impression-counting basis in 2027 within weeks of each other. Google has published no estimate of its own impact.",
+      "url": "https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Nielsen splits into four and hands its advertiser-facing tools to DoubleVerify",
+      "summary": "Announced a week after DoubleVerify closed its $2.15bn purchase.",
+      "url": "https://ppc.land/nielsen-splits-in-four-as-doubleverify-takes-over-its-advertiser-tools/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "EU General Court upholds the 2023 emergency ban on Meta's behavioural ad data",
+      "summary": "Behavioural advertising on Meta in the EEA stays consent-only, with no end date.",
+      "url": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "IAS's Nick Welch says CTV sellers that withhold data will lose out",
+      "summary": "He points buyers at IAB Europe's CTV framework (16 metrics, 5 principles, published 1 October). The source is a podcast interview.",
+      "url": "https://ppc.land/streaming-tv-sellers-that-withhold-data-will-lose-out-iass-nick-welch-says/",
+      "source": "PPC Land"
+    }
+  ]
+}
