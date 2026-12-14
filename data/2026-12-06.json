@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "WPP Media: 11% ad growth in 2026, social video to overtake TV in 2027",
+      "summary": "WPP Media raised its 2026 global ad revenue growth forecast to 11% and expects 8.5% in 2027. Social video took 34.5% of global ad revenue this year and should overtake linear plus streaming TV next year; generative search revenue is forecast to double to $22.9bn in 2027.",
+      "url": "https://www.adexchanger.com/agencies/wpp-strap-in-for-radical-uncertainty-and-a-decline-in-ad-revenue-growth/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Meta sued over invalid-click filtering patents",
+      "summary": "Chandler Wilkinson LLC, owned by Authenticlick co-founder Joel Berman, sued Meta on December 4 in the Central District of California, alleging Meta's systems for filtering invalid clicks from ad bills infringe five patents dating from 2005. It seeks a royalty and an injunction.",
+      "url": "https://ppc.land/meta-sued-over-click-fraud-patents-as-coca-cola-faces-a-suit-over-texts/",
+      "source": "PPC Land"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Veylan: AdTheorent co-founder's new 'AI harness' startup",
+      "summary": "Founded 2024 by Anthony Iacavone with CPO Dirk Shaw, 35 full-time staff, one institutional round from Story Ventures (amount undisclosed). Sells a consultative onboarding sprint of about 30 days.",
+      "url": "https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Profound launches marketing to coding agents, with four metrics",
+      "summary": "Profound's 'Coding Agent Experience' tracks whether software is present, recommended, an alternative or rejected when agents like Claude Code or Codex choose tools, using prompt data from licensed panels. No customers or figures disclosed.",
+      "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "OpenAI pays advertisers up to $300k in credits to hit ChatGPT Ads targets",
+      "summary": "Existing advertisers get 20% credits on spend above a baseline (minimum $100k over, capped at $300k); new advertisers 10% on the first $100k. A conversion test requires a validated Conversions API and Event Quality Score above seven. The $3bn run rate CFO Sarah Friar cited was annualised from Cyber Monday.",
+      "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "81% of AI-built sites fail Google's Core Web Vitals",
+      "summary": "From a Google Chrome engineer's talk: 91,796 AI-built sites in the October HTTP Archive crawl; sites on vibe-coding platform subdomains pass all three CWV only 18.8% of the time, with average LCP of 3,697ms on Android. Nobody has measured how ads behave on them.",
+      "url": "https://ppc.land/fast-to-build-slow-to-load-81-of-ai-built-sites-fail-googles-speed-test/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Google confirms a pilot of search ads on early, browsing-stage queries",
+      "summary": "Nick Fox told Fortune Brainstorm AI on December 7 that a pilot of ads against exploratory questions began in recent weeks. No format, country or pricing disclosed.",
+      "url": "https://ppc.land/tf1-bids-eur1-9bn-for-m6-as-google-tests-search-ads-for-people-just-browsing/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "CTV's IP-to-email match is wrong 84% of the time, practitioners say on stage",
+      "summary": "At Digiday's Programmatic Marketing Summit, Intermedia's David Nyurenberg argued CTV can't be graded like Google or Meta because conversions happen on a different device; a Truthset study found IP-to-email matches wrong 84% of the time. No sample size given.",
+      "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Butler/Till to put a fifth of its buying through agents by next December",
+      "summary": "About 10% of media buying through agents by January, doubling by December, under supervision. No metric, holdout or control is named, and the share is not specified as spend or number of buys.",
+      "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Opinion: Meta's chief data officer says incrementality testing got cheap",
+      "summary": "Alex Schultz (Meta) argues geo-lift and always-on testing have made measurement cheaper than ever, yet marketers still lean on post-click attribution that credits the click that harvested demand. Opinion column by a Meta executive.",
+      "url": "https://www.adexchanger.com/data-driven-thinking/incrementality-testing-got-cheap-why-are-marketers-and-business-schools-still-ignoring-it/",
+      "source": "AdExchanger"
+    }
+  ]
+}

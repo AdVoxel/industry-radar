@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "WPP's CTO: agentic buying is now a commercial problem, not a tech one",
+      "summary": "Stephan Pretorius says the technical side is 'closer to done'; what remains is the operating model with publishers, what they expose to agents, and trust. eMarketer forecasts agentic media transactions above $5bn in 2027, mostly in walled gardens. Measurement is not addressed.",
+      "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Eskimi opens programmatic access to VIOOH's DOOH in 50 markets (press release)",
+      "summary": "Eskimi buyers get VIOOH inventory across 50 countries, about 530 billion monthly impressions, with live reporting on delivery, reach and cost. Vendor release via ExchangeWire PressBox.",
+      "url": "https://www.exchangewire.com/blog/2026/12/11/eskimi-partners-with-viooh-to-unlock-access-to-programmatic-dooh-in-50-markets/",
+      "source": "ExchangeWire"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Magic Leap's new Texas plant will make up to 10M AR waveguides a year",
+      "summary": "Magic Leap is moving its HQ to Pflugerville, near Austin: a 167,000 sq ft site with a 40,000 sq ft clean room able to produce 8 to 10 million waveguides annually. Groundbreaking is expected in January 2027; the Plantation, Florida site stays open. No customers are named.",
+      "url": "https://roadtovr.com/magic-leap-new-hq-ar-waveguide-optics/",
+      "source": "Road to VR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Google and Samsung's Intelligent Eyewear goes on sale at Warby Parker and Gentle Monster",
+      "summary": "The Gemini glasses went on general sale December 10, from $395 at Warby Parker and $449–$489 at Gentle Monster. Only some Warby Parker frames ship without a published wait; other windows run from December 14 to April.",
+      "url": "https://vr.org/articles/google-intelligent-eyewear-on-sale-reviews-which-pairs-ship-now-2026",
+      "source": "VR.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Xiaomi AI Glasses Pro launch in China at 2,799 yuan",
+      "summary": "Launched December 10 in Beijing (about $419), with infrared cameras in the nose pads for gaze-based assistance and an iris check for Alipay payments. No date for other countries.",
+      "url": "https://vr.org/articles/xiaomi-ai-glasses-pro-2799-yuan-4k-video-eye-tracking-nose-pads-2026",
+      "source": "VR.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Crunchyroll gets a dedicated Quest app",
+      "summary": "The free app is on the Meta Horizon Store for Quest 2 and newer; viewing needs a subscription ($10–$18/month). No offline downloads on Quest yet, unlike the Vision Pro version.",
+      "url": "https://roadtovr.com/crunchyroll-anime-quest-app-release-free/",
+      "source": "Road to VR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Little Nightmares VR: Altered Echoes wins Best VR/AR Game at The Game Awards",
+      "summary": "It beat Forefront, Into the Radius 2, TMNT: Empire City and Thief VR, in the pre-show. It costs $29.99 on Quest and PS VR2.",
+      "url": "https://vr.org/articles/little-nightmares-vr-altered-echoes-wins-best-vr-ar-game-awards-2026",
+      "source": "VR.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "CloverPit VR brings its debt-horror slot machine to Quest and PC VR in early 2027",
+      "summary": "Reveal trailer for the VR version of the roguelike gambling horror game.",
+      "url": "https://roadtovr.com/cloverpit-vr-reveal-trailer-release-date-quest-steamvr/",
+      "source": "Road to VR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Evil Dead: Welcome Home announced for Pico Space Pro",
+      "summary": "A VR experience set in the Evil Dead universe, made for Pico's new premium headset.",
+      "url": "https://www.uploadvr.com/evil-dead-welcome-home-is-a-vr-experience-for-pico-space-pro-set-in-the-cult-classic-universe/",
+      "source": "UploadVR"
+    }
+  ]
+}

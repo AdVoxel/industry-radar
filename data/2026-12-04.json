@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Stagwell buys Future's B2B division for $74m",
+      "summary": "The unit includes SmartBrief, ITPro and TVTech and earned $68m last year. Future's programmatic ad revenue across its portfolio fell 26% to $56m last fiscal year, tied to a 21% drop in website sessions — a measure of what search decline is doing to open-web display supply.",
+      "url": "https://www.adexchanger.com/daily-news-roundup/friday-04122026/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Sundogs: AI models cite plain, factual video over polished ads",
+      "summary": "A Sundogs and Jellyfish study of 3,900 videos found engagement and source credibility barely predict which videos AI models cite; specific, functional videos with claims and competitor comparisons do better. Creators make 60-70% of AI-cited videos versus under 10% for brands — a production brief that runs against brand-film instincts.",
+      "url": "https://www.adexchanger.com/streamlined/ai-models-dont-care-about-your-brand-your-views-or-your-production-budget/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Brands are piloting Christmas microdramas",
+      "summary": "Digiday counted 13 brands running festive microdrama series this season, treating the episodic format as a low-cost seasonal pilot they can scale if it works. Measurement of the format is still unresolved.",
+      "url": "https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Google pulls Shopping ads in Italy from December 16",
+      "summary": "Merchant Shopping, Comparison Shopping Service and local inventory ads will disappear from Search, image search and Lens for Italian users; text ads, YouTube Shopping and display are unaffected. Google cited an application for an interim injunction but named no court or end date.",
+      "url": "https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "IAB study: AI discovery is breaking path-to-purchase tracking",
+      "summary": "The IAB's AI Impact On Attribution Study says more than 78% of US marketers report some disruption in tracking the path to purchase because of AI discovery; roughly two-thirds still see it as a chance to improve measurement later.",
+      "url": "https://www.adexchanger.com/daily-news-roundup/friday-04122026/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "EU Commission: Meta breached the DSA on scam ads (preliminary)",
+      "summary": "The Commission's December 3 preliminary finding says scam ads generated billions of EU impressions and Meta lacked effective measures, including advertiser verification. No fine yet; the ceiling is 6% of global turnover. Expect tighter advertiser verification on Meta in Europe.",
+      "url": "https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "KiWear Ring turns finger gestures into input for XR glasses",
+      "summary": "A 5-gram, 3mm-thick smart ring that maps gestures to taps, swipes, keyboard commands and air-mouse movement over Bluetooth. UploadVR got it working with Xreal One Pro, Viture Luma Pro, Rokid Max 2 and Quest 3 (RayNeo X2 refused the connection). Kickstarter pricing starts at $299 and the company says shipping has begun.",
+      "url": "https://www.uploadvr.com/kiwear-ring-is-an-intriguing-answer-to-xrs-portable-input-problem/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "KAT Walk C3 Ultra reviewed: a good VR treadmill at a lower price",
+      "summary": "UploadVR's review of KAT VR's C3 Ultra locomotion treadmill concludes it is a good treadmill at a great price.",
+      "url": "https://www.uploadvr.com/kat-walk-c3-ultra-review-good-vr-treadmill-great-price/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Drifters: Blackout Crew sets January 14 launch on Quest and PC VR",
+      "summary": "The sci-fi co-op extraction shooter got a new trailer and a January 14 release date for Quest and PC VR headsets.",
+      "url": "https://roadtovr.com/drifters-vr-quest-steam-release-date-trailer/",
+      "source": "Road to VR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Real VR Fishing adds Polar Opposites DLC",
+      "summary": "The new DLC takes anglers to locations in New Zealand and Northern Europe.",
+      "url": "https://www.uploadvr.com/real-vr-fishings-polar-opposites-dlc-takes-anglers-to-new-zealand-northern-europe/",
+      "source": "UploadVR"
+    }
+  ]
+}

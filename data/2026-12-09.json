@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Camouflaj goes independent after Meta's VR retreat; first job is a Lumines Arise port",
+      "summary": "Meta closed several internal VR studios this year and Camouflaj was nearly dismantled; founder Ryan Payton has relaunched it as an independent studio with 'multiple VR titles in the works'. Its first project, a Quest 3 port of Lumines Arise with Enhance, launches December 14 and joins Meta Horizon+.",
+      "url": "https://roadtovr.com/camouflaj-metas-vr-retreat-ceo-ryan-payton/",
+      "source": "Road to VR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Advertising & media",
+      "headline": "Billie Eilish and James Cameron's 3D concert film comes to Quest",
+      "summary": "'Hit Me Hard And Soft: The Tour (Live In 3D)', co-directed by Cameron and Eilish, is available to rent or buy in the Meta TV app and is exclusive to Quest through December 31. It is a 3D film on a flat panel, not 180°/360° video.",
+      "url": "https://www.uploadvr.com/billie-eilish-james-cameron-delivered-a-3d-concert-spectacle/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "PTC completes the sale of Vuforia to frontline.io's parent",
+      "summary": "PTC sold the Vuforia business to LLStudio's frontline.io (closed December 1, terms undisclosed). Vuforia Engine agreements transfer over several months; PTC keeps supporting Vuforia Studio, whose April 2027 end date for the PTC-hosted service is unchanged.",
+      "url": "https://vr.org/articles/vuforia-engine-sale-completed-frontline-io-llstudio-ptc-2026",
+      "source": "VR.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "VR Games Showcase: Ghosts of Tabor: Fury, Guardians Planetfall, Two Point Hospital MR",
+      "summary": "Highlights: free-to-play PvP Ghosts of Tabor: Fury on Quest December 16; Guardians Planetfall on PC VR and Quest February 11; VR MMO Eldramoor in Early Access March 4; FlatOut 4 VR on PS VR2 December 15; Two Point Hospital: MR Edition for Quest 3 and Meta VR Glasses in spring 2027.",
+      "url": "https://www.uploadvr.com/vr-games-showcase-recap-december-2026/",
+      "source": "UploadVR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "Battlemarked gets a free campaign editor beta on Steam",
+      "summary": "Demeo x Dungeons & Dragons: Battlemarked's Campaign Editor entered beta on December 8. Campaigns can only be built on Steam but can be played by friends on Steam and Quest via room code.",
+      "url": "https://vr.org/articles/battlemarked-campaign-editor-beta-steam-only-quest-play-2026",
+      "source": "VR.org"
+    }
+  ]
+}

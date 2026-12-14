@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "digest": "VR/AR Digest",
+      "category": "Other",
+      "headline": "Meta says museum-mode glasses record nothing and are reset after every use",
+      "summary": "For the loaner glasses at the Computer History Museum's XR exhibit, Meta says museum mode disables camera capture, stores no data and factory-resets the device after each visitor.",
+      "url": "https://vr.org/articles/meta-museum-mode-computer-history-museum-camera-capture-off-factory-reset-2026",
+      "source": "VR.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Spymaster reaches 1.0",
+      "summary": "UploadVR reviews the 1.0 release of the ninety-second spy game, calling it the longest and quirkiest ninety seconds in VR gaming.",
+      "url": "https://www.uploadvr.com/spymaster-1-0-review-the-longest-quirkiest-ninety-seconds-in-vr-gaming/",
+      "source": "UploadVR"
+    }
+  ]
+}

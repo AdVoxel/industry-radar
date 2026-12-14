@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Velocity Media Group launches to roll up small DOOH platforms",
+      "summary": "Led by former Screenvision CEO John Partilla and backed by private individuals, it takes stakes in DOOH firms with EBITDA of $5m or less across hospitality, retail and cinema; first deal is a minority stake in cinema-lobby seller Velocity Digital Solutions. No funding total disclosed.",
+      "url": "https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Viant to cut about 8% of staff despite record revenue",
+      "summary": "The DSP expects about $7.3m in costs ($4.3m non-cash stock comp) after record Q3 revenue of $110.4m, up 29%.",
+      "url": "https://ppc.land/brave-sues-google-over-default-deals-as-christmas-songs-take-over-youtube/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google Ads adds tag gateway diagnostics",
+      "summary": "Two new checks flag tags still loading from Google rather than the advertiser's own domain, and missing geolocation data — Google pushing first-party tag serving. Google is also testing short product description lines on Shopping ads in AI Mode.",
+      "url": "https://ppc.land/brave-sues-google-over-default-deals-as-christmas-songs-take-over-youtube/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Casas modulares em madeira",
+      "category": "Notícias e novas soluções",
+      "headline": "Anúncios de casas modulares e pré-fabricadas sobem 31% no Imovirtual",
+      "summary": "Análise do Imovirtual a jan.–nov. de 2026 face ao mesmo período de 2025: construção modular +47,7%, pré-fabricação +16,7%. Setúbal (23,7%), Lisboa (18,8%), Porto, Braga e Leiria concentram cerca de 78% dos anúncios. Sem preços médios.",
+      "url": "https://executivedigest.sapo.pt/casas-modulares-e-pre-fabricadas-ganham-terreno-em-portugal-saiba-onde-se-concentra-a-oferta-e-o-que-deve-ter-em-conta-antes-de-comprar/",
+      "source": "Executive Digest"
+    },
+    {
+      "digest": "Casas modulares em madeira",
+      "category": "Novos modelos no mercado",
+      "headline": "Sem modelos novos de madeira confirmados nesta semana",
+      "summary": "Não foi encontrado nenhum lançamento de modelo em madeira com data na semana de 30 nov. a 7 dez.",
+      "url": "",
+      "source": ""
+    },
+    {
+      "digest": "Casas modulares em madeira",
+      "category": "Financiamento",
+      "headline": "Sem novidades; o que os bancos oferecem hoje",
+      "summary": "Sem alterações na semana. Segundo a DECO PROteste (ago. 2026): Abanca, BPI, Montepio e UCI aplicam as condições do crédito habitação normal; a CGD tem produto próprio com prazo máximo de 25 anos; o Santander analisa caso a caso; o Crédito Agrícola não financia. Financiamento de 80–90% do menor valor entre preço e avaliação; exige licença, registo e ligação permanente ao solo; o terreno não está incluído.",
+      "url": "https://www.deco.proteste.pt/dinheiro/comprar-vender-casa/noticias/credito-casas-modulares-bancos-financiam-condicoes",
+      "source": "DECO PROteste"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Meta glasses can't handle calls on Android 17 on some Motorola and Nothing phones",
+      "summary": "Ray-Ban and Oakley Meta glasses fail on phone calls on Android 17 on Motorola Signature, Edge 70, Edge 70 Fusion, Edge 50 Ultra and Nothing Phone (3). Nothing promised a December fix; Motorola said it had no root cause or timeline. The only reported workaround is pairing from Android settings instead of the Meta AI app.",
+      "url": "https://vr.org/articles/android-17-meta-glasses-calls-broken-motorola-nothing-2026",
+      "source": "VR.org"
+    }
+  ]
+}
