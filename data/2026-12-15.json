@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "First Xreal Aura update improves hand tracking and thermals",
+      "summary": "Xreal's first software update for the Aura glasses rolled out on December 14. It targets hand tracking, thermals and wired mirror quality.",
+      "url": "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more",
+      "source": "9to5Google"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "RayNeo reportedly passes 1 million glasses sold and a $1B valuation",
+      "summary": "A weekly XR roundup reports TCL-backed RayNeo has sold over 1 million glasses worldwide and reached unicorn status after a funding round. Figures come from a secondary roundup, so treat them as unconfirmed.",
+      "url": "https://skarredghost.com/2026/12/15/google-glasses-rayneo/",
+      "source": "The Ghost Howls"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Snap Specs get lukewarm hands-on reactions at UnitedXR",
+      "summary": "Reviewers who tried Snap's Specs at UnitedXR 2026 found them heavy and bulky, with noticeable hand-tracking latency.",
+      "url": "https://skarredghost.com/2026/12/15/google-glasses-rayneo/",
+      "source": "The Ghost Howls"
+    }
+  ]
+}
