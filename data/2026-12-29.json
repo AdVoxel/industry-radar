@@ -136,6 +136,70 @@
       "summary": "290 m², terreno urbano vedado com projeto aprovado (detalhes não indicados). Centro de Alenquer, venda particular.",
       "url": "https://www.imovirtual.com/pt/anuncio/terreno-urbano-de-290-m-com-projeto-aprovado-no-centro-de-alenquer-ID1jmye",
       "source": "Imovirtual (particular)"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "AppLovin offers about $1.5bn for Criteo, and the prize is the shopper graph, not the banners",
+      "summary": "AppLovin made a binding put-option offer for Criteo on 16 December, valued at about $1.5bn and a 50%+ premium. AppLovin is contractually committed for one month and owes a $90m fee if shareholders approve but antitrust or financing blocks the deal. Former Criteo staff told AdExchanger the real draw is the shopper identity graph that would feed AppLovin's Axon optimiser. Criteo's display retargeting is described as secondary, and nothing is said about its creative stack. EU antitrust review and a headcount mismatch (3,649 at Criteo vs under 900 at AppLovin) are the open risks.",
+      "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Google bars AI agents from DV360, CM360 and Ad Manager while it tests ads inside AI Overviews and AI Mode",
+      "summary": "From January 2027, Google's Platforms policy prohibits 'unauthorized autonomous browser access' to DV360, Campaign Manager 360, SA360, Google Ad Manager and Authorized Buyers. That covers agents, agentic browsers and scripts, even ones that only read data, with suspension as the sanction. Google Ads itself is exempt, and buyers are pointed to the DV360 API v5. In the same week, the WSJ-reported 'Intentional Discovery' test puts text ads, product carousels and a conversational 'Sponsored' section with a Gemini-written rationale inside AI answers, and no measurement method is described.",
+      "url": "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Apple builds Global Privacy Control into Safari 27.3, off by default, days before California's browser opt-out law",
+      "summary": "Safari 27.3 on iOS, iPadOS, macOS and visionOS adds a 'use Global Privacy Control' toggle under Advanced settings. It is off by default and sends a do-not-sell/share signal with every page request, which ad code can read without a banner. California's AB 566 requires browsers to offer such a signal from 1 January 2027, and about a dozen US states require businesses to honour it. Its legal status in Europe is unsettled, according to Digiday. An April webXray audit, disputed by Google, Meta and Microsoft, found 55% of sites still set ad cookies after receiving the signal.",
+      "url": "https://digiday.com/marketing/wtf-is-global-privacy-control-and-why-did-apple-just-build-it-into-safari/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon's Measurement Studies API lets software order 14 study types, and Amazon can be the measurer",
+      "summary": "A beta Measurement Studies API, in Amazon's release notes from 21 December, replaces the old DSP measurement API. It lets software find, fund, run and cancel brand lift, creative testing, attention, incremental reach, MMM, MTA and offline sales-lift studies, among others. It covers 14 study types, up from four, in 20 countries. Amazon's own guide says a study is run by 'a measurement vendor, such as Amazon or a third-party research partner', so Amazon can be seller, operator and grader at once. No prices are published, and 'complimentary' studies can still be billed.",
+      "url": "https://ppc.land/amazon-lets-software-order-ad-studies-the-measurer-may-be-amazon-itself/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon writes one-sale-one-ad halo attribution for authors, and counts views for vCPM display",
+      "summary": "From 1 January 2027, Amazon credits each book sale to at most one ad across all advertisers, using a 14-day window. The ranking is a click on the purchased book's ad, then a click on a halo ad for another book by the same pen name, then a view of each in the same order. Views count only for Sponsored Brands and Display campaigns billed by viewable CPM. Purchases, ROAS and KENP figures include halo by default. Amazon's own 10 December announcement said mid-January, which conflicts with the 1 January date on the help pages.",
+      "url": "https://ppc.land/one-sale-one-ad-amazon-ranks-which-author-campaign-gets-the-credit/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "OpenAI keeps ChatGPT ads away from debt, eviction and serious-illness conversations, judged per placement",
+      "summary": "Version 1.8 of OpenAI's ad policy, changed quietly via changelog, excludes ads next to conversations about serious illness, eviction, deportation or custody loss, debt in collections and lost benefits, even when the topic is discussed generally. Placement is judged on the surrounding conversation, not keywords, so routine questions like filing taxes can still carry ads. OpenAI gave no figure for how much inventory this removes. Financial services rose from 2% to 13% of US ChatGPT ad spend between April and August, according to Sensor Tower data cited by PPC Land.",
+      "url": "https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Korea's competition regulator: 57% of adults say they can't tell an AI recommendation from an ad",
+      "summary": "A KFTC market study (about 500 adults surveyed September to November 2026, plus 36 companies) found 56.8% say they cannot tell objective AI product recommendations from paid ones. Another 39.6% say they cannot spot an ad using an AI-generated expert. These are self-reported answers, not tested exposure. The commission argues that banner-style labels work less well when ads are folded into conversation. Korea already requires a virtual-person notice on ads with AI-generated experts (since 1 June 2026), and clearer paid-recommendation disclosure is now on its list of future improvements.",
+      "url": "https://ppc.land/advice-or-an-ad-when-ai-recommends-57-of-koreans-surveyed-cant-tell/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "The Trade Desk switches off Solimar on 2 February, and optimisation and SPP become opt-in in Kokai",
+      "summary": "TTD confirmed that Solimar and all legacy interfaces will be discontinued from 2 February 2027. Remaining campaigns move to Kokai by end of Q1, with custom timelines for API integrations that call Solimar-specific endpoints. Buyers lose Solimar reporting and midflight edits on grandfathered campaigns. In Kokai, optimisation modes and supply-path optimisation are now opt-in rather than on by default. TTD says historical data carries over.",
+      "url": "https://www.adexchanger.com/programmatic/its-official-the-trade-desk-sunsets-solimar/",
+      "source": "AdExchanger"
     }
   ]
 }
