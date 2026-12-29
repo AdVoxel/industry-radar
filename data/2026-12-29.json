@@ -200,6 +200,54 @@
       "summary": "TTD confirmed that Solimar and all legacy interfaces will be discontinued from 2 February 2027. Remaining campaigns move to Kokai by end of Q1, with custom timelines for API integrations that call Solimar-specific endpoints. Buyers lose Solimar reporting and midflight edits on grandfathered campaigns. In Kokai, optimisation modes and supply-path optimisation are now opt-in rather than on by default. TTD says historical data carries over.",
       "url": "https://www.adexchanger.com/programmatic/its-official-the-trade-desk-sunsets-solimar/",
       "source": "AdExchanger"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Bigscreen starts selling SteamVR base stations at $229",
+      "summary": "Bigscreen now sells HTC-made SteamVR 2.0 base stations for $229 each, initially offered to US customers buying a Beyond 2 or 2e.",
+      "url": "https://roadtovr.com/bigscreen-steamvr-base-stations-sales-begin/",
+      "source": "Road to VR"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "128GB Quest 3S sold out at Meta, resellers ask $519",
+      "summary": "Meta's US store is out of the $349 128GB Quest 3S, and a reseller is asking $519. The 256GB model is still available at $449.99.",
+      "url": "https://vr.org/articles/quest-3s-128gb-sold-out-meta-resellers-519-december-2026",
+      "source": "VR.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "NIMO to demo a smart-glasses lens that changes prescription in the frame",
+      "summary": "NIMO's EyeFit lens adjusts its prescription without swapping lenses. Only an animation has been shown so far; a working demo is promised at CES on January 6.",
+      "url": "https://vr.org/articles/nimo-eyefit-adjustable-lens-smart-glasses-0-6-mm-ces-2027",
+      "source": "VR.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Hardware",
+      "headline": "Lawaken X Pro glasses have a removable camera but can auto-record conversations",
+      "summary": "Shown ahead of CES 2027, the X Pro has a detachable camera, but its microphones stay on and an app setting can record conversations automatically.",
+      "url": "https://vr.org/articles/lawaken-x-pro-detachable-camera-auto-recording-glasses-ces-2027",
+      "source": "VR.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Software",
+      "headline": "bHaptics' AI haptics engine covers 12 PC games and no VR titles yet",
+      "summary": "bHaptics' audio-to-haptic software, headed to CES 2027, works with 12 PC games on its own list, none of them VR.",
+      "url": "https://vr.org/articles/bhaptics-ai-audio-to-haptic-engine-12-pc-games-no-vr-ces-2027",
+      "source": "VR.org"
+    },
+    {
+      "digest": "VR/AR Digest",
+      "category": "Games",
+      "headline": "Road to VR picks 30 VR games to watch in 2027",
+      "summary": "A roundup of upcoming Quest, SteamVR and PS VR2 releases, including Ace Attorney: Dual Destinies and Beat Saber: Flux.",
+      "url": "https://roadtovr.com/vr-games-releasing-2027-quest-steamvr-psvr-2/",
+      "source": "Road to VR"
     }
   ]
 }
