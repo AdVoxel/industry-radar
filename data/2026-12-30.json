@@ -64,6 +64,78 @@
       "summary": "Ministro Pinto Luz anunciou (17/12) a reabilitação do bairro prisional de Vale de Judeus e construção em terrenos disponíveis, para trabalhadores da Justiça e arrendamento acessível; decisão sobre a cedência esperada nos primeiros meses de 2027.",
       "url": "https://www.noticiasaominuto.com/pais/3101442/governo-preve-criar-200-habitacoes-na-azambuja-com-patrimonio-do-estado",
       "source": "Notícias ao Minuto / Lusa"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "Launchpoint raises a $45m Series A to sell creator videos like a TV buy, at a fixed CPM",
+      "summary": "Launchpoint, a programmatic creator-marketing platform with about 30 staff, raised $45m led by Goodwater Capital and Google Ventures, and works across Snapchat, Instagram, TikTok and LinkedIn for clients including Unilever and Uber (AdExchanger, 16 Dec). Brands write a brief, a predictive model matches creators on audience, style, location and past conversions, and an AI model checks each video against brand guidelines and disclosures and suggests edits such as moving the CTA earlier. Deals are priced at a fixed CPM and paid up front, and the campaign runs until the views are delivered, so a creator video is bought on views, not on any outcome or attention measure.",
+      "url": "https://www.adexchanger.com/marketers/what-happens-when-creator-marketing-goes-programmatic/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "IAB Tech Lab finalises OpenProposal 1.0, and agents now name creative from one format registry",
+      "summary": "IAB Tech Lab announced the final OpenProposal 1.0 on 17 December: a 43-field object a seller's agent and a buyer's agent use to agree a media buy, with each side computing a fingerprint of the agreed deal. Creative is named from a single versioned registry (2026.1, IDs such as display/1x1 or linear/30), seeded from the IAB New Ad Portfolio, the video and CTV format guidelines and OpenRTB Native 1.2, according to PPC Land's reading of the spec. Only out-of-home is final in 1.0; other channels finalise in early 2027, and comparing guarantees across channels is listed as future work. A format missing from the registry has no ID an agent can negotiate over.",
+      "url": "https://iabtechlab.com/openproposal-v1-brings-structure-to-agents-buying-and-selling-media/",
+      "source": "IAB Tech Lab"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Displayce opens its agentic DOOH suite to any ad platform, but humans still assign the creative",
+      "summary": "Displayce has opened its agentic DOOH suite and APIs, connected over MCP, to CTV, social, retail media and buying platforms, which can resell DOOH across more than 2 million screens in 80 countries under their own brand and reporting (ExchangeWire PressBox, 17 Dec; press release). Three agents turn a natural-language brief into a plan, set up the campaign and report results, while traders keep final validation, budget and creative assignment. The one result cited is a TikTok Out-of-Phone campaign with weather triggers and a '26-point consideration uplift', with no methodology given.",
+      "url": "https://www.exchangewire.com/blog/2026/12/17/dooh-goes-native-displayce-opens-its-technology-to-every-ad-tech-platform/",
+      "source": "ExchangeWire"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "NBCUniversal sells 'Viral Moments' against fandom as it spikes, across Peacock, Meta, TikTok and YouTube",
+      "summary": "NBCU's new Viral Moments unit uses search and social signals to find where fandom is building in real time, and optimises sponsors' ads to that moment on Peacock, Meta, TikTok and YouTube (Marketing Brew, 18 Dec). It sits alongside Fandom First (the first ad slot in a break, with related social content) and Arrival Ads on Peacock launch, which NBCU says are sold out to 25 partners. The article gives no creative spec and no measurement method, so the creative has to be ready before the moment arrives, and nobody has said how results will be counted across four platforms.",
+      "url": "https://www.marketingbrew.com/stories/nbcuniversal-viral-moments-youtube-tiktok-contextual-targeting",
+      "source": "Marketing Brew"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google and OpenAI's free AI-visibility data squeezes GEO vendors, and buyers say it is 'very limited'",
+      "summary": "Digiday (30 Dec) reports that Google's Search Console now shows traffic from AI Overviews and AI Mode worldwide, and that OpenAI's Business Hub counts how often ChatGPT mentions a brand but not in what context. Agencies say procurement will ask why they pay for third-party GEO tools: one estimates about 60% of client brands use Profound (valued at $1.8bn in September), and Brandtech says 'standalone prompt tracking is dead'. A MediaSense/ISBA report found marketers still cannot tie AI visibility to commercial outcomes.",
+      "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "The Irish Times proves its custom segments with attention data, not just clicks",
+      "summary": "The Irish Times built more than 700 advertiser-specific segments in Permutive from signals such as classified-listing engagement and business readership, and checked them against attention data from Amplified (AdExchanger, 21 Dec). In A/B tests with local agencies it reports 38% higher CTR, 17% higher active attention rate, 74% more attention seconds and 13% higher viewability, and new-advertiser revenue up 14%. These are the publisher's own figures, against an Irish market where display fell 7% and 78% of digital spend goes to social.",
+      "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Update: the cookie-rejection class actions reach Naadam and KEEN, with T-Mobile on a similar theory",
+      "summary": "Levi & Korsinsky, the firm behind the Royal Caribbean, AccuWeather and Betterment suits we logged in November and December, has filed against Naadam (C.D. Cal., 22 Dec) and KEEN (D. Or., 15 Dec) for firing tags after shoppers rejected cookies (PPC Land, 30 Dec). What changed: Google, Meta and MNTN are named as data recipients for Naadam, and Meta, Microsoft and X for KEEN, none of them as defendants, and the claims now include the Federal Wiretap Act. PPC Land also cites a T-Mobile case filed on 23 December on a similar theory. Every tag on a page now has to actually obey the consent banner.",
+      "url": "https://ppc.land/naadam-and-keen-sued-for-tracking-shoppers-who-said-no-to-cookies/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "A Delta pricing lawsuit lists a Flashtalking ad-server tag labelled 'Flight_Searchers' as evidence",
+      "summary": "Levine v. Delta (S.D. Fla., filed 22 Dec) alleges that Delta, Fetcherr and Sabre fixed fares using shared search data, and lists the trackers on Delta's site: a Meta pixel receiving route, passenger count and fare type, Adobe behind the subdomain smetrics.delta.com, nine Google Ads tags and a Flashtalking ad tag labelled 'Flight_Searchers' (PPC Land, 30 Dec). The pricing allegations rest partly on 'information and belief', and Delta denies sharing personal data with Fetcherr. Ad-server and retargeting tags, including their names and the parameters they pass, are now being read out in complaints that go beyond privacy into antitrust.",
+      "url": "https://ppc.land/search-a-delta-flight-and-meta-hears-about-it-lawsuit-says-does-the-fare/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "IAB Tech Lab rewrites the Content Taxonomy so LLMs can classify pages; comments close 8 January",
+      "summary": "Content Taxonomy 3.2 adds subcategories in areas such as Automotive, Crime, Law and Sports without changing existing IDs, and adds GumGum-contributed 'LLM-ready' descriptions for each Tier 1 category: a definition, what to tag and what not to, and worked examples with the reasoning. The stated aim is more consistent classification when an LLM assigns the category, which matters because contextual labels increasingly stand in for cookie audiences. Comments are due by 8 January 2027; the page carries no publication date, so the release date is unconfirmed.",
+      "url": "https://iabtechlab.com/content-taxonomy-3-2-and-llm-ready-category-descriptions-are-open-for-public-comment/",
+      "source": "IAB Tech Lab"
     }
   ]
 }
