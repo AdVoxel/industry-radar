@@ -32,6 +32,54 @@
       "summary": "251 m², anunciado para construção de moradia em banda; tipo de terreno e índices não indicados (capacidade construtiva por confirmar). Carregado e Cadafais, PREDIMED, atualizado a 16/09.",
       "url": "https://www.imovirtual.com/pt/anuncio/terreno-para-construcao-de-moradia-em-banda-em-alenquer-ID1iST4",
       "source": "Imovirtual"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "New companies & funding",
+      "headline": "LUMA counts 264 ad tech and mar tech deals in 2026, down 11%, and calls it a year of sales at 'a fraction of peak valuations'",
+      "summary": "AdExchanger's year-end deals review (29 Dec) quotes LUMA's figure of 264 deals through early December. Several were sold far below their peak value: LUMA estimates DoubleVerify sold to Nielsen 71% below its high, and Perion sold to Affle 76% below. The one outlier was Walmart's reported $1.2-1.4bn for Vibe.co, more than 12x revenue. For anyone in creative or measurement, the message is that buyers paid up for data and commerce reach (Criteo, Vibe, LiveRamp), not for ad-serving tools.",
+      "url": "https://www.adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals/",
+      "source": "AdExchanger"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Gemini has been able to change Google Ads campaigns from a chat window since at least October",
+      "summary": "Search Engine Roundtable reports that Google has now added a Google Ads help document for a Gemini connection that has existed since at least October. Once a user consents, Gemini can check campaign status, review performance and manage campaigns through chat. This is Google's own assistant running campaign changes, the same week the Radar logged Google barring outside AI agents from DV360, CM360 and Ad Manager. Google is letting its own agent in while keeping other agents out.",
+      "url": "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html",
+      "source": "Search Engine Roundtable"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Connecting an AI to an ad account is free, but one question can cost 143,000 tokens",
+      "summary": "PPC Land prices AI assistants that work through the ad platforms' MCP connections (Google, Meta, Amazon, X). It uses Skai's August benchmark: about 143k tokens for a light question, 358k for a weekly delivery check and 570k for an account audit. That puts 440 questions a month at roughly $63-505, depending on the model (PPC Land's own calculation at full list price). It also cites a logged bug where an assistant set a Meta budget 100x too high in Taiwan dollars, and notes Google has doubled Gemini 4 Argon's price since 1 December. Agent-run campaign management has a running cost and a new kind of error, and neither shows up in today's reports.",
+      "url": "https://ppc.land/connecting-ai-to-ad-accounts-is-free-the-meter-starts-after-that/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google Ads' 'AI-qualified call leads' turns up in a live account: Google AI listens to call recordings and decides what counts as a conversion",
+      "summary": "A practitioner posted a screenshot of a new conversion action that Google documented in April but that had not been seen in the console before. Google's help text says it uses Google AI to judge recorded calls for purchase intent (asking about services, booking a consultation), and call recording must be switched on. Search Engine Roundtable says Google has not confirmed the rollout. A conversion that the platform itself defines by reading the recording is one more seller-graded outcome that advertisers cannot audit.",
+      "url": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html",
+      "source": "Search Engine Roundtable"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "ChatGPT now lets businesses rename their profile, but only once every 60 days, with no appeal route",
+      "summary": "OpenAI's revised Business Hub help page (around 29 Dec) allows a rename only if the new name is 'related to the original'. It allows one change per 60 days, counted across all administrators, and the logo still cannot be edited. Before this, only the capitalisation could change. OpenAI doesn't say who decides what counts as 'related' or how to appeal. Brands now have a listing inside an AI assistant that they only partly control and cannot measure well, which is the gap a VML opinion column in AdExchanger (16 Dec) describes in its found / trusted / chosen framework.",
+      "url": "https://ppc.land/businesses-can-now-rename-themselves-in-chatgpt-once-every-60-days/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Opinion: a newsletter sponsored by Moloco ranks 12 in-app ad networks for 2027, and says full-screen formats earn about 85% of game ad revenue",
+      "summary": "Felix Braberg's ranking (30 Dec, summarised by PPC Land) says to add AppLovin, AdMob, Unity, Moloco and Meta Audience Network from day one. It adds Liftoff, Mintegral and Pangle above $1k a day in ad revenue, and four more networks above $5k. It reports, without confirmation, that AppLovin stopped publishers creating new ad lines outside MAX in November. The spend estimates rely on take rates, only one of which is published, and Moloco sponsors the newsletter. The 85% figure confirms that in-app money sits in full-screen and rewarded video, and that banner-led apps are 'a different case'.",
+      "url": "https://ppc.land/twelve-ad-networks-want-into-the-app-five-get-in-on-day-one/",
+      "source": "PPC Land"
     }
   ]
 }
