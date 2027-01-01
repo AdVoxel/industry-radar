@@ -64,6 +64,38 @@
       "summary": "572 m², terreno urbano na cidade de Vila Franca de Xira (RE/MAX); capacidade construtiva por confirmar. Atualizado a 06/12/2026.",
       "url": "https://www.imovirtual.com/pt/anuncio/terreno-para-venda-ID1jklm",
       "source": "Imovirtual"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Update: Amazon's in-viewport impression rule is live on its store, with a 30% exemption for big desktop banners and early clicks dropped",
+      "summary": "Amazon first said in November that store display impressions would fall about 63%. From 1 January 2027, DVA+ (the renamed Amazon DSP) counts a display ad on Amazon's own store only once at least 50% of its pixels enter the viewport for \"a fraction of a second\". Ads of 242,500 pixels or more on desktop, such as a 970x250, need only 30%. IMDb, APS publishers and third-party exchanges still count at begin-to-render, so one campaign now reports two impression definitions. Clicks made before half the ad is visible are removed; for Sponsored Products in some store placements they are removed from billed values too. Accredited numbers must come from the new Industry Standard report, because Report Center closes on 31 January.",
+      "url": "https://ppc.land/amazon-wont-count-a-display-ad-on-its-store-until-half-is-on-screen/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Amazon removes 13 pacing metrics from its Reporting API, with no replacement, and requests that name them fail from 15 January",
+      "summary": "Amazon Ads Reporting API v1 is dropping its seven metric.currentFlight pacing measures and their currency variants: budget at risk, delivery rate, projected spend, required daily spend and others. Since 17 December they have returned nulls, and from 15 January any request that names one of them fails completely. Amazon says the values could not be reconciled or audited because they reset with each flight. Third-party dashboards now have to rebuild pacing from flight budget and cost using logic Amazon does not publish, or rely on per-campaign UI views.",
+      "url": "https://ppc.land/amazon-drops-13-ad-pacing-metrics-from-its-api-with-no-replacement/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "Amazon bans HFSS and brand-only food ads from UAE grocery placements, and treats ungraded products as junk food",
+      "summary": "From 1 January 2027, Sponsored ads and Display for foods graded Nutri-Mark C, D or E, or not graded at all, cannot run on Amazon's UAE grocery placements. Brand-only creative without an identifiable product is banned there too. Open Internet, Prime Video, Twitch and other off-store placements are still allowed. The page went up about two and a half hours before the rule took effect, and it does not say how grades are verified or what happens to campaigns already running. Food creative for the Gulf now needs a per-SKU grade check and a separate off-store version.",
+      "url": "https://ppc.land/no-grade-no-sponsored-ad-amazons-new-junk-food-rule-for-the-uae/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "ChatGPT Ads now bars Instagram and direct messaging-chat links as landing pages",
+      "summary": "OpenAI has added to its ad policies and its Ads Manager help page that advertiser URLs \"may not link to Instagram or directly to messaging chats or groups\", and that covers redirects as well. For social-first and click-to-chat advertisers this removes a common destination, so ChatGPT campaigns need a real web landing page that identifies the business. It also means a shared traffic stream cannot pass through to Meta-owned properties.",
+      "url": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
+      "source": "Search Engine Roundtable"
     }
   ]
 }
