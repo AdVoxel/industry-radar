@@ -8,6 +8,46 @@
       "summary": "23 310 m²; terreno para construção com projeto aprovado (moradia), com possibilidade de outras estruturas afastadas da casa principal. Quinta em Carnota, a cerca de 10 min de Alenquer e do Sobral, com parte do terreno para agricultura. Publicado a 22/12/2026 (RE/MAX Vantagem Oeste).",
       "url": "https://casa.sapo.pt/comprar-terreno-alenquer-carnota-d745e45e-fdf0-11f1-9aaf-060000000054.html",
       "source": "Casa Sapo"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "US court upholds the copyright refusal for a Midjourney image made with 624 prompts: prompt-only creative may belong to no one",
+      "summary": "In a 44-page order dated 31 December 2026, Judge William J. Martínez upheld the US Copyright Office's refusal to register Jason Allen's 'Théâtre D'opéra Spatial', because Allen would not exclude the Midjourney-generated material from his claim. The Office had accepted his Photoshop edits as human authorship, and the judge said the ruling does not decide whether AI works are ineligible as a class. For AI-generated banners and key visuals, the result is that prompted output may not be registrable, so it is hard to enforce against copycats, and agency or work-for-hire contracts cannot create an author where the law finds none.",
+      "url": "https://ppc.land/624-prompts-first-prize-at-the-fair-and-still-no-us-copyright-registration/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Google's UK AI-link referrer tag 'googsrc=ai-uk' is turning up in ChatGPT citations, so it is not a clean Google AI signal",
+      "summary": "Peec AI's David Konitzny reports that Google's UK AI-answer parameter now appears in about 3.8% of UK ChatGPT chats with sources, up from under 0.1% a month earlier, and Glenn Gabe sees the same in Brand Radar. It is unconfirmed how the tag gets there: OpenAI may be drawing on Google results, or scraping them through something like SerpApi. Anyone filtering on the parameter to size 'Google AI traffic' may be counting ChatGPT visits too, which corrupts the one cheap attribution signal for AI-answer referrals.",
+      "url": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
+      "source": "Search Engine Roundtable"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "Update: Amazon redefines 'fully delivered' as 98% of budget spent, as the pacing metrics leave its API",
+      "summary": "On 30 December Amazon rewrote its DVA+ forecasting help page for the US and UK. A flight now counts as delivered in full at 98% of budget, and the Campaign Health labels (On track / Needs attention / At risk) measure spend only, not performance. This follows the already-reported removal of 13 pacing metrics from Reporting API v1, where requests naming them fail from 15 January. Pacing now lives in Amazon's own agent UI one campaign at a time, and most of the suggested remedies loosen buyer limits such as max CPM and frequency caps.",
+      "url": "https://ppc.land/amazon-sets-campaign-health-at-98-of-budget-spent-and-keeps-the-gauge/",
+      "source": "PPC Land"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Measurement & signal loss",
+      "headline": "YouTube's play-start view count inflated some creators' views by 400%+ and creator CPMs fell about 40%",
+      "summary": "Since August YouTube has counted a view when playback starts, matching TikTok and Instagram. Outloud Group data shows creator CPMs falling from $39.61 to $23.74, while Agentio says engaged views run about 60% below the new counts. Year-on-year view comparisons are now broken, and buyers are moving to engaged views, watch time and conversions. It is another case of a platform changing the unit of count underneath the buyer (published 21 December, not previously reported).",
+      "url": "https://digiday.com/media/the-youtube-view-count-change-is-yet-another-reminder-to-ditch-vanity-metrics/",
+      "source": "Digiday"
+    },
+    {
+      "digest": "Adtech Radar",
+      "category": "Creative production & formats",
+      "headline": "WPP Production's CEO puts AI production savings at 30-40%, not the 95% clients expect, and says versioning is no longer the job",
+      "summary": "Richard Glasson says AI now touches almost all of WPP Production's work. The gains come from generated backgrounds and environments, replacing non-human and non-product photography, animating stills, previs and automated versioning, and clients reinvest the savings in more content rather than cutting budgets. He says clients now want more original content made faster, not a 'master asset adapted to a million versions'. That is a direct challenge to the adapt-and-resize model most banner production is built on (published 16 December, not previously reported).",
+      "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-qa-with-wpp-productions-richard-glasson-on-how-much-ai-is-really-taking-out-of-production-costs/",
+      "source": "Digiday"
     }
   ]
 }
